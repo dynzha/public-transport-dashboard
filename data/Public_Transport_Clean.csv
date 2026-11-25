@@ -1,0 +1,1001 @@
+Record_ID,Date,Month,Day_of_Week,Day_Type,Time_Period,Transport_Mode,Route_ID,Origin_Zone,Destination_Zone,Passenger_Count,Occupancy_Rate_Pct,Service_Frequency_Min,Average_Delay_Min,Trip_Duration_Min,Distance_km,Weather,Special_Event,Fare_Type,Service_Disruption,Customer_Satisfaction,Complaints,Month_No,Time_Order,Delay_Band,Delay_Band_Order,Occupancy_Band,Overcrowded
+PT0001,2026-10-16,Oct,Friday,Weekday,Evening,Bus,B04,Shopping,Tourist,235,95.8,7.4,7.7,26.4,9.9,Light Rain,None,Normal,No,4.3,6,10,3,5-10 min,3,80-100%,No
+PT0002,2026-02-28,Feb,Saturday,Weekend,Morning,MRT,M03,Tourist,Business,334,51.1,5.3,2.6,25.6,15.9,Clear,None,Normal,No,5.0,0,2,1,2-5 min,2,<60%,No
+PT0003,2026-10-08,Oct,Thursday,Weekday,Morning,LRT,L02,Shopping,Business,497,94.4,3.2,6.5,47.3,21.7,Heavy Rain,None,Normal,No,4.3,7,10,1,5-10 min,3,80-100%,No
+PT0004,2026-02-17,Feb,Tuesday,Weekday,Morning,MRT,M02,Business,City Centre,625,100.8,5.0,11.2,40.4,20.2,Clear,None,Monthly Pass,Yes,3.7,13,2,1,10-15 min,4,>100%,Yes
+PT0005,2026-09-19,Sep,Saturday,Public Holiday,Evening,Bus,B01,City Centre,Business,190,67.4,14.4,8.2,32.8,12.6,Light Rain,None,Normal,No,4.1,3,9,3,5-10 min,3,60-80%,No
+PT0006,2026-03-29,Mar,Sunday,Weekend,Afternoon,MRT,M01,City Centre,Education,277,46.6,7.8,1.8,29.5,21.5,Clear,None,Normal,No,4.2,3,3,2,0-2 min,1,<60%,No
+PT0007,2026-05-09,May,Saturday,Weekend,Morning,MRT,M02,Tourist,City Centre,518,82.2,7.7,5.8,38.9,23.5,Clear,None,Normal,No,3.7,3,5,1,5-10 min,3,80-100%,No
+PT0008,2026-05-17,May,Sunday,Weekend,Afternoon,Bus,B01,Tourist,Business,153,59.2,13.7,4.6,24.2,7.1,Clear,None,Normal,No,3.9,3,5,2,2-5 min,2,<60%,No
+PT0009,2026-12-28,Dec,Monday,Weekday,Night,MRT,M01,City Centre,Tourist,194,36.9,5.7,1.0,25.1,17.1,Clear,None,Normal,No,4.2,0,12,4,0-2 min,1,<60%,No
+PT0010,2026-09-25,Sep,Friday,Weekday,Night,LRT,L01,Business,City Centre,275,49.1,7.3,0.0,17.6,12.0,Clear,None,Monthly Pass,No,4.7,3,9,4,0-2 min,1,<60%,No
+PT0011,2026-09-18,Sep,Friday,Weekday,Afternoon,LRT,L01,Shopping,Residential,368,73.0,5.0,5.0,22.8,10.1,Clear,None,Normal,No,4.0,5,9,2,2-5 min,2,60-80%,No
+PT0012,2026-01-14,Jan,Wednesday,Weekday,Evening,Bus,B03,Business,Tourist,303,118.0,8.9,13.5,53.3,18.4,Clear,None,Monthly Pass,No,3.2,10,1,3,10-15 min,4,>100%,Yes
+PT0013,2026-10-07,Oct,Wednesday,Weekday,Morning,Bus,B04,Education,City Centre,321,118.0,6.4,7.3,8.5,4.7,Clear,Concert,Monthly Pass,No,3.0,6,10,1,5-10 min,3,>100%,Yes
+PT0014,2026-10-06,Oct,Tuesday,Weekday,Afternoon,Bus,B04,Education,Tourist,155,50.1,9.4,2.3,22.4,7.8,Clear,None,Normal,No,4.0,0,10,2,2-5 min,2,<60%,No
+PT0015,2026-04-21,Apr,Tuesday,Weekday,Afternoon,KTM,K02,Shopping,City Centre,350,76.2,21.2,4.8,51.7,43.3,Light Rain,None,Monthly Pass,No,4.0,7,4,2,2-5 min,2,60-80%,No
+PT0016,2026-12-04,Dec,Friday,Weekday,Afternoon,MRT,M02,City Centre,Tourist,358,61.2,4.0,1.0,40.6,23.3,Clear,None,Monthly Pass,No,4.2,7,12,2,0-2 min,1,60-80%,No
+PT0017,2026-07-08,Jul,Wednesday,Weekday,Evening,KTM,K02,City Centre,Tourist,335,76.7,19.9,7.4,49.7,38.9,Clear,None,Concession,No,3.8,1,7,3,5-10 min,3,60-80%,No
+PT0018,2026-12-26,Dec,Saturday,Weekend,Night,Bus,B01,Tourist,City Centre,152,64.2,12.3,20.1,30.7,8.7,Clear,Exhibition,Normal,Yes,2.8,11,12,4,15+ min,5,60-80%,No
+PT0019,2026-03-22,Mar,Sunday,Weekend,Night,MRT,M02,Education,Business,187,32.6,7.9,3.0,35.8,21.9,Light Rain,None,Concession,No,4.1,1,3,4,2-5 min,2,<60%,No
+PT0020,2026-04-01,Apr,Wednesday,Weekday,Evening,LRT,L03,Residential,City Centre,629,118.0,6.0,1.0,14.9,6.7,Clear,None,Monthly Pass,No,3.6,9,4,3,0-2 min,1,>100%,Yes
+PT0021,2026-02-03,Feb,Tuesday,Weekday,Morning,Bus,B03,Education,Shopping,241,96.3,9.8,10.9,69.4,25.2,Clear,None,Monthly Pass,No,3.6,6,2,1,10-15 min,4,80-100%,No
+PT0022,2026-10-19,Oct,Monday,Weekday,Evening,Bus,B04,City Centre,Business,344,118.0,8.3,20.8,42.0,12.3,Light Rain,None,Monthly Pass,Yes,2.2,20,10,3,15+ min,5,>100%,Yes
+PT0023,2026-07-17,Jul,Friday,Weekday,Afternoon,MRT,M01,Residential,Business,544,83.2,7.8,1.2,25.4,16.7,Clear,None,Concession,No,4.0,2,7,2,0-2 min,1,80-100%,No
+PT0024,2026-05-26,May,Tuesday,Weekday,Evening,LRT,L03,Shopping,Residential,466,81.6,7.3,3.3,24.8,13.0,Clear,None,Monthly Pass,No,4.1,0,5,3,2-5 min,2,80-100%,No
+PT0025,2026-05-14,May,Thursday,Weekday,Evening,KTM,K01,Residential,Residential,380,82.1,16.5,3.7,43.6,31.0,Light Rain,None,Normal,No,3.8,3,5,3,2-5 min,2,80-100%,No
+PT0026,2026-08-29,Aug,Saturday,Weekend,Morning,KTM,K01,Business,Business,306,74.5,17.0,3.2,43.9,30.5,Light Rain,None,Normal,No,4.4,2,8,1,2-5 min,2,60-80%,No
+PT0027,2026-09-04,Sep,Friday,Weekday,Morning,KTM,K01,Business,City Centre,556,118.0,14.5,16.6,48.8,31.9,Heavy Rain,None,Concession,Yes,2.9,15,9,1,15+ min,5,>100%,Yes
+PT0028,2026-02-03,Feb,Tuesday,Weekday,Night,MRT,M01,Shopping,City Centre,284,48.8,3.8,1.2,20.3,15.1,Clear,None,Monthly Pass,No,4.9,0,2,4,0-2 min,1,<60%,No
+PT0029,2026-07-09,Jul,Thursday,Weekday,Morning,Bus,B03,Residential,Tourist,242,94.0,12.3,9.9,53.5,20.3,Clear,None,Monthly Pass,No,3.5,6,7,1,5-10 min,3,80-100%,No
+PT0030,2026-06-08,Jun,Monday,Weekday,Evening,Bus,B03,City Centre,Business,277,112.5,10.3,17.6,68.2,22.3,Heavy Rain,None,Senior,No,2.6,16,6,3,15+ min,5,>100%,Yes
+PT0031,2026-04-26,Apr,Sunday,Weekend,Morning,KTM,K02,City Centre,Business,244,52.3,21.5,6.1,45.9,40.9,Clear,None,Monthly Pass,No,4.9,4,4,1,5-10 min,3,<60%,No
+PT0032,2026-10-23,Oct,Friday,Weekday,Evening,MRT,M03,Shopping,Residential,736,110.3,4.9,6.6,24.6,14.4,Light Rain,None,Concession,No,3.3,10,10,3,5-10 min,3,>100%,Yes
+PT0033,2026-10-26,Oct,Monday,Weekday,Afternoon,MRT,M03,Business,City Centre,488,78.2,6.6,0.6,20.0,11.0,Clear,None,Normal,No,4.3,0,10,2,0-2 min,1,60-80%,No
+PT0034,2026-01-20,Jan,Tuesday,Weekday,Night,LRT,L03,Shopping,City Centre,271,54.0,7.0,4.1,22.3,10.0,Clear,None,Normal,No,3.6,0,1,4,2-5 min,2,<60%,No
+PT0035,2026-02-18,Feb,Wednesday,Weekday,Morning,Bus,B03,Shopping,Education,333,118.0,12.7,13.8,61.8,22.9,Light Rain,None,Monthly Pass,No,3.0,11,2,1,10-15 min,4,>100%,Yes
+PT0036,2026-02-08,Feb,Sunday,Weekend,Evening,MRT,M02,Business,Shopping,743,118.0,3.0,6.1,35.1,18.1,Light Rain,None,Monthly Pass,No,3.8,6,2,3,5-10 min,3,>100%,Yes
+PT0037,2026-11-29,Nov,Sunday,Weekend,Afternoon,MRT,M02,City Centre,Residential,476,74.8,7.8,3.4,38.5,24.2,Light Rain,None,Normal,No,4.9,3,11,2,2-5 min,2,60-80%,No
+PT0038,2026-05-21,May,Thursday,Weekday,Evening,KTM,K02,Residential,Business,419,97.8,19.4,10.0,55.8,41.6,Heavy Rain,None,Monthly Pass,No,4.4,8,5,3,5-10 min,3,80-100%,No
+PT0039,2026-04-04,Apr,Saturday,Weekend,Morning,LRT,L02,City Centre,Residential,433,73.4,7.9,6.4,28.9,12.9,Clear,None,Monthly Pass,No,4.3,0,4,1,5-10 min,3,60-80%,No
+PT0040,2026-02-03,Feb,Tuesday,Weekday,Afternoon,KTM,K01,Business,City Centre,330,74.3,16.9,2.6,30.8,27.7,Clear,None,Normal,No,3.6,6,2,2,2-5 min,2,60-80%,No
+PT0041,2026-04-11,Apr,Saturday,Weekend,Evening,Bus,B04,Business,City Centre,271,101.0,10.3,6.8,17.9,5.9,Clear,None,Normal,No,3.6,2,4,3,5-10 min,3,>100%,Yes
+PT0042,2026-03-26,Mar,Thursday,Weekday,Afternoon,KTM,K02,City Centre,Tourist,270,64.6,20.6,5.5,59.0,41.9,Light Rain,None,Normal,No,4.2,1,3,2,5-10 min,3,60-80%,No
+PT0043,2026-11-13,Nov,Friday,Weekday,Morning,MRT,M01,Residential,Shopping,389,63.8,7.4,2.3,28.6,17.1,Clear,None,Concession,No,3.8,0,11,1,2-5 min,2,60-80%,No
+PT0044,2026-07-13,Jul,Monday,Weekday,Afternoon,Bus,B01,City Centre,Education,282,104.7,12.7,13.1,28.8,8.6,Clear,None,Normal,Yes,3.1,12,7,2,10-15 min,4,>100%,Yes
+PT0045,2026-07-17,Jul,Friday,Weekday,Evening,MRT,M01,Education,City Centre,803,118.0,5.9,4.2,24.9,13.0,Light Rain,None,Normal,No,4.6,6,7,3,2-5 min,2,>100%,Yes
+PT0046,2026-11-25,Nov,Wednesday,Public Holiday,Evening,MRT,M02,Shopping,City Centre,820,118.0,9.2,2.9,39.9,21.5,Heavy Rain,None,Monthly Pass,No,3.5,9,11,3,2-5 min,2,>100%,Yes
+PT0047,2026-08-18,Aug,Tuesday,Weekday,Morning,KTM,K02,Education,City Centre,403,95.4,19.9,11.8,65.2,44.5,Clear,None,Monthly Pass,Yes,4.2,8,8,1,10-15 min,4,80-100%,No
+PT0048,2026-01-30,Jan,Friday,Weekday,Afternoon,MRT,M03,City Centre,Shopping,383,59.9,7.4,3.0,23.6,13.7,Clear,None,Normal,No,4.3,0,1,2,2-5 min,2,<60%,No
+PT0049,2026-12-07,Dec,Monday,Weekday,Afternoon,Bus,B01,Residential,Business,191,74.9,12.9,11.8,25.4,9.7,Heavy Rain,None,Normal,No,3.4,4,12,2,10-15 min,4,60-80%,No
+PT0050,2026-08-17,Aug,Monday,Weekday,Evening,LRT,L03,Shopping,Tourist,515,90.8,5.5,6.4,26.5,12.1,Heavy Rain,None,Monthly Pass,No,4.4,4,8,3,5-10 min,3,80-100%,No
+PT0051,2026-06-19,Jun,Friday,Weekday,Evening,MRT,M02,Business,Education,749,118.0,5.1,3.6,44.8,25.0,Light Rain,None,Monthly Pass,No,3.7,8,6,3,2-5 min,2,>100%,Yes
+PT0052,2026-11-21,Nov,Saturday,Weekend,Morning,MRT,M03,City Centre,Education,406,65.7,4.5,2.9,20.0,12.5,Heavy Rain,None,Normal,No,4.0,3,11,1,2-5 min,2,60-80%,No
+PT0053,2026-01-10,Jan,Saturday,Weekend,Evening,LRT,L02,City Centre,Business,408,79.8,6.5,7.0,36.2,16.4,Heavy Rain,None,Normal,No,4.4,5,1,3,5-10 min,3,60-80%,No
+PT0054,2026-08-09,Aug,Sunday,Weekend,Night,MRT,M01,Business,Shopping,336,59.9,8.1,0.8,33.5,19.4,Clear,None,Normal,No,4.2,0,8,4,0-2 min,1,<60%,No
+PT0055,2026-12-18,Dec,Friday,Weekday,Night,Bus,B01,City Centre,Business,145,60.1,12.2,7.2,19.9,6.5,Light Rain,None,Normal,No,3.8,2,12,4,5-10 min,3,60-80%,No
+PT0056,2026-03-25,Mar,Wednesday,Weekday,Morning,MRT,M02,City Centre,Business,658,109.6,3.0,7.5,41.7,22.6,Clear,None,Monthly Pass,Yes,4.2,14,3,1,5-10 min,3,>100%,Yes
+PT0057,2026-12-26,Dec,Saturday,Weekend,Night,Bus,B04,Business,Residential,119,43.8,9.9,5.9,12.0,5.6,Clear,Concert,Normal,No,4.4,5,12,4,5-10 min,3,<60%,No
+PT0058,2026-07-22,Jul,Wednesday,Weekday,Evening,Bus,B03,Shopping,Residential,265,95.2,13.2,10.4,44.5,18.1,Clear,None,Normal,No,4.0,8,7,3,10-15 min,4,80-100%,No
+PT0059,2026-08-26,Aug,Wednesday,Weekday,Evening,LRT,L03,Business,Shopping,512,100.4,6.5,3.3,8.8,6.3,Clear,None,Monthly Pass,No,4.5,6,8,3,2-5 min,2,>100%,Yes
+PT0060,2026-07-11,Jul,Saturday,Weekend,Morning,LRT,L01,Shopping,City Centre,336,60.0,4.3,7.1,24.4,12.8,Clear,None,Normal,No,4.2,2,7,1,5-10 min,3,<60%,No
+PT0061,2026-12-24,Dec,Thursday,Public Holiday,Evening,Bus,B02,Residential,Education,195,79.4,12.6,21.1,41.9,12.7,Light Rain,None,Monthly Pass,Yes,3.5,18,12,3,15+ min,5,60-80%,No
+PT0062,2026-02-02,Feb,Monday,Weekday,Evening,LRT,L02,City Centre,Education,461,86.1,5.8,5.8,40.8,17.0,Clear,None,Normal,No,4.4,8,2,3,5-10 min,3,80-100%,No
+PT0063,2026-02-21,Feb,Saturday,Weekend,Night,LRT,L02,Business,Shopping,371,72.2,6.2,1.3,30.0,18.1,Clear,None,Monthly Pass,No,4.7,1,2,4,0-2 min,1,60-80%,No
+PT0064,2026-12-30,Dec,Wednesday,Weekday,Night,Bus,B02,City Centre,Education,130,45.9,14.7,8.5,36.1,11.9,Light Rain,None,Normal,No,3.8,8,12,4,5-10 min,3,<60%,No
+PT0065,2026-06-14,Jun,Sunday,Weekend,Afternoon,MRT,M02,City Centre,Business,271,47.9,8.7,1.8,31.8,19.6,Clear,None,Monthly Pass,No,4.5,2,6,2,0-2 min,1,<60%,No
+PT0066,2026-07-10,Jul,Friday,Weekday,Night,MRT,M03,Education,Shopping,220,34.9,4.8,2.0,18.6,11.4,Clear,None,Monthly Pass,No,4.3,3,7,4,0-2 min,1,<60%,No
+PT0067,2026-05-03,May,Sunday,Weekend,Morning,Bus,B01,Shopping,Education,171,64.7,11.8,9.7,20.4,6.5,Light Rain,None,Normal,No,3.5,5,5,1,5-10 min,3,60-80%,No
+PT0068,2026-12-04,Dec,Friday,Weekday,Afternoon,Bus,B04,Shopping,Business,194,76.4,11.2,5.6,20.4,8.4,Clear,None,Normal,No,5.0,5,12,2,5-10 min,3,60-80%,No
+PT0069,2026-01-07,Jan,Wednesday,Weekday,Morning,MRT,M03,Residential,City Centre,448,76.6,6.3,2.0,24.0,13.6,Clear,None,Monthly Pass,No,4.3,6,1,1,0-2 min,1,60-80%,No
+PT0070,2026-05-15,May,Friday,Public Holiday,Night,MRT,M01,City Centre,City Centre,270,45.1,6.4,3.1,29.5,17.4,Light Rain,None,Concession,No,4.0,5,5,4,2-5 min,2,<60%,No
+PT0071,2026-07-25,Jul,Saturday,Public Holiday,Evening,Bus,B04,Business,Residential,261,99.1,13.5,5.2,22.8,6.7,Clear,None,Concession,No,3.9,2,7,3,5-10 min,3,80-100%,No
+PT0072,2026-09-03,Sep,Thursday,Weekday,Night,Bus,B02,Residential,Tourist,90,34.2,15.2,7.7,32.1,11.6,Light Rain,None,Concession,No,4.0,5,9,4,5-10 min,3,<60%,No
+PT0073,2026-02-05,Feb,Thursday,Weekday,Night,Bus,B03,Education,Business,141,55.7,9.8,23.3,47.5,14.5,Light Rain,None,Normal,Yes,3.4,16,2,4,15+ min,5,<60%,No
+PT0074,2026-04-26,Apr,Sunday,Weekend,Evening,Bus,B02,Education,Business,206,76.6,13.4,7.1,40.5,15.2,Clear,None,Monthly Pass,No,4.0,2,4,3,5-10 min,3,60-80%,No
+PT0075,2026-11-30,Nov,Monday,Weekday,Evening,MRT,M02,Business,Tourist,441,74.1,3.0,16.5,40.5,18.3,Clear,None,Normal,Yes,3.5,16,11,3,15+ min,5,60-80%,No
+PT0076,2026-11-04,Nov,Wednesday,Weekday,Afternoon,MRT,M01,Education,Business,406,69.0,5.4,1.7,35.2,22.0,Clear,None,Normal,No,4.7,3,11,2,0-2 min,1,60-80%,No
+PT0077,2026-03-16,Mar,Monday,Weekday,Evening,LRT,L03,Residential,Shopping,436,78.3,4.6,5.2,14.5,8.2,Clear,None,Monthly Pass,No,4.6,6,3,3,5-10 min,3,60-80%,No
+PT0078,2026-03-03,Mar,Tuesday,Weekday,Morning,LRT,L01,Shopping,Education,617,117.2,4.8,16.9,39.1,12.3,Light Rain,None,Senior,Yes,3.7,13,3,1,15+ min,5,>100%,Yes
+PT0079,2026-02-24,Feb,Tuesday,Weekday,Afternoon,Bus,B02,Shopping,Tourist,184,65.3,15.2,8.5,50.0,17.8,Clear,None,Monthly Pass,No,3.7,4,2,2,5-10 min,3,60-80%,No
+PT0080,2026-06-04,Jun,Thursday,Weekday,Evening,Bus,B02,Residential,City Centre,372,118.0,11.9,3.6,23.9,9.7,Clear,None,Monthly Pass,No,3.8,6,6,3,2-5 min,2,>100%,Yes
+PT0081,2026-04-25,Apr,Saturday,Weekend,Morning,LRT,L01,City Centre,Residential,372,61.7,6.4,10.9,25.0,11.3,Clear,None,Normal,Yes,3.6,6,4,1,10-15 min,4,60-80%,No
+PT0082,2026-11-15,Nov,Sunday,Weekend,Night,Bus,B03,Shopping,Tourist,146,57.3,12.5,13.3,48.4,16.1,Heavy Rain,None,Senior,No,4.1,9,11,4,10-15 min,4,<60%,No
+PT0083,2026-02-21,Feb,Saturday,Weekend,Evening,LRT,L03,City Centre,Residential,480,84.6,5.1,5.1,21.8,10.4,Heavy Rain,None,Monthly Pass,No,4.5,0,2,3,5-10 min,3,80-100%,No
+PT0084,2026-07-10,Jul,Friday,Weekday,Morning,Bus,B01,Education,Tourist,247,94.1,13.0,4.8,22.8,7.9,Clear,None,Normal,No,3.9,4,7,1,2-5 min,2,80-100%,No
+PT0085,2026-04-07,Apr,Tuesday,Public Holiday,Evening,KTM,K02,City Centre,Residential,317,74.3,21.9,8.0,59.9,46.7,Light Rain,None,Senior,No,3.8,2,4,3,5-10 min,3,60-80%,No
+PT0086,2026-09-19,Sep,Saturday,Weekend,Afternoon,Bus,B01,Business,Shopping,261,98.4,8.8,4.5,33.6,10.2,Clear,None,Concession,No,4.1,6,9,2,2-5 min,2,80-100%,No
+PT0087,2026-12-01,Dec,Tuesday,Weekday,Night,KTM,K02,Tourist,City Centre,223,41.9,19.4,10.0,55.5,42.6,Light Rain,None,Monthly Pass,No,4.1,7,12,4,5-10 min,3,<60%,No
+PT0088,2026-08-12,Aug,Wednesday,Weekday,Morning,MRT,M02,Education,Business,670,104.4,4.4,3.5,31.2,19.6,Light Rain,None,Normal,No,3.7,6,8,1,2-5 min,2,>100%,Yes
+PT0089,2026-05-21,May,Thursday,Public Holiday,Afternoon,LRT,L01,Residential,City Centre,326,56.7,8.7,0.0,18.8,8.5,Clear,None,Normal,No,4.2,1,5,2,0-2 min,1,<60%,No
+PT0090,2026-12-14,Dec,Monday,Weekday,Night,LRT,L01,City Centre,Shopping,196,37.8,7.8,8.3,29.0,12.8,Clear,None,Normal,No,4.3,5,12,4,5-10 min,3,<60%,No
+PT0091,2026-10-24,Oct,Saturday,Weekend,Morning,Bus,B03,Education,City Centre,237,93.8,10.4,18.3,57.9,21.1,Heavy Rain,None,Concession,No,3.2,11,10,1,15+ min,5,80-100%,No
+PT0092,2026-03-19,Mar,Thursday,Weekday,Night,Bus,B02,Education,City Centre,136,46.1,13.4,7.1,29.1,9.2,Light Rain,None,Normal,No,4.1,6,3,4,5-10 min,3,<60%,No
+PT0093,2026-04-14,Apr,Tuesday,Weekday,Night,Bus,B01,Business,Business,140,48.7,11.9,5.6,36.8,13.7,Clear,None,Normal,No,4.5,2,4,4,5-10 min,3,<60%,No
+PT0094,2026-09-05,Sep,Saturday,Weekend,Morning,MRT,M02,Business,Residential,533,83.6,8.5,4.7,42.9,25.2,Heavy Rain,None,Concession,No,4.2,1,9,1,2-5 min,2,80-100%,No
+PT0095,2026-06-07,Jun,Sunday,Weekend,Morning,Bus,B01,Shopping,City Centre,218,85.5,13.3,9.7,29.1,9.8,Light Rain,None,Concession,No,3.7,2,6,1,5-10 min,3,80-100%,No
+PT0096,2026-10-18,Oct,Sunday,Weekend,Evening,LRT,L01,Shopping,Business,305,55.1,7.4,6.2,25.8,11.3,Clear,None,Concession,No,4.1,1,10,3,5-10 min,3,<60%,No
+PT0097,2026-04-11,Apr,Saturday,Weekend,Afternoon,MRT,M03,Business,Shopping,545,87.9,8.2,1.6,18.7,11.2,Heavy Rain,None,Normal,No,3.8,0,4,2,0-2 min,1,80-100%,No
+PT0098,2026-09-15,Sep,Tuesday,Weekday,Night,LRT,L02,Residential,City Centre,286,51.9,6.6,5.9,31.1,15.6,Heavy Rain,None,Senior,No,4.6,5,9,4,5-10 min,3,<60%,No
+PT0099,2026-04-18,Apr,Saturday,Weekend,Afternoon,KTM,K01,Residential,Business,181,38.1,18.7,5.1,36.4,30.0,Light Rain,None,Concession,No,4.1,4,4,2,5-10 min,3,<60%,No
+PT0100,2026-11-29,Nov,Sunday,Weekend,Morning,LRT,L01,Residential,Business,362,65.7,7.2,3.7,28.2,12.5,Heavy Rain,None,Normal,No,4.6,0,11,1,2-5 min,2,60-80%,No
+PT0101,2026-11-23,Nov,Monday,Weekday,Afternoon,LRT,L03,City Centre,Residential,413,77.7,6.4,1.8,18.6,8.8,Clear,None,Monthly Pass,No,4.4,5,11,2,0-2 min,1,60-80%,No
+PT0102,2026-09-06,Sep,Sunday,Weekend,Morning,LRT,L02,Residential,Tourist,591,110.1,6.9,5.2,37.9,19.0,Clear,None,Monthly Pass,No,3.3,7,9,1,5-10 min,3,>100%,Yes
+PT0103,2026-05-22,May,Friday,Public Holiday,Morning,LRT,L02,Business,Tourist,537,95.5,10.8,7.4,31.0,15.0,Clear,None,Normal,No,3.5,5,5,1,5-10 min,3,80-100%,No
+PT0104,2026-12-22,Dec,Tuesday,Weekday,Night,Bus,B04,City Centre,Residential,78,33.5,8.7,11.4,30.0,8.1,Heavy Rain,None,Senior,No,4.2,5,12,4,10-15 min,4,<60%,No
+PT0105,2026-10-10,Oct,Saturday,Weekend,Morning,KTM,K02,Business,Business,175,44.7,20.2,3.3,54.9,41.2,Clear,None,Monthly Pass,No,4.6,3,10,1,2-5 min,2,<60%,No
+PT0106,2026-12-23,Dec,Wednesday,Weekday,Evening,Bus,B03,Business,Shopping,305,116.3,9.8,11.4,53.0,18.0,Light Rain,None,Normal,No,4.0,9,12,3,10-15 min,4,>100%,Yes
+PT0107,2026-04-10,Apr,Friday,Weekday,Afternoon,KTM,K02,Business,Tourist,251,57.7,20.5,6.3,54.4,42.3,Clear,None,Normal,No,4.0,0,4,2,5-10 min,3,<60%,No
+PT0108,2026-04-11,Apr,Saturday,Weekend,Morning,LRT,L03,Education,Business,372,66.6,7.8,0.2,15.2,8.4,Clear,None,Normal,No,3.7,0,4,1,0-2 min,1,60-80%,No
+PT0109,2026-11-05,Nov,Thursday,Weekday,Night,Bus,B03,City Centre,Shopping,108,46.5,10.6,10.0,53.8,19.5,Clear,None,Normal,No,4.1,2,11,4,5-10 min,3,<60%,No
+PT0110,2026-01-14,Jan,Wednesday,Weekday,Night,LRT,L03,Education,Business,264,51.8,7.1,2.8,30.9,12.4,Light Rain,None,Normal,No,4.5,3,1,4,2-5 min,2,<60%,No
+PT0111,2026-09-05,Sep,Saturday,Public Holiday,Evening,MRT,M03,Residential,Education,311,46.3,7.7,5.9,31.7,14.0,Clear,None,Concession,No,4.3,5,9,3,5-10 min,3,<60%,No
+PT0112,2026-09-22,Sep,Tuesday,Weekday,Evening,Bus,B02,City Centre,Shopping,287,112.6,10.3,6.4,45.3,15.7,Clear,None,Monthly Pass,No,3.4,7,9,3,5-10 min,3,>100%,Yes
+PT0113,2026-03-28,Mar,Saturday,Weekend,Evening,Bus,B04,Residential,Education,157,59.3,7.1,9.9,15.0,3.5,Light Rain,None,Normal,No,4.1,4,3,3,5-10 min,3,<60%,No
+PT0114,2026-07-04,Jul,Saturday,Weekend,Afternoon,Bus,B01,Business,Shopping,307,118.0,11.7,7.4,41.1,12.0,Clear,None,Normal,No,4.0,4,7,2,5-10 min,3,>100%,Yes
+PT0115,2026-12-20,Dec,Sunday,Weekend,Morning,LRT,L02,City Centre,Business,298,49.0,9.9,6.6,34.4,16.7,Heavy Rain,None,Monthly Pass,No,4.1,3,12,1,5-10 min,3,<60%,No
+PT0116,2026-09-11,Sep,Friday,Weekday,Afternoon,MRT,M03,Residential,Education,417,64.4,6.9,3.6,21.7,12.9,Clear,Concert,Normal,No,4.8,0,9,2,2-5 min,2,60-80%,No
+PT0117,2026-12-25,Dec,Friday,Weekday,Morning,LRT,L03,City Centre,Shopping,562,101.7,5.8,2.7,32.2,11.8,Heavy Rain,None,Monthly Pass,No,4.0,3,12,1,2-5 min,2,>100%,Yes
+PT0118,2026-09-10,Sep,Thursday,Weekday,Evening,MRT,M01,Education,Business,787,118.0,3.0,4.7,26.5,15.9,Light Rain,None,Normal,No,3.7,7,9,3,2-5 min,2,>100%,Yes
+PT0119,2026-12-26,Dec,Saturday,Weekend,Evening,Bus,B03,Shopping,Education,207,79.2,11.0,20.3,48.3,16.7,Heavy Rain,None,Senior,Yes,3.9,10,12,3,15+ min,5,60-80%,No
+PT0120,2026-03-16,Mar,Monday,Weekday,Morning,MRT,M01,City Centre,Business,585,90.0,4.3,4.5,32.9,21.2,Clear,None,Concession,No,3.9,7,3,1,2-5 min,2,80-100%,No
+PT0121,2026-12-01,Dec,Tuesday,Weekday,Night,Bus,B03,Business,Education,148,54.9,10.8,12.5,58.4,21.0,Clear,None,Normal,No,3.6,6,12,4,10-15 min,4,<60%,No
+PT0122,2026-04-13,Apr,Monday,Weekday,Evening,Bus,B03,Residential,City Centre,398,118.0,10.0,11.7,63.4,22.9,Clear,Sports,Monthly Pass,No,2.6,13,4,3,10-15 min,4,>100%,Yes
+PT0123,2026-09-08,Sep,Tuesday,Weekday,Morning,MRT,M03,Residential,City Centre,722,114.4,4.8,0.6,18.0,12.2,Light Rain,Concert,Monthly Pass,No,3.8,4,9,1,0-2 min,1,>100%,Yes
+PT0124,2026-02-28,Feb,Saturday,Weekend,Afternoon,Bus,B03,Business,Tourist,328,118.0,11.3,9.9,50.1,18.7,Light Rain,None,Senior,No,3.6,6,2,2,5-10 min,3,>100%,Yes
+PT0125,2026-04-24,Apr,Friday,Weekday,Afternoon,LRT,L03,Shopping,Business,378,70.7,5.6,1.7,22.0,8.4,Clear,None,Monthly Pass,No,4.8,1,4,2,0-2 min,1,60-80%,No
+PT0126,2026-03-10,Mar,Tuesday,Weekday,Morning,Bus,B02,Business,Tourist,290,109.2,11.1,6.7,34.2,11.0,Clear,None,Normal,No,3.7,5,3,1,5-10 min,3,>100%,Yes
+PT0127,2026-03-14,Mar,Saturday,Weekend,Morning,LRT,L03,Residential,Shopping,601,118.0,8.2,3.1,30.6,11.3,Light Rain,None,Normal,No,3.8,5,3,1,2-5 min,2,>100%,Yes
+PT0128,2026-02-27,Feb,Friday,Weekday,Morning,LRT,L02,Residential,Business,599,109.9,4.0,4.3,29.5,15.7,Clear,None,Monthly Pass,No,3.9,4,2,1,2-5 min,2,>100%,Yes
+PT0129,2026-07-13,Jul,Monday,Weekday,Night,MRT,M03,Education,Business,263,42.7,4.0,3.5,27.6,12.2,Clear,None,Concession,No,4.8,0,7,4,2-5 min,2,<60%,No
+PT0130,2026-04-20,Apr,Monday,Weekday,Afternoon,MRT,M03,Education,Shopping,353,55.7,7.1,3.2,17.9,10.2,Clear,None,Senior,No,4.0,2,4,2,2-5 min,2,<60%,No
+PT0131,2026-09-25,Sep,Friday,Weekday,Afternoon,LRT,L01,Residential,Residential,438,72.7,6.1,2.4,29.2,13.6,Clear,None,Monthly Pass,No,4.7,2,9,2,2-5 min,2,60-80%,No
+PT0132,2026-06-08,Jun,Monday,Weekday,Evening,LRT,L02,Education,Tourist,640,118.0,5.5,4.4,39.6,17.7,Clear,Exhibition,Senior,No,4.1,9,6,3,2-5 min,2,>100%,Yes
+PT0133,2026-01-30,Jan,Friday,Public Holiday,Morning,KTM,K01,Shopping,Business,310,69.3,21.8,5.0,39.0,28.2,Light Rain,None,Normal,No,4.1,3,1,1,2-5 min,2,60-80%,No
+PT0134,2026-08-07,Aug,Friday,Weekday,Evening,LRT,L02,City Centre,Tourist,386,71.7,7.9,3.9,49.7,24.1,Clear,None,Normal,No,4.5,0,8,3,2-5 min,2,60-80%,No
+PT0135,2026-12-19,Dec,Saturday,Weekend,Morning,LRT,L01,City Centre,Shopping,556,107.4,6.4,4.7,21.9,10.3,Clear,None,Concession,No,3.9,11,12,1,2-5 min,2,>100%,Yes
+PT0136,2026-03-04,Mar,Wednesday,Weekday,Night,Bus,B04,Education,Business,170,69.3,8.7,4.5,34.3,12.2,Light Rain,None,Normal,No,3.9,5,3,4,2-5 min,2,60-80%,No
+PT0137,2026-12-02,Dec,Wednesday,Weekday,Evening,Bus,B04,Residential,Education,309,117.2,6.0,8.2,17.2,3.9,Light Rain,None,Normal,No,4.4,8,12,3,5-10 min,3,>100%,Yes
+PT0138,2026-07-22,Jul,Wednesday,Weekday,Evening,KTM,K01,Business,Shopping,301,69.9,16.3,3.4,41.5,31.7,Clear,None,Monthly Pass,No,4.4,0,7,3,2-5 min,2,60-80%,No
+PT0139,2026-10-17,Oct,Saturday,Weekend,Evening,LRT,L01,City Centre,Shopping,636,118.0,3.1,13.5,29.6,11.7,Heavy Rain,None,Senior,Yes,3.4,10,10,3,10-15 min,4,>100%,Yes
+PT0140,2026-03-28,Mar,Saturday,Weekend,Evening,LRT,L02,Tourist,Shopping,750,118.0,8.2,3.6,33.9,16.1,Light Rain,None,Normal,No,3.2,5,3,3,2-5 min,2,>100%,Yes
+PT0141,2026-07-05,Jul,Sunday,Weekend,Morning,LRT,L03,Shopping,Residential,429,78.5,7.8,4.3,20.2,8.1,Clear,None,Normal,No,4.5,3,7,1,2-5 min,2,60-80%,No
+PT0142,2026-06-03,Jun,Wednesday,Weekday,Afternoon,MRT,M03,City Centre,Business,528,84.6,5.9,14.7,28.2,12.8,Clear,None,Concession,Yes,4.2,12,6,2,10-15 min,4,80-100%,No
+PT0143,2026-09-30,Sep,Wednesday,Weekday,Evening,Bus,B01,City Centre,Shopping,238,93.2,11.0,10.1,34.5,12.0,Clear,None,Concession,No,3.6,7,9,3,10-15 min,4,80-100%,No
+PT0144,2026-08-24,Aug,Monday,Weekday,Afternoon,Bus,B04,Tourist,City Centre,213,82.0,11.8,5.4,16.0,6.4,Clear,None,Senior,No,4.2,3,8,2,5-10 min,3,80-100%,No
+PT0145,2026-06-12,Jun,Friday,Weekday,Afternoon,LRT,L03,City Centre,Business,455,90.1,9.1,4.0,25.5,10.8,Heavy Rain,None,Normal,No,4.4,6,6,2,2-5 min,2,80-100%,No
+PT0146,2026-12-02,Dec,Wednesday,Weekday,Morning,MRT,M01,Business,City Centre,510,79.8,4.5,5.5,30.8,15.9,Clear,None,Monthly Pass,No,5.0,6,12,1,5-10 min,3,60-80%,No
+PT0147,2026-03-27,Mar,Friday,Public Holiday,Afternoon,Bus,B03,Shopping,City Centre,200,74.3,13.3,8.6,60.0,21.8,Clear,None,Normal,No,3.7,4,3,2,5-10 min,3,60-80%,No
+PT0148,2026-12-14,Dec,Monday,Weekday,Night,LRT,L02,Tourist,City Centre,292,55.4,7.9,13.1,39.0,17.3,Heavy Rain,None,Normal,Yes,3.6,12,12,4,10-15 min,4,<60%,No
+PT0149,2026-09-19,Sep,Saturday,Weekend,Evening,Bus,B04,Business,City Centre,273,105.8,9.0,7.1,12.1,5.0,Clear,None,Concession,No,3.3,11,9,3,5-10 min,3,>100%,Yes
+PT0150,2026-05-20,May,Wednesday,Weekday,Evening,MRT,M01,City Centre,Residential,504,85.0,4.4,3.4,19.2,11.1,Clear,None,Normal,No,4.5,2,5,3,2-5 min,2,80-100%,No
+PT0151,2026-02-19,Feb,Thursday,Weekday,Night,Bus,B04,Tourist,Residential,143,50.7,9.8,1.8,9.8,5.4,Clear,None,Normal,No,4.1,0,2,4,0-2 min,1,<60%,No
+PT0152,2026-09-07,Sep,Monday,Weekday,Evening,MRT,M01,Residential,Tourist,520,86.5,5.9,2.5,17.8,13.1,Clear,None,Normal,No,4.6,4,9,3,2-5 min,2,80-100%,No
+PT0153,2026-01-20,Jan,Tuesday,Weekday,Afternoon,Bus,B02,Business,Shopping,147,54.1,12.6,7.8,35.5,12.4,Light Rain,Sports,Normal,No,3.7,3,1,2,5-10 min,3,<60%,No
+PT0154,2026-10-20,Oct,Tuesday,Weekday,Morning,Bus,B03,Residential,Shopping,259,102.3,11.4,15.6,57.6,18.2,Light Rain,None,Normal,No,3.0,14,10,1,15+ min,5,>100%,Yes
+PT0155,2026-09-08,Sep,Tuesday,Public Holiday,Morning,LRT,L02,Business,Business,326,58.6,8.1,3.3,32.7,16.4,Clear,None,Monthly Pass,No,5.0,5,9,1,2-5 min,2,<60%,No
+PT0156,2026-06-01,Jun,Monday,Weekday,Evening,Bus,B04,City Centre,Business,293,114.7,7.9,4.6,15.8,6.7,Clear,None,Normal,No,3.4,7,6,3,2-5 min,2,>100%,Yes
+PT0157,2026-03-11,Mar,Wednesday,Weekday,Night,MRT,M03,Residential,Business,243,38.4,5.0,4.9,28.2,14.4,Clear,None,Normal,No,4.5,3,3,4,2-5 min,2,<60%,No
+PT0158,2026-05-16,May,Saturday,Weekend,Evening,MRT,M03,Residential,Shopping,820,118.0,6.7,4.3,30.3,15.3,Clear,Concert,Monthly Pass,No,3.7,10,5,3,2-5 min,2,>100%,Yes
+PT0159,2026-12-27,Dec,Sunday,Weekend,Afternoon,Bus,B03,Residential,City Centre,193,74.3,13.1,15.7,46.7,16.5,Clear,None,Normal,Yes,3.6,9,12,2,15+ min,5,60-80%,No
+PT0160,2026-12-04,Dec,Friday,Public Holiday,Afternoon,Bus,B02,City Centre,Education,156,57.9,11.7,9.0,28.5,10.3,Light Rain,None,Normal,No,3.8,5,12,2,5-10 min,3,<60%,No
+PT0161,2026-11-15,Nov,Sunday,Weekend,Evening,KTM,K02,Tourist,Business,254,60.1,20.2,9.6,59.5,41.1,Light Rain,Sports,Concession,No,4.7,5,11,3,5-10 min,3,60-80%,No
+PT0162,2026-09-12,Sep,Saturday,Weekend,Evening,KTM,K02,Tourist,Residential,309,71.8,20.3,5.6,54.4,40.7,Clear,None,Normal,No,3.8,4,9,3,5-10 min,3,60-80%,No
+PT0163,2026-04-14,Apr,Tuesday,Weekday,Morning,MRT,M01,Education,Shopping,495,78.7,4.1,0.0,31.2,19.6,Light Rain,None,Concession,No,4.3,6,4,1,0-2 min,1,60-80%,No
+PT0164,2026-12-21,Dec,Monday,Weekday,Evening,MRT,M01,Shopping,City Centre,572,97.8,4.7,7.4,37.6,18.6,Clear,None,Concession,Yes,4.3,10,12,3,5-10 min,3,80-100%,No
+PT0165,2026-08-21,Aug,Friday,Weekday,Morning,MRT,M01,City Centre,Tourist,449,67.9,3.0,1.4,29.6,17.8,Clear,None,Normal,No,4.5,1,8,1,0-2 min,1,60-80%,No
+PT0166,2026-03-02,Mar,Monday,Weekday,Night,MRT,M01,Tourist,City Centre,328,52.0,7.4,3.4,27.8,16.2,Heavy Rain,None,Normal,No,4.2,1,3,4,2-5 min,2,<60%,No
+PT0167,2026-09-08,Sep,Tuesday,Weekday,Afternoon,KTM,K01,Education,Residential,323,74.2,18.0,5.9,44.6,31.2,Clear,None,Senior,No,4.3,0,9,2,5-10 min,3,60-80%,No
+PT0168,2026-11-03,Nov,Tuesday,Weekday,Night,Bus,B04,Education,Education,155,66.5,11.1,11.4,20.6,5.1,Heavy Rain,None,Monthly Pass,No,3.7,7,11,4,10-15 min,4,60-80%,No
+PT0169,2026-03-31,Mar,Tuesday,Weekday,Night,Bus,B03,Residential,City Centre,187,74.7,11.2,8.1,61.2,22.8,Light Rain,None,Senior,No,4.2,4,3,4,5-10 min,3,60-80%,No
+PT0170,2026-03-07,Mar,Saturday,Weekend,Evening,MRT,M01,Residential,Shopping,687,110.0,6.3,17.7,28.7,13.0,Clear,None,Normal,Yes,2.8,17,3,3,15+ min,5,>100%,Yes
+PT0171,2026-05-30,May,Saturday,Weekend,Morning,KTM,K01,Business,Residential,363,80.0,15.7,7.5,41.2,31.5,Light Rain,None,Concession,No,3.8,4,5,1,5-10 min,3,60-80%,No
+PT0172,2026-04-07,Apr,Tuesday,Weekday,Evening,Bus,B04,City Centre,Shopping,222,79.8,8.0,19.1,31.6,7.8,Clear,None,Monthly Pass,Yes,3.2,12,4,3,15+ min,5,60-80%,No
+PT0173,2026-05-09,May,Saturday,Weekend,Afternoon,Bus,B02,City Centre,Residential,184,78.3,11.4,11.5,34.5,13.2,Heavy Rain,None,Monthly Pass,No,4.1,6,5,2,10-15 min,4,60-80%,No
+PT0174,2026-07-23,Jul,Thursday,Weekday,Evening,MRT,M03,Residential,Residential,452,66.0,4.7,1.1,44.6,22.0,Clear,None,Normal,No,4.2,0,7,3,0-2 min,1,60-80%,No
+PT0175,2026-01-29,Jan,Thursday,Weekday,Evening,Bus,B01,Residential,City Centre,306,118.0,12.4,7.5,47.5,15.7,Light Rain,None,Monthly Pass,No,3.9,7,1,3,5-10 min,3,>100%,Yes
+PT0176,2026-07-15,Jul,Wednesday,Weekday,Evening,Bus,B01,Residential,City Centre,300,118.0,11.0,4.3,27.0,10.8,Clear,None,Normal,No,3.6,7,7,3,2-5 min,2,>100%,Yes
+PT0177,2026-01-22,Jan,Thursday,Weekday,Evening,LRT,L03,City Centre,Business,595,104.5,6.1,3.5,14.9,5.8,Light Rain,None,Normal,No,4.4,6,1,3,2-5 min,2,>100%,Yes
+PT0178,2026-10-18,Oct,Sunday,Weekend,Evening,LRT,L01,City Centre,Business,283,43.5,6.7,4.9,19.7,8.8,Light Rain,None,Normal,No,3.9,3,10,3,2-5 min,2,<60%,No
+PT0179,2026-10-05,Oct,Monday,Weekday,Evening,Bus,B03,City Centre,Education,329,118.0,10.6,11.3,50.9,16.5,Clear,None,Normal,No,3.2,10,10,3,10-15 min,4,>100%,Yes
+PT0180,2026-02-02,Feb,Monday,Weekday,Morning,Bus,B01,City Centre,Business,281,116.4,10.7,5.9,15.7,5.4,Clear,None,Monthly Pass,No,3.7,6,2,1,5-10 min,3,>100%,Yes
+PT0181,2026-04-24,Apr,Friday,Public Holiday,Morning,LRT,L02,Business,City Centre,425,76.8,8.9,0.0,31.0,16.4,Clear,None,Concession,No,4.0,2,4,1,0-2 min,1,60-80%,No
+PT0182,2026-06-17,Jun,Wednesday,Weekday,Afternoon,Bus,B04,Business,Shopping,179,64.3,9.8,5.4,12.5,3.5,Clear,None,Normal,No,4.2,3,6,2,5-10 min,3,60-80%,No
+PT0183,2026-08-17,Aug,Monday,Weekday,Afternoon,MRT,M01,Tourist,Shopping,322,54.3,7.2,3.4,35.0,18.4,Clear,None,Normal,No,4.5,0,8,2,2-5 min,2,<60%,No
+PT0184,2026-11-14,Nov,Saturday,Weekend,Afternoon,Bus,B03,Shopping,City Centre,179,70.8,12.7,17.9,62.1,21.3,Heavy Rain,None,Concession,No,3.9,6,11,2,15+ min,5,60-80%,No
+PT0185,2026-06-11,Jun,Thursday,Weekday,Evening,LRT,L01,Education,Residential,462,84.5,3.0,7.2,28.0,9.1,Clear,None,Normal,No,4.4,8,6,3,5-10 min,3,80-100%,No
+PT0186,2026-08-16,Aug,Sunday,Weekend,Evening,Bus,B04,Residential,Tourist,455,118.0,10.6,6.8,23.3,5.9,Clear,None,Normal,No,3.4,4,8,3,5-10 min,3,>100%,Yes
+PT0187,2026-12-03,Dec,Thursday,Public Holiday,Evening,KTM,K02,Education,Residential,281,65.8,23.0,7.2,55.1,39.6,Clear,None,Concession,No,4.1,5,12,3,5-10 min,3,60-80%,No
+PT0188,2026-11-26,Nov,Thursday,Weekday,Afternoon,MRT,M02,Business,Residential,527,77.2,10.7,1.6,37.3,22.4,Light Rain,None,Normal,No,3.8,0,11,2,0-2 min,1,60-80%,No
+PT0189,2026-08-16,Aug,Sunday,Weekend,Evening,LRT,L01,City Centre,Education,295,61.1,6.5,1.0,32.2,15.3,Clear,None,Normal,No,4.3,1,8,3,0-2 min,1,60-80%,No
+PT0190,2026-11-19,Nov,Thursday,Weekday,Evening,KTM,K01,Business,City Centre,548,118.0,14.1,3.5,35.0,30.0,Clear,None,Normal,No,3.5,6,11,3,2-5 min,2,>100%,Yes
+PT0191,2026-05-17,May,Sunday,Weekend,Morning,MRT,M01,City Centre,Residential,533,84.3,3.2,8.4,26.2,14.6,Light Rain,None,Normal,No,4.6,6,5,1,5-10 min,3,80-100%,No
+PT0192,2026-07-22,Jul,Wednesday,Weekday,Evening,KTM,K01,City Centre,Education,723,118.0,19.3,4.7,46.2,31.8,Clear,None,Normal,No,3.7,5,7,3,2-5 min,2,>100%,Yes
+PT0193,2026-06-21,Jun,Sunday,Weekend,Evening,MRT,M02,City Centre,Residential,551,93.4,6.8,2.6,32.9,20.7,Clear,None,Normal,No,4.0,3,6,3,2-5 min,2,80-100%,No
+PT0194,2026-01-02,Jan,Friday,Weekday,Afternoon,LRT,L03,Residential,Tourist,340,59.5,7.6,2.1,19.4,8.4,Light Rain,None,Normal,No,4.0,4,1,2,2-5 min,2,<60%,No
+PT0195,2026-08-24,Aug,Monday,Weekday,Night,Bus,B02,Residential,Residential,134,51.8,11.1,7.2,35.9,12.2,Clear,None,Normal,No,3.3,10,8,4,5-10 min,3,<60%,No
+PT0196,2026-06-08,Jun,Monday,Weekday,Morning,Bus,B01,Education,Business,336,118.0,9.5,4.8,29.1,10.6,Clear,None,Monthly Pass,No,3.2,10,6,1,2-5 min,2,>100%,Yes
+PT0197,2026-12-19,Dec,Saturday,Public Holiday,Afternoon,MRT,M01,Shopping,Education,330,54.4,8.5,3.8,35.5,22.3,Clear,None,Senior,No,4.9,1,12,2,2-5 min,2,<60%,No
+PT0198,2026-05-29,May,Friday,Weekday,Evening,Bus,B04,Business,City Centre,273,101.1,8.3,9.3,11.2,3.5,Light Rain,None,Normal,No,3.3,6,5,3,5-10 min,3,>100%,Yes
+PT0199,2026-12-06,Dec,Sunday,Weekend,Afternoon,LRT,L02,Business,City Centre,426,76.1,9.5,6.7,38.2,17.5,Heavy Rain,None,Monthly Pass,No,3.5,3,12,2,5-10 min,3,60-80%,No
+PT0200,2026-11-11,Nov,Wednesday,Weekday,Morning,Bus,B02,Business,Tourist,228,89.0,8.3,4.7,32.7,13.4,Light Rain,None,Normal,No,3.6,9,11,1,2-5 min,2,80-100%,No
+PT0201,2026-02-15,Feb,Sunday,Weekend,Night,LRT,L01,Shopping,Residential,262,48.7,8.9,5.4,27.4,12.6,Light Rain,None,Normal,No,4.4,1,2,4,5-10 min,3,<60%,No
+PT0202,2026-01-24,Jan,Saturday,Weekend,Morning,LRT,L01,Residential,Education,287,51.8,6.3,5.8,35.5,15.3,Clear,None,Normal,No,4.1,7,1,1,5-10 min,3,<60%,No
+PT0203,2026-03-11,Mar,Wednesday,Weekday,Night,Bus,B03,Tourist,Education,152,50.9,13.9,22.1,57.6,19.2,Clear,None,Normal,Yes,3.2,15,3,4,15+ min,5,<60%,No
+PT0204,2026-03-06,Mar,Friday,Weekday,Evening,LRT,L02,Tourist,Shopping,770,118.0,7.0,4.3,34.6,14.4,Clear,Sports,Senior,No,3.7,4,3,3,2-5 min,2,>100%,Yes
+PT0205,2026-04-19,Apr,Sunday,Weekend,Night,KTM,K02,Education,City Centre,162,33.7,22.6,7.7,57.0,38.5,Clear,Festival,Monthly Pass,No,4.0,2,4,4,5-10 min,3,<60%,No
+PT0206,2026-12-28,Dec,Monday,Weekday,Afternoon,LRT,L01,City Centre,Tourist,335,58.5,8.8,4.6,24.8,12.4,Clear,None,Monthly Pass,No,4.5,0,12,2,2-5 min,2,<60%,No
+PT0207,2026-09-20,Sep,Sunday,Weekend,Morning,MRT,M01,Business,Shopping,680,109.4,4.7,0.0,37.6,20.2,Clear,None,Concession,No,4.1,6,9,1,0-2 min,1,>100%,Yes
+PT0208,2026-10-10,Oct,Saturday,Weekend,Evening,KTM,K02,Residential,Shopping,348,79.7,19.1,7.5,58.8,44.3,Clear,None,Monthly Pass,No,3.6,7,10,3,5-10 min,3,60-80%,No
+PT0209,2026-07-08,Jul,Wednesday,Weekday,Morning,MRT,M02,Tourist,Shopping,549,86.2,5.6,5.2,41.9,22.7,Light Rain,None,Monthly Pass,No,3.6,2,7,1,5-10 min,3,80-100%,No
+PT0210,2026-02-24,Feb,Tuesday,Weekday,Afternoon,Bus,B02,Education,Residential,228,86.9,10.8,6.2,28.7,10.5,Clear,None,Normal,No,4.1,5,2,2,5-10 min,3,80-100%,No
+PT0211,2026-04-22,Apr,Wednesday,Weekday,Morning,Bus,B01,Business,Shopping,228,88.1,11.5,10.4,22.8,4.8,Light Rain,None,Monthly Pass,No,3.2,3,4,1,10-15 min,4,80-100%,No
+PT0212,2026-08-14,Aug,Friday,Weekday,Evening,MRT,M01,Tourist,City Centre,814,118.0,5.5,3.3,31.0,18.8,Clear,None,Monthly Pass,No,4.0,5,8,3,2-5 min,2,>100%,Yes
+PT0213,2026-01-04,Jan,Sunday,Weekend,Evening,Bus,B03,Business,Business,215,86.7,12.8,11.3,61.4,21.2,Clear,None,Monthly Pass,No,4.2,4,1,3,10-15 min,4,80-100%,No
+PT0214,2026-02-17,Feb,Tuesday,Public Holiday,Night,Bus,B01,City Centre,Education,95,35.1,15.3,5.4,16.2,6.0,Clear,None,Normal,No,3.8,1,2,4,5-10 min,3,<60%,No
+PT0215,2026-07-18,Jul,Saturday,Weekend,Afternoon,MRT,M03,Residential,Tourist,540,90.6,7.9,1.4,28.6,15.0,Clear,None,Senior,No,3.8,2,7,2,0-2 min,1,80-100%,No
+PT0216,2026-10-02,Oct,Friday,Weekday,Night,Bus,B01,Business,Education,144,51.7,11.3,5.4,39.5,14.2,Clear,None,Senior,No,4.1,2,10,4,5-10 min,3,<60%,No
+PT0217,2026-07-23,Jul,Thursday,Weekday,Afternoon,MRT,M01,City Centre,Shopping,411,61.6,6.6,5.5,35.0,18.6,Clear,None,Normal,No,3.9,0,7,2,5-10 min,3,60-80%,No
+PT0218,2026-11-02,Nov,Monday,Weekday,Afternoon,MRT,M02,Residential,Shopping,350,55.4,6.3,2.3,38.5,23.5,Clear,None,Concession,No,4.4,6,11,2,2-5 min,2,<60%,No
+PT0219,2026-12-13,Dec,Sunday,Weekend,Evening,Bus,B03,City Centre,Shopping,392,118.0,9.4,27.5,67.4,20.3,Heavy Rain,None,Normal,Yes,2.4,25,12,3,15+ min,5,>100%,Yes
+PT0220,2026-01-14,Jan,Wednesday,Weekday,Evening,LRT,L02,Residential,Business,477,82.8,7.4,8.4,45.0,21.8,Clear,None,Normal,No,3.5,4,1,3,5-10 min,3,80-100%,No
+PT0221,2026-05-24,May,Sunday,Weekend,Morning,LRT,L03,Residential,Shopping,579,108.0,5.5,5.0,22.9,12.4,Clear,None,Normal,No,3.8,3,5,1,2-5 min,2,>100%,Yes
+PT0222,2026-11-13,Nov,Friday,Weekday,Evening,Bus,B03,Shopping,Business,339,118.0,9.0,25.1,63.5,21.2,Light Rain,None,Monthly Pass,Yes,2.5,18,11,3,15+ min,5,>100%,Yes
+PT0223,2026-03-03,Mar,Tuesday,Weekday,Morning,MRT,M03,City Centre,Business,602,96.8,4.2,2.7,20.5,12.6,Clear,None,Concession,No,4.4,5,3,1,2-5 min,2,80-100%,No
+PT0224,2026-02-10,Feb,Tuesday,Weekday,Afternoon,MRT,M02,City Centre,Business,380,62.3,7.5,2.0,41.8,25.7,Clear,None,Normal,No,4.2,1,2,2,0-2 min,1,60-80%,No
+PT0225,2026-10-24,Oct,Saturday,Weekend,Morning,KTM,K02,City Centre,Residential,325,88.0,22.6,8.3,60.4,46.7,Clear,None,Normal,No,3.6,7,10,1,5-10 min,3,80-100%,No
+PT0226,2026-12-07,Dec,Monday,Weekday,Afternoon,Bus,B04,Business,Education,251,96.7,8.2,11.1,30.8,10.9,Light Rain,None,Concession,No,3.4,6,12,2,10-15 min,4,80-100%,No
+PT0227,2026-04-24,Apr,Friday,Weekday,Afternoon,MRT,M01,City Centre,Education,610,98.6,7.6,4.7,38.6,19.9,Light Rain,None,Monthly Pass,No,3.7,1,4,2,2-5 min,2,80-100%,No
+PT0228,2026-02-09,Feb,Monday,Weekday,Afternoon,MRT,M02,Education,Residential,444,70.8,6.9,3.5,34.6,24.1,Clear,None,Senior,No,4.0,4,2,2,2-5 min,2,60-80%,No
+PT0229,2026-12-12,Dec,Saturday,Weekend,Night,MRT,M01,Education,Business,184,30.6,6.6,5.1,34.5,18.7,Light Rain,None,Normal,No,3.8,0,12,4,5-10 min,3,<60%,No
+PT0230,2026-02-08,Feb,Sunday,Weekend,Evening,KTM,K02,Business,City Centre,415,91.8,24.1,4.3,54.2,44.3,Clear,None,Monthly Pass,No,3.8,4,2,3,2-5 min,2,80-100%,No
+PT0231,2026-11-27,Nov,Friday,Weekday,Morning,Bus,B02,Shopping,Tourist,163,66.9,6.4,14.4,42.6,13.7,Heavy Rain,None,Senior,No,3.2,10,11,1,10-15 min,4,60-80%,No
+PT0232,2026-06-17,Jun,Wednesday,Weekday,Night,KTM,K01,Residential,City Centre,179,41.4,19.9,3.2,45.4,33.1,Clear,None,Senior,No,3.8,8,6,4,2-5 min,2,<60%,No
+PT0233,2026-07-12,Jul,Sunday,Weekend,Afternoon,KTM,K02,Residential,Education,161,35.2,19.6,10.1,62.4,44.6,Light Rain,None,Normal,No,4.2,4,7,2,10-15 min,4,<60%,No
+PT0234,2026-02-13,Feb,Friday,Weekday,Evening,LRT,L02,Residential,Education,757,118.0,5.1,4.2,39.9,17.3,Heavy Rain,None,Concession,No,3.7,5,2,3,2-5 min,2,>100%,Yes
+PT0235,2026-09-20,Sep,Sunday,Weekend,Morning,MRT,M01,Education,Tourist,757,118.0,7.5,0.0,28.1,15.3,Clear,None,Concession,No,3.0,5,9,1,0-2 min,1,>100%,Yes
+PT0236,2026-02-05,Feb,Thursday,Weekday,Evening,LRT,L02,Tourist,City Centre,596,107.2,5.8,3.3,30.1,16.0,Light Rain,None,Normal,No,4.2,9,2,3,2-5 min,2,>100%,Yes
+PT0237,2026-03-13,Mar,Friday,Weekday,Morning,LRT,L01,Residential,Business,602,107.6,5.6,2.6,25.8,10.5,Clear,None,Concession,No,4.2,0,3,1,2-5 min,2,>100%,Yes
+PT0238,2026-02-01,Feb,Sunday,Weekend,Night,MRT,M01,Business,Tourist,364,56.2,4.5,1.9,29.0,17.4,Clear,None,Normal,No,3.8,0,2,4,0-2 min,1,<60%,No
+PT0239,2026-12-08,Dec,Tuesday,Weekday,Morning,Bus,B01,Residential,Shopping,242,97.5,11.0,9.0,15.5,3.5,Light Rain,None,Monthly Pass,No,3.6,5,12,1,5-10 min,3,80-100%,No
+PT0240,2026-04-08,Apr,Wednesday,Weekday,Night,Bus,B02,Residential,Business,126,43.9,10.8,6.3,39.1,14.0,Clear,None,Senior,No,3.8,1,4,4,5-10 min,3,<60%,No
+PT0241,2026-12-06,Dec,Sunday,Weekend,Evening,MRT,M01,Business,Residential,685,107.9,4.2,6.9,34.1,17.5,Heavy Rain,None,Normal,No,3.9,6,12,3,5-10 min,3,>100%,Yes
+PT0242,2026-07-01,Jul,Wednesday,Weekday,Night,LRT,L01,Shopping,Education,327,65.6,6.3,2.1,17.7,9.5,Clear,None,Monthly Pass,No,4.2,0,7,4,2-5 min,2,60-80%,No
+PT0243,2026-11-24,Nov,Tuesday,Weekday,Morning,MRT,M01,Tourist,Residential,402,68.2,3.8,3.0,34.3,17.7,Clear,Concert,Monthly Pass,No,3.9,0,11,1,2-5 min,2,60-80%,No
+PT0244,2026-09-07,Sep,Monday,Weekday,Morning,KTM,K02,Tourist,Residential,372,86.0,19.8,8.2,57.1,43.3,Clear,None,Normal,No,4.1,4,9,1,5-10 min,3,80-100%,No
+PT0245,2026-12-25,Dec,Friday,Weekday,Afternoon,MRT,M03,Business,Residential,401,63.3,5.3,4.0,23.1,12.8,Light Rain,None,Normal,No,4.1,2,12,2,2-5 min,2,60-80%,No
+PT0246,2026-03-21,Mar,Saturday,Weekend,Evening,LRT,L03,City Centre,Residential,553,99.6,7.1,6.0,32.6,15.4,Heavy Rain,None,Senior,No,3.7,5,3,3,5-10 min,3,80-100%,No
+PT0247,2026-09-22,Sep,Tuesday,Weekday,Afternoon,MRT,M02,Residential,Business,525,86.8,6.4,3.3,33.1,20.8,Clear,None,Normal,No,4.3,3,9,2,2-5 min,2,80-100%,No
+PT0248,2026-04-24,Apr,Friday,Weekday,Morning,LRT,L01,Residential,Residential,400,69.5,6.1,2.9,20.4,7.6,Clear,None,Normal,No,4.3,6,4,1,2-5 min,2,60-80%,No
+PT0249,2026-08-01,Aug,Saturday,Weekend,Evening,KTM,K02,Residential,Business,200,42.3,20.4,3.0,53.8,43.7,Clear,None,Normal,No,4.3,1,8,3,2-5 min,2,<60%,No
+PT0250,2026-09-08,Sep,Tuesday,Weekday,Afternoon,MRT,M03,Residential,Residential,366,63.1,6.5,2.8,23.4,14.9,Clear,None,Monthly Pass,No,4.3,1,9,2,2-5 min,2,60-80%,No
+PT0251,2026-07-12,Jul,Sunday,Weekend,Afternoon,Bus,B01,Education,Residential,149,58.9,10.4,10.1,35.7,12.2,Heavy Rain,None,Concession,No,3.7,6,7,2,10-15 min,4,<60%,No
+PT0252,2026-12-12,Dec,Saturday,Weekend,Evening,Bus,B03,Business,Tourist,334,118.0,10.0,8.4,46.7,19.2,Clear,None,Normal,No,3.8,13,12,3,5-10 min,3,>100%,Yes
+PT0253,2026-05-28,May,Thursday,Weekday,Afternoon,KTM,K02,City Centre,Residential,277,61.3,21.8,6.8,52.4,36.0,Clear,None,Concession,No,3.9,5,5,2,5-10 min,3,60-80%,No
+PT0254,2026-08-23,Aug,Sunday,Weekend,Afternoon,LRT,L01,Tourist,Education,284,50.1,7.0,6.3,39.8,18.5,Light Rain,None,Normal,No,4.4,3,8,2,5-10 min,3,<60%,No
+PT0255,2026-03-05,Mar,Thursday,Weekday,Morning,Bus,B01,Shopping,City Centre,291,111.2,8.5,5.5,29.3,10.0,Clear,None,Monthly Pass,No,3.6,8,3,1,5-10 min,3,>100%,Yes
+PT0256,2026-05-15,May,Friday,Weekday,Night,Bus,B03,Business,City Centre,157,57.3,11.2,12.0,60.6,21.6,Light Rain,None,Normal,No,3.7,7,5,4,10-15 min,4,<60%,No
+PT0257,2026-05-12,May,Tuesday,Weekday,Evening,Bus,B01,Business,Tourist,251,101.6,8.7,8.2,18.5,8.0,Clear,None,Monthly Pass,No,3.7,6,5,3,5-10 min,3,>100%,Yes
+PT0258,2026-06-29,Jun,Monday,Weekday,Afternoon,LRT,L02,Residential,Business,286,54.7,7.8,5.3,47.5,22.5,Clear,None,Monthly Pass,No,4.7,5,6,2,5-10 min,3,<60%,No
+PT0259,2026-05-10,May,Sunday,Weekend,Afternoon,Bus,B01,Residential,Tourist,276,106.0,12.8,9.1,20.4,5.4,Clear,None,Normal,No,3.7,6,5,2,5-10 min,3,>100%,Yes
+PT0260,2026-04-15,Apr,Wednesday,Weekday,Morning,LRT,L02,Education,Residential,494,100.4,6.5,3.5,28.5,16.8,Light Rain,None,Monthly Pass,No,4.0,0,4,1,2-5 min,2,>100%,Yes
+PT0261,2026-05-04,May,Monday,Weekday,Afternoon,MRT,M03,Residential,Shopping,469,70.7,4.4,5.0,17.9,10.8,Heavy Rain,None,Normal,No,4.6,3,5,2,2-5 min,2,60-80%,No
+PT0262,2026-03-28,Mar,Saturday,Weekend,Evening,KTM,K02,Education,City Centre,380,89.5,19.8,10.1,55.8,44.3,Light Rain,Festival,Normal,No,3.9,8,3,3,10-15 min,4,80-100%,No
+PT0263,2026-08-18,Aug,Tuesday,Weekday,Afternoon,MRT,M02,Residential,City Centre,447,76.1,5.1,0.2,39.4,23.4,Clear,None,Normal,No,4.3,5,8,2,0-2 min,1,60-80%,No
+PT0264,2026-02-02,Feb,Monday,Weekday,Afternoon,Bus,B02,Residential,Business,223,90.4,11.2,5.7,40.2,14.8,Clear,None,Monthly Pass,No,4.1,4,2,2,5-10 min,3,80-100%,No
+PT0265,2026-03-10,Mar,Tuesday,Weekday,Morning,KTM,K02,Shopping,Tourist,267,62.6,19.5,8.6,55.0,41.7,Clear,None,Normal,No,4.8,5,3,1,5-10 min,3,60-80%,No
+PT0266,2026-09-01,Sep,Tuesday,Weekday,Morning,Bus,B04,Education,City Centre,315,118.0,7.9,12.5,41.0,12.6,Heavy Rain,None,Normal,No,3.1,13,9,1,10-15 min,4,>100%,Yes
+PT0267,2026-08-24,Aug,Monday,Weekday,Afternoon,MRT,M02,Residential,Residential,397,58.2,8.0,0.0,43.6,24.4,Clear,Exhibition,Normal,No,4.9,0,8,2,0-2 min,1,<60%,No
+PT0268,2026-02-28,Feb,Saturday,Weekend,Afternoon,LRT,L01,Business,Shopping,581,107.3,6.7,4.3,16.3,8.2,Clear,None,Normal,No,4.0,7,2,2,2-5 min,2,>100%,Yes
+PT0269,2026-06-30,Jun,Tuesday,Weekday,Morning,MRT,M01,Residential,Shopping,493,85.4,9.1,3.8,29.2,17.5,Clear,None,Concession,No,5.0,4,6,1,2-5 min,2,80-100%,No
+PT0270,2026-05-12,May,Tuesday,Weekday,Evening,LRT,L02,Shopping,City Centre,644,118.0,3.9,4.0,38.4,18.4,Clear,None,Monthly Pass,No,3.5,7,5,3,2-5 min,2,>100%,Yes
+PT0271,2026-02-04,Feb,Wednesday,Weekday,Afternoon,Bus,B02,City Centre,Education,243,94.2,14.0,5.6,30.9,11.0,Clear,None,Concession,No,3.7,3,2,2,5-10 min,3,80-100%,No
+PT0272,2026-02-15,Feb,Sunday,Weekend,Night,LRT,L03,Business,Residential,281,46.5,7.4,3.8,19.0,9.1,Clear,None,Normal,No,4.7,0,2,4,2-5 min,2,<60%,No
+PT0273,2026-03-16,Mar,Monday,Weekday,Morning,MRT,M03,Business,Shopping,589,91.0,6.5,3.5,28.0,15.3,Light Rain,None,Monthly Pass,No,4.4,3,3,1,2-5 min,2,80-100%,No
+PT0274,2026-04-07,Apr,Tuesday,Weekday,Morning,MRT,M01,City Centre,Residential,526,91.9,6.7,3.7,22.8,14.7,Light Rain,None,Normal,No,4.4,5,4,1,2-5 min,2,80-100%,No
+PT0275,2026-05-04,May,Monday,Weekday,Morning,Bus,B04,Business,City Centre,317,118.0,7.3,8.6,20.9,5.1,Light Rain,None,Concession,No,3.0,9,5,1,5-10 min,3,>100%,Yes
+PT0276,2026-10-06,Oct,Tuesday,Weekday,Morning,MRT,M01,City Centre,Tourist,397,69.4,7.6,4.8,33.2,21.4,Clear,None,Normal,No,3.5,2,10,1,2-5 min,2,60-80%,No
+PT0277,2026-12-10,Dec,Thursday,Weekday,Afternoon,Bus,B01,City Centre,City Centre,177,54.2,12.6,9.6,32.0,10.6,Heavy Rain,None,Monthly Pass,No,3.9,0,12,2,5-10 min,3,<60%,No
+PT0278,2026-02-12,Feb,Thursday,Weekday,Morning,KTM,K02,Residential,City Centre,359,83.5,18.2,7.6,63.8,48.0,Light Rain,Exhibition,Normal,No,3.5,7,2,1,5-10 min,3,80-100%,No
+PT0279,2026-02-09,Feb,Monday,Weekday,Night,Bus,B01,Education,Shopping,46,18.0,13.8,13.0,41.8,12.2,Heavy Rain,None,Normal,No,3.9,4,2,4,10-15 min,4,<60%,No
+PT0280,2026-10-09,Oct,Friday,Public Holiday,Afternoon,Bus,B01,Residential,Education,160,68.2,16.9,9.1,18.5,6.0,Light Rain,None,Senior,No,4.0,2,10,2,5-10 min,3,60-80%,No
+PT0281,2026-07-28,Jul,Tuesday,Weekday,Evening,LRT,L02,City Centre,Education,722,118.0,7.4,9.3,37.1,18.3,Heavy Rain,None,Monthly Pass,No,3.3,11,7,3,5-10 min,3,>100%,Yes
+PT0282,2026-08-31,Aug,Monday,Public Holiday,Morning,MRT,M02,Business,Residential,524,89.5,5.8,4.5,41.3,22.8,Light Rain,None,Normal,No,4.2,4,8,1,2-5 min,2,80-100%,No
+PT0283,2026-12-21,Dec,Monday,Weekday,Afternoon,Bus,B03,Business,Shopping,155,59.8,11.1,16.1,59.5,18.1,Heavy Rain,None,Normal,No,4.0,13,12,2,15+ min,5,<60%,No
+PT0284,2026-11-29,Nov,Sunday,Weekend,Morning,Bus,B04,City Centre,Shopping,333,118.0,11.4,9.4,23.5,8.6,Clear,None,Monthly Pass,No,3.2,10,11,1,5-10 min,3,>100%,Yes
+PT0285,2026-04-25,Apr,Saturday,Weekend,Evening,Bus,B01,Residential,City Centre,328,118.0,13.5,5.2,31.3,12.5,Clear,None,Concession,No,3.0,10,4,3,5-10 min,3,>100%,Yes
+PT0286,2026-09-17,Sep,Thursday,Weekday,Evening,KTM,K02,Education,Residential,302,69.5,16.4,3.8,52.9,39.9,Clear,None,Monthly Pass,No,4.4,2,9,3,2-5 min,2,60-80%,No
+PT0287,2026-01-21,Jan,Wednesday,Weekday,Evening,LRT,L01,Residential,Shopping,489,91.6,3.0,1.6,29.6,16.0,Clear,None,Monthly Pass,No,4.6,2,1,3,0-2 min,1,80-100%,No
+PT0288,2026-05-18,May,Monday,Public Holiday,Afternoon,MRT,M01,City Centre,Education,259,46.0,9.3,0.8,36.0,18.8,Clear,None,Normal,No,4.2,0,5,2,0-2 min,1,<60%,No
+PT0289,2026-12-10,Dec,Thursday,Weekday,Morning,KTM,K02,Education,Shopping,270,58.8,17.7,8.3,55.4,41.7,Heavy Rain,None,Monthly Pass,No,3.8,2,12,1,5-10 min,3,<60%,No
+PT0290,2026-02-23,Feb,Monday,Weekday,Afternoon,Bus,B01,Residential,Education,307,112.9,11.3,4.7,26.4,8.7,Clear,None,Normal,No,3.9,2,2,2,2-5 min,2,>100%,Yes
+PT0291,2026-08-22,Aug,Saturday,Weekend,Afternoon,MRT,M03,Residential,Education,341,56.0,3.1,4.2,18.3,11.4,Light Rain,None,Monthly Pass,No,5.0,1,8,2,2-5 min,2,<60%,No
+PT0292,2026-11-12,Nov,Thursday,Weekday,Afternoon,KTM,K02,Residential,Tourist,224,57.8,24.7,5.4,52.7,35.4,Light Rain,None,Concession,No,3.8,0,11,2,5-10 min,3,<60%,No
+PT0293,2026-05-09,May,Saturday,Weekend,Evening,Bus,B02,Tourist,Residential,241,97.0,12.0,8.2,50.9,18.1,Clear,None,Concession,No,3.7,5,5,3,5-10 min,3,80-100%,No
+PT0294,2026-09-05,Sep,Saturday,Weekend,Morning,Bus,B03,Business,Shopping,442,118.0,13.6,11.2,56.8,20.1,Clear,None,Senior,No,3.4,9,9,1,10-15 min,4,>100%,Yes
+PT0295,2026-07-23,Jul,Thursday,Weekday,Morning,MRT,M02,City Centre,Residential,675,111.1,5.7,3.1,33.7,20.5,Clear,None,Monthly Pass,No,4.4,6,7,1,2-5 min,2,>100%,Yes
+PT0296,2026-11-07,Nov,Saturday,Weekend,Afternoon,LRT,L02,City Centre,Tourist,505,91.5,9.6,4.6,39.2,18.8,Light Rain,None,Concession,No,3.6,9,11,2,2-5 min,2,80-100%,No
+PT0297,2026-03-02,Mar,Monday,Weekday,Morning,Bus,B04,Residential,Business,247,98.0,9.5,5.0,17.8,4.0,Clear,None,Monthly Pass,No,3.5,4,3,1,2-5 min,2,80-100%,No
+PT0298,2026-08-24,Aug,Monday,Weekday,Afternoon,MRT,M03,Residential,Business,620,104.2,8.2,2.7,19.2,11.7,Clear,None,Normal,No,4.1,7,8,2,2-5 min,2,>100%,Yes
+PT0299,2026-02-10,Feb,Tuesday,Weekday,Morning,LRT,L03,Shopping,City Centre,704,118.0,3.0,6.1,25.2,11.3,Heavy Rain,None,Monthly Pass,No,3.6,10,2,1,5-10 min,3,>100%,Yes
+PT0300,2026-10-03,Oct,Saturday,Public Holiday,Morning,LRT,L03,Tourist,City Centre,449,81.1,5.6,0.8,11.2,6.8,Clear,None,Concession,No,4.4,4,10,1,0-2 min,1,80-100%,No
+PT0301,2026-12-29,Dec,Tuesday,Weekday,Afternoon,Bus,B02,City Centre,Tourist,166,65.1,11.0,6.7,22.5,8.1,Light Rain,None,Normal,No,3.4,4,12,2,5-10 min,3,60-80%,No
+PT0302,2026-10-26,Oct,Monday,Weekday,Evening,Bus,B02,Shopping,Education,271,107.3,11.6,6.5,37.9,13.3,Clear,None,Monthly Pass,No,3.4,10,10,3,5-10 min,3,>100%,Yes
+PT0303,2026-11-20,Nov,Friday,Weekday,Evening,LRT,L02,Shopping,Tourist,420,72.3,3.6,7.5,27.6,14.1,Clear,None,Monthly Pass,No,4.7,4,11,3,5-10 min,3,60-80%,No
+PT0304,2026-02-09,Feb,Monday,Weekday,Morning,KTM,K01,Residential,City Centre,505,116.8,18.6,4.6,39.7,31.2,Clear,Festival,Monthly Pass,No,3.1,4,2,1,2-5 min,2,>100%,Yes
+PT0305,2026-06-08,Jun,Monday,Weekday,Morning,KTM,K02,Shopping,City Centre,426,97.7,16.4,7.1,62.8,44.0,Clear,None,Concession,No,3.9,0,6,1,5-10 min,3,80-100%,No
+PT0306,2026-01-19,Jan,Monday,Weekday,Evening,LRT,L03,Business,Residential,546,105.4,5.4,4.4,31.3,13.7,Light Rain,None,Normal,No,3.7,8,1,3,2-5 min,2,>100%,Yes
+PT0307,2026-11-02,Nov,Monday,Weekday,Evening,Bus,B03,Business,City Centre,235,88.8,11.1,15.7,69.0,22.2,Heavy Rain,None,Concession,No,4.0,9,11,3,15+ min,5,80-100%,No
+PT0308,2026-11-22,Nov,Sunday,Weekend,Evening,LRT,L03,Tourist,Residential,485,95.1,8.3,3.0,16.7,5.9,Clear,None,Normal,No,4.0,4,11,3,2-5 min,2,80-100%,No
+PT0309,2026-10-01,Oct,Thursday,Weekday,Morning,KTM,K02,Tourist,Residential,300,71.0,17.6,5.4,58.7,46.2,Clear,None,Monthly Pass,No,4.1,1,10,1,5-10 min,3,60-80%,No
+PT0310,2026-01-20,Jan,Tuesday,Weekday,Afternoon,KTM,K01,Shopping,Tourist,209,52.5,17.0,4.0,36.3,28.2,Light Rain,None,Concession,No,3.6,5,1,2,2-5 min,2,<60%,No
+PT0311,2026-01-28,Jan,Wednesday,Weekday,Evening,MRT,M02,Residential,Business,414,60.9,5.2,1.3,36.7,23.0,Clear,None,Normal,No,4.5,2,1,3,0-2 min,1,60-80%,No
+PT0312,2026-02-24,Feb,Tuesday,Weekday,Afternoon,LRT,L03,Shopping,Business,469,87.7,5.1,1.7,29.7,15.9,Clear,None,Senior,No,4.6,2,2,2,0-2 min,1,80-100%,No
+PT0313,2026-06-08,Jun,Monday,Weekday,Morning,Bus,B01,Shopping,Business,281,111.1,7.9,8.8,35.6,12.5,Light Rain,None,Monthly Pass,No,3.0,5,6,1,5-10 min,3,>100%,Yes
+PT0314,2026-05-12,May,Tuesday,Weekday,Morning,LRT,L01,Residential,Business,557,99.9,6.5,5.6,26.8,11.1,Light Rain,None,Senior,No,2.7,4,5,1,5-10 min,3,80-100%,No
+PT0315,2026-10-29,Oct,Thursday,Weekday,Evening,Bus,B02,City Centre,Tourist,207,76.5,7.0,7.6,30.7,10.7,Light Rain,None,Normal,No,3.6,4,10,3,5-10 min,3,60-80%,No
+PT0316,2026-02-08,Feb,Sunday,Weekend,Night,MRT,M03,Business,Tourist,361,60.1,9.5,3.7,27.2,14.8,Clear,None,Normal,No,4.2,4,2,4,2-5 min,2,60-80%,No
+PT0317,2026-02-25,Feb,Wednesday,Public Holiday,Night,MRT,M01,Business,City Centre,370,55.8,5.1,5.1,27.6,15.9,Clear,Concert,Monthly Pass,No,4.5,5,2,4,5-10 min,3,<60%,No
+PT0318,2026-11-17,Nov,Tuesday,Weekday,Night,LRT,L03,Residential,City Centre,295,54.6,7.4,2.3,24.0,12.0,Clear,None,Normal,No,4.7,2,11,4,2-5 min,2,<60%,No
+PT0319,2026-10-15,Oct,Thursday,Weekday,Night,LRT,L02,Residential,Shopping,444,75.7,10.4,18.4,36.0,12.6,Heavy Rain,Sports,Normal,Yes,3.4,16,10,4,15+ min,5,60-80%,No
+PT0320,2026-01-16,Jan,Friday,Weekday,Evening,MRT,M01,Residential,Business,704,108.9,6.9,3.3,31.9,16.9,Light Rain,None,Monthly Pass,No,3.8,5,1,3,2-5 min,2,>100%,Yes
+PT0321,2026-05-05,May,Tuesday,Weekday,Morning,LRT,L02,City Centre,Business,481,90.5,4.5,4.9,35.9,16.4,Clear,Festival,Monthly Pass,No,3.8,2,5,1,2-5 min,2,80-100%,No
+PT0322,2026-05-04,May,Monday,Weekday,Afternoon,MRT,M01,Residential,City Centre,668,104.2,6.4,0.8,27.4,16.8,Light Rain,None,Senior,No,3.6,2,5,2,0-2 min,1,>100%,Yes
+PT0323,2026-11-16,Nov,Monday,Weekday,Afternoon,MRT,M03,Residential,Shopping,409,66.6,6.8,3.8,25.8,13.8,Clear,None,Concession,No,4.1,0,11,2,2-5 min,2,60-80%,No
+PT0324,2026-10-29,Oct,Thursday,Weekday,Evening,KTM,K02,Shopping,City Centre,465,108.9,19.2,6.4,49.5,36.2,Clear,None,Monthly Pass,No,3.6,4,10,3,5-10 min,3,>100%,Yes
+PT0325,2026-12-19,Dec,Saturday,Weekend,Morning,Bus,B04,Residential,Business,175,71.5,9.2,7.6,26.1,7.1,Clear,None,Senior,No,3.2,3,12,1,5-10 min,3,60-80%,No
+PT0326,2026-12-09,Dec,Wednesday,Public Holiday,Afternoon,Bus,B01,City Centre,Business,162,59.4,12.5,7.5,28.8,8.7,Clear,None,Normal,No,4.1,0,12,2,5-10 min,3,<60%,No
+PT0327,2026-09-27,Sep,Sunday,Weekend,Evening,MRT,M03,Residential,Education,441,76.4,3.9,7.1,22.8,13.2,Clear,None,Normal,No,4.4,4,9,3,5-10 min,3,60-80%,No
+PT0328,2026-09-14,Sep,Monday,Weekday,Evening,MRT,M01,Tourist,Education,560,89.5,3.0,1.2,27.4,16.8,Clear,None,Monthly Pass,No,3.9,5,9,3,0-2 min,1,80-100%,No
+PT0329,2026-02-16,Feb,Monday,Weekday,Morning,MRT,M02,Shopping,City Centre,725,111.5,5.7,4.0,41.4,24.2,Clear,None,Normal,No,3.0,1,2,1,2-5 min,2,>100%,Yes
+PT0330,2026-08-15,Aug,Saturday,Weekend,Morning,Bus,B03,Residential,Tourist,301,114.3,11.7,9.2,51.9,19.7,Light Rain,None,Senior,No,3.6,10,8,1,5-10 min,3,>100%,Yes
+PT0331,2026-10-20,Oct,Tuesday,Weekday,Evening,LRT,L03,City Centre,Residential,564,104.8,6.1,6.0,35.1,16.8,Light Rain,None,Monthly Pass,No,3.9,8,10,3,5-10 min,3,>100%,Yes
+PT0332,2026-07-25,Jul,Saturday,Weekend,Morning,MRT,M03,Business,Tourist,602,104.4,6.8,4.0,26.0,14.6,Clear,None,Normal,No,3.9,2,7,1,2-5 min,2,>100%,Yes
+PT0333,2026-06-08,Jun,Monday,Weekday,Morning,Bus,B01,Business,Shopping,180,73.0,11.0,9.5,35.1,10.7,Heavy Rain,None,Concession,No,4.1,6,6,1,5-10 min,3,60-80%,No
+PT0334,2026-05-10,May,Sunday,Weekend,Morning,LRT,L03,Residential,City Centre,488,89.0,6.4,5.3,10.8,9.1,Heavy Rain,None,Concession,No,4.3,6,5,1,5-10 min,3,80-100%,No
+PT0335,2026-12-08,Dec,Tuesday,Weekday,Morning,MRT,M03,Education,Shopping,413,61.8,3.9,1.2,20.2,11.9,Clear,None,Normal,No,4.3,0,12,1,0-2 min,1,60-80%,No
+PT0336,2026-07-07,Jul,Tuesday,Weekday,Afternoon,Bus,B02,Education,Shopping,152,55.7,10.7,7.3,28.3,8.5,Clear,None,Normal,No,3.8,3,7,2,5-10 min,3,<60%,No
+PT0337,2026-01-21,Jan,Wednesday,Weekday,Morning,KTM,K02,Tourist,Shopping,295,74.2,17.2,5.1,50.9,39.5,Light Rain,None,Monthly Pass,No,4.0,4,1,1,5-10 min,3,60-80%,No
+PT0338,2026-09-14,Sep,Monday,Weekday,Night,Bus,B04,City Centre,Education,187,71.1,10.3,5.2,16.1,6.4,Clear,None,Monthly Pass,No,3.7,3,9,4,5-10 min,3,60-80%,No
+PT0339,2026-07-27,Jul,Monday,Weekday,Morning,MRT,M01,City Centre,Residential,478,77.6,4.4,1.8,24.3,12.1,Clear,None,Senior,No,4.2,5,7,1,0-2 min,1,60-80%,No
+PT0340,2026-05-18,May,Monday,Weekday,Night,KTM,K01,Residential,Residential,183,51.8,19.0,14.9,42.3,30.9,Clear,None,Normal,Yes,3.6,14,5,4,10-15 min,4,<60%,No
+PT0341,2026-09-27,Sep,Sunday,Weekend,Morning,KTM,K01,Education,Residential,341,79.1,17.6,4.8,44.4,34.0,Clear,None,Normal,No,4.3,3,9,1,2-5 min,2,60-80%,No
+PT0342,2026-08-08,Aug,Saturday,Weekend,Morning,Bus,B01,City Centre,Residential,261,98.2,13.6,6.1,30.4,11.8,Clear,Exhibition,Normal,No,3.4,9,8,1,5-10 min,3,80-100%,No
+PT0343,2026-11-14,Nov,Saturday,Weekend,Afternoon,LRT,L01,City Centre,Tourist,529,102.4,5.5,2.5,41.2,19.1,Light Rain,None,Monthly Pass,No,4.1,5,11,2,2-5 min,2,>100%,Yes
+PT0344,2026-07-17,Jul,Friday,Weekday,Evening,Bus,B01,Residential,Business,319,116.8,10.3,6.9,33.9,14.0,Light Rain,None,Monthly Pass,No,3.8,5,7,3,5-10 min,3,>100%,Yes
+PT0345,2026-07-04,Jul,Saturday,Weekend,Morning,LRT,L03,Residential,Education,359,64.9,6.7,3.2,14.2,6.8,Clear,None,Concession,No,4.0,0,7,1,2-5 min,2,60-80%,No
+PT0346,2026-01-08,Jan,Thursday,Weekday,Night,LRT,L02,Shopping,Tourist,181,31.5,9.2,3.6,35.1,17.7,Clear,None,Normal,No,4.4,3,1,4,2-5 min,2,<60%,No
+PT0347,2026-01-18,Jan,Sunday,Weekend,Morning,MRT,M02,Business,City Centre,664,110.9,5.3,2.7,38.5,20.5,Clear,None,Normal,No,3.4,3,1,1,2-5 min,2,>100%,Yes
+PT0348,2026-03-14,Mar,Saturday,Weekend,Afternoon,Bus,B02,Residential,Tourist,296,114.2,12.7,3.4,40.8,13.9,Clear,None,Senior,No,4.4,3,3,2,2-5 min,2,>100%,Yes
+PT0349,2026-04-14,Apr,Tuesday,Weekday,Night,LRT,L02,Residential,Shopping,219,35.5,7.5,0.0,32.8,17.4,Clear,None,Senior,No,5.0,2,4,4,0-2 min,1,<60%,No
+PT0350,2026-10-24,Oct,Saturday,Weekend,Morning,LRT,L01,Shopping,Business,353,64.0,5.5,2.8,26.8,12.7,Clear,None,Normal,No,4.7,0,10,1,2-5 min,2,60-80%,No
+PT0351,2026-04-04,Apr,Saturday,Public Holiday,Night,Bus,B01,Business,City Centre,117,49.4,13.4,4.7,20.3,8.5,Clear,None,Normal,No,4.0,3,4,4,2-5 min,2,<60%,No
+PT0352,2026-05-29,May,Friday,Weekday,Morning,Bus,B03,Tourist,Business,312,118.0,8.3,8.9,63.3,23.3,Clear,None,Normal,No,3.6,4,5,1,5-10 min,3,>100%,Yes
+PT0353,2026-11-02,Nov,Monday,Weekday,Afternoon,KTM,K01,Education,Business,272,63.0,18.6,8.4,41.5,32.1,Heavy Rain,None,Monthly Pass,No,3.9,7,11,2,5-10 min,3,60-80%,No
+PT0354,2026-04-29,Apr,Wednesday,Weekday,Morning,Bus,B04,Residential,City Centre,261,95.3,12.1,8.1,37.3,11.9,Clear,None,Concession,No,3.8,7,4,1,5-10 min,3,80-100%,No
+PT0355,2026-10-05,Oct,Monday,Weekday,Afternoon,Bus,B04,Residential,City Centre,224,85.1,8.5,7.0,36.2,11.0,Clear,None,Normal,No,4.2,3,10,2,5-10 min,3,80-100%,No
+PT0356,2026-07-04,Jul,Saturday,Weekend,Afternoon,MRT,M01,City Centre,Business,314,53.5,8.4,1.4,34.0,20.6,Clear,Concert,Concession,No,4.1,2,7,2,0-2 min,1,<60%,No
+PT0357,2026-05-25,May,Monday,Weekday,Night,Bus,B02,Residential,Tourist,129,50.5,10.3,5.1,39.4,15.6,Light Rain,None,Normal,No,4.1,8,5,4,5-10 min,3,<60%,No
+PT0358,2026-08-21,Aug,Friday,Weekday,Morning,Bus,B03,Residential,Education,357,118.0,11.0,9.8,63.7,23.4,Clear,None,Senior,No,3.0,5,8,1,5-10 min,3,>100%,Yes
+PT0359,2026-01-06,Jan,Tuesday,Weekday,Evening,KTM,K02,Residential,Shopping,301,73.5,19.4,12.3,63.8,44.4,Heavy Rain,None,Monthly Pass,No,4.3,8,1,3,10-15 min,4,60-80%,No
+PT0360,2026-12-09,Dec,Wednesday,Weekday,Evening,Bus,B04,Business,Tourist,184,75.8,7.4,5.3,32.4,11.0,Clear,None,Normal,No,3.7,4,12,3,5-10 min,3,60-80%,No
+PT0361,2026-11-25,Nov,Wednesday,Weekday,Morning,Bus,B03,Residential,Business,351,118.0,10.1,10.8,64.3,24.0,Clear,None,Monthly Pass,No,3.4,9,11,1,10-15 min,4,>100%,Yes
+PT0362,2026-08-01,Aug,Saturday,Weekend,Evening,Bus,B01,Residential,Tourist,385,118.0,13.2,9.3,35.6,13.1,Light Rain,None,Monthly Pass,No,2.5,8,8,3,5-10 min,3,>100%,Yes
+PT0363,2026-01-03,Jan,Saturday,Weekend,Morning,LRT,L02,Shopping,City Centre,530,95.1,4.7,3.8,27.1,13.9,Light Rain,None,Normal,No,3.7,5,1,1,2-5 min,2,80-100%,No
+PT0364,2026-01-10,Jan,Saturday,Weekend,Evening,KTM,K02,Business,Shopping,423,94.8,21.5,7.1,63.2,48.0,Heavy Rain,None,Monthly Pass,No,3.7,9,1,3,5-10 min,3,80-100%,No
+PT0365,2026-10-16,Oct,Friday,Weekday,Night,Bus,B04,Shopping,Education,108,40.8,11.4,7.0,31.7,9.2,Light Rain,None,Normal,No,4.3,1,10,4,5-10 min,3,<60%,No
+PT0366,2026-04-21,Apr,Tuesday,Weekday,Night,Bus,B04,Business,Residential,116,36.9,9.2,14.2,29.4,8.4,Clear,None,Normal,Yes,3.1,11,4,4,10-15 min,4,<60%,No
+PT0367,2026-06-02,Jun,Tuesday,Weekday,Afternoon,LRT,L02,Residential,Tourist,335,66.5,5.7,2.5,42.2,23.4,Light Rain,None,Normal,No,5.0,3,6,2,2-5 min,2,60-80%,No
+PT0368,2026-11-06,Nov,Friday,Weekday,Morning,Bus,B02,Shopping,City Centre,285,108.9,12.5,6.5,44.9,16.6,Light Rain,None,Monthly Pass,No,3.9,5,11,1,5-10 min,3,>100%,Yes
+PT0369,2026-01-03,Jan,Saturday,Weekend,Morning,LRT,L02,Residential,City Centre,458,83.0,7.0,12.8,31.0,11.7,Heavy Rain,None,Normal,Yes,3.3,8,1,1,10-15 min,4,80-100%,No
+PT0370,2026-09-14,Sep,Monday,Weekday,Afternoon,MRT,M02,Shopping,Tourist,364,56.2,7.1,2.8,46.7,27.8,Clear,None,Monthly Pass,No,4.5,1,9,2,2-5 min,2,<60%,No
+PT0371,2026-09-25,Sep,Friday,Weekday,Morning,LRT,L03,Business,Shopping,366,65.8,4.4,0.7,25.8,11.5,Clear,None,Senior,No,4.6,1,9,1,0-2 min,1,60-80%,No
+PT0372,2026-09-14,Sep,Monday,Weekday,Evening,KTM,K02,Shopping,Business,342,78.9,18.4,5.0,63.2,45.3,Clear,None,Monthly Pass,No,4.2,1,9,3,2-5 min,2,60-80%,No
+PT0373,2026-07-20,Jul,Monday,Weekday,Evening,KTM,K02,Education,Business,336,74.8,16.6,5.2,55.1,42.1,Clear,None,Concession,No,4.1,6,7,3,5-10 min,3,60-80%,No
+PT0374,2026-05-17,May,Sunday,Weekend,Morning,MRT,M02,City Centre,Residential,453,75.3,6.9,5.7,43.1,23.5,Clear,None,Senior,No,4.7,5,5,1,5-10 min,3,60-80%,No
+PT0375,2026-11-11,Nov,Wednesday,Weekday,Afternoon,MRT,M03,Residential,Shopping,353,56.8,4.8,5.7,19.1,11.1,Light Rain,None,Normal,No,4.2,4,11,2,5-10 min,3,<60%,No
+PT0376,2026-12-29,Dec,Tuesday,Weekday,Morning,LRT,L01,Residential,Tourist,364,67.7,4.9,2.0,28.9,15.0,Light Rain,None,Normal,No,4.3,2,12,1,0-2 min,1,60-80%,No
+PT0377,2026-07-08,Jul,Wednesday,Weekday,Morning,KTM,K01,Shopping,City Centre,426,101.5,17.4,6.8,44.7,30.6,Heavy Rain,None,Normal,No,3.1,5,7,1,5-10 min,3,>100%,Yes
+PT0378,2026-12-16,Dec,Wednesday,Weekday,Morning,MRT,M01,Residential,Business,517,80.7,6.5,8.3,24.7,13.9,Clear,None,Monthly Pass,Yes,3.6,10,12,1,5-10 min,3,80-100%,No
+PT0379,2026-02-03,Feb,Tuesday,Weekday,Evening,Bus,B02,Education,Shopping,219,79.0,12.3,9.4,38.3,12.1,Light Rain,None,Monthly Pass,No,3.6,4,2,3,5-10 min,3,60-80%,No
+PT0380,2026-04-19,Apr,Sunday,Weekend,Morning,LRT,L02,Residential,Education,334,57.4,8.1,4.0,32.8,15.3,Clear,None,Normal,No,4.6,3,4,1,2-5 min,2,<60%,No
+PT0381,2026-03-04,Mar,Wednesday,Weekday,Afternoon,MRT,M02,City Centre,Business,476,79.7,3.7,3.3,36.7,21.6,Light Rain,None,Normal,No,4.5,0,3,2,2-5 min,2,60-80%,No
+PT0382,2026-10-06,Oct,Tuesday,Weekday,Afternoon,LRT,L02,Residential,Tourist,370,77.7,5.7,4.4,48.1,25.3,Heavy Rain,None,Concession,No,4.4,1,10,2,2-5 min,2,60-80%,No
+PT0383,2026-07-27,Jul,Monday,Weekday,Afternoon,KTM,K02,Education,City Centre,316,83.0,21.7,4.7,55.1,42.7,Clear,None,Concession,No,3.9,4,7,2,2-5 min,2,80-100%,No
+PT0384,2026-06-30,Jun,Tuesday,Weekday,Afternoon,Bus,B01,Shopping,Education,231,90.5,13.0,5.0,14.0,3.5,Clear,None,Normal,No,4.1,5,6,2,2-5 min,2,80-100%,No
+PT0385,2026-10-13,Oct,Tuesday,Weekday,Morning,MRT,M03,Residential,Shopping,470,74.7,5.7,4.5,23.3,16.0,Clear,None,Normal,No,4.8,5,10,1,2-5 min,2,60-80%,No
+PT0386,2026-04-27,Apr,Monday,Public Holiday,Morning,MRT,M01,Business,Residential,610,100.1,9.2,4.4,25.9,16.7,Clear,None,Concession,No,3.8,5,4,1,2-5 min,2,>100%,Yes
+PT0387,2026-04-12,Apr,Sunday,Weekend,Evening,Bus,B02,Shopping,Business,237,90.8,15.3,8.0,49.7,16.7,Clear,None,Monthly Pass,No,4.2,7,4,3,5-10 min,3,80-100%,No
+PT0388,2026-09-26,Sep,Saturday,Weekend,Evening,Bus,B04,Business,Shopping,244,93.1,7.9,14.6,36.7,10.0,Heavy Rain,None,Normal,No,3.2,10,9,3,10-15 min,4,80-100%,No
+PT0389,2026-01-09,Jan,Friday,Weekday,Night,KTM,K01,Residential,City Centre,194,41.7,19.0,4.6,32.8,23.2,Clear,Sports,Monthly Pass,No,4.4,3,1,4,2-5 min,2,<60%,No
+PT0390,2026-10-05,Oct,Monday,Public Holiday,Afternoon,LRT,L01,Shopping,City Centre,309,58.0,8.6,2.6,20.9,11.0,Clear,None,Normal,No,3.8,4,10,2,2-5 min,2,<60%,No
+PT0391,2026-10-22,Oct,Thursday,Weekday,Morning,KTM,K02,Residential,Business,420,94.8,15.3,9.9,60.2,42.7,Heavy Rain,None,Concession,No,4.7,7,10,1,5-10 min,3,80-100%,No
+PT0392,2026-07-25,Jul,Saturday,Weekend,Morning,LRT,L01,Education,Tourist,668,118.0,5.0,1.8,27.5,12.1,Clear,None,Normal,No,4.5,5,7,1,0-2 min,1,>100%,Yes
+PT0393,2026-10-16,Oct,Friday,Weekday,Evening,Bus,B03,Residential,Business,323,118.0,10.6,24.4,71.1,23.1,Heavy Rain,None,Senior,Yes,2.1,26,10,3,15+ min,5,>100%,Yes
+PT0394,2026-10-25,Oct,Sunday,Weekend,Evening,KTM,K01,Residential,City Centre,434,99.9,17.2,3.1,39.6,28.8,Clear,None,Normal,No,4.1,1,10,3,2-5 min,2,80-100%,No
+PT0395,2026-05-04,May,Monday,Public Holiday,Afternoon,LRT,L01,Residential,Shopping,430,79.8,11.6,4.4,27.7,12.7,Clear,None,Normal,No,4.3,0,5,2,2-5 min,2,60-80%,No
+PT0396,2026-04-11,Apr,Saturday,Weekend,Morning,KTM,K02,Shopping,City Centre,281,69.4,17.7,5.9,57.8,42.7,Clear,None,Normal,No,4.2,0,4,1,5-10 min,3,60-80%,No
+PT0397,2026-09-01,Sep,Tuesday,Weekday,Evening,MRT,M03,Shopping,Business,619,94.7,3.6,2.0,20.7,14.4,Clear,None,Monthly Pass,No,4.1,1,9,3,0-2 min,1,80-100%,No
+PT0398,2026-05-18,May,Monday,Weekday,Afternoon,MRT,M02,Education,City Centre,567,95.9,6.2,15.2,46.0,23.0,Heavy Rain,Exhibition,Senior,Yes,3.0,12,5,2,15+ min,5,80-100%,No
+PT0399,2026-06-27,Jun,Saturday,Weekend,Afternoon,KTM,K02,Residential,City Centre,284,62.0,17.0,15.3,68.3,45.8,Clear,None,Concession,Yes,3.5,11,6,2,15+ min,5,60-80%,No
+PT0400,2026-11-17,Nov,Tuesday,Weekday,Night,MRT,M03,Residential,Shopping,192,27.8,5.4,0.9,16.9,9.7,Light Rain,None,Concession,No,4.5,0,11,4,0-2 min,1,<60%,No
+PT0401,2026-06-10,Jun,Wednesday,Weekday,Evening,Bus,B03,Business,Tourist,236,94.9,9.4,14.0,66.7,22.9,Clear,None,Concession,No,3.2,16,6,3,10-15 min,4,80-100%,No
+PT0402,2026-12-24,Dec,Thursday,Weekday,Evening,LRT,L02,Residential,City Centre,528,95.2,4.7,5.3,39.5,21.1,Clear,None,Monthly Pass,No,3.5,2,12,3,5-10 min,3,80-100%,No
+PT0403,2026-04-21,Apr,Tuesday,Weekday,Afternoon,MRT,M02,Residential,Tourist,298,47.9,5.9,2.5,38.9,20.6,Clear,None,Monthly Pass,No,4.2,0,4,2,2-5 min,2,<60%,No
+PT0404,2026-12-09,Dec,Wednesday,Weekday,Evening,Bus,B01,Education,Residential,305,117.1,9.3,7.4,16.5,7.0,Clear,None,Concession,No,2.9,6,12,3,5-10 min,3,>100%,Yes
+PT0405,2026-09-24,Sep,Thursday,Weekday,Evening,MRT,M03,Residential,Tourist,531,85.2,6.1,2.6,23.3,12.1,Clear,None,Normal,No,4.9,0,9,3,2-5 min,2,80-100%,No
+PT0406,2026-01-25,Jan,Sunday,Weekend,Afternoon,MRT,M01,Education,City Centre,393,63.1,5.9,2.4,28.9,15.8,Light Rain,None,Concession,No,4.7,0,1,2,2-5 min,2,60-80%,No
+PT0407,2026-01-04,Jan,Sunday,Weekend,Afternoon,MRT,M03,Residential,Business,297,44.0,3.4,1.5,18.6,10.5,Clear,None,Senior,No,4.4,2,1,2,0-2 min,1,<60%,No
+PT0408,2026-08-10,Aug,Monday,Weekday,Evening,Bus,B03,Tourist,Education,434,118.0,11.5,15.2,53.1,18.4,Light Rain,None,Monthly Pass,No,3.3,13,8,3,15+ min,5,>100%,Yes
+PT0409,2026-02-14,Feb,Saturday,Weekend,Morning,MRT,M03,Residential,City Centre,600,100.1,7.2,2.0,17.0,12.9,Light Rain,None,Normal,No,3.9,5,2,1,0-2 min,1,>100%,Yes
+PT0410,2026-08-15,Aug,Saturday,Weekend,Evening,LRT,L01,Shopping,Tourist,522,99.4,6.1,7.9,34.2,12.8,Clear,None,Normal,No,3.3,7,8,3,5-10 min,3,80-100%,No
+PT0411,2026-05-03,May,Sunday,Weekend,Afternoon,KTM,K01,Education,Business,161,29.5,18.7,7.1,50.7,34.7,Light Rain,None,Monthly Pass,No,4.0,4,5,2,5-10 min,3,<60%,No
+PT0412,2026-04-24,Apr,Friday,Weekday,Night,LRT,L01,Residential,Business,266,49.9,7.0,1.7,23.2,9.9,Clear,None,Normal,No,4.6,3,4,4,0-2 min,1,<60%,No
+PT0413,2026-09-06,Sep,Sunday,Weekend,Morning,KTM,K01,City Centre,Residential,406,88.8,19.3,5.6,47.3,34.9,Light Rain,Festival,Concession,No,3.6,2,9,1,5-10 min,3,80-100%,No
+PT0414,2026-12-05,Dec,Saturday,Weekend,Night,MRT,M01,Business,Residential,276,49.5,5.6,1.6,23.8,16.6,Clear,None,Normal,No,4.1,2,12,4,0-2 min,1,<60%,No
+PT0415,2026-06-08,Jun,Monday,Weekday,Night,KTM,K01,City Centre,Tourist,140,26.4,16.4,3.2,40.7,33.9,Clear,Sports,Normal,No,5.0,1,6,4,2-5 min,2,<60%,No
+PT0416,2026-02-17,Feb,Tuesday,Weekday,Afternoon,Bus,B01,Residential,Business,203,83.7,12.3,6.9,18.2,7.0,Clear,None,Normal,No,3.8,4,2,2,5-10 min,3,80-100%,No
+PT0417,2026-02-07,Feb,Saturday,Weekend,Evening,Bus,B02,City Centre,Business,217,78.6,13.3,9.1,48.1,17.5,Clear,None,Normal,No,4.2,6,2,3,5-10 min,3,60-80%,No
+PT0418,2026-06-16,Jun,Tuesday,Weekday,Evening,LRT,L03,Education,Business,695,118.0,3.0,0.2,33.1,14.3,Clear,None,Normal,No,4.4,4,6,3,0-2 min,1,>100%,Yes
+PT0419,2026-05-11,May,Monday,Weekday,Night,LRT,L03,Residential,Education,385,72.7,6.3,3.3,27.0,12.8,Light Rain,None,Concession,No,3.8,1,5,4,2-5 min,2,60-80%,No
+PT0420,2026-06-14,Jun,Sunday,Weekend,Morning,LRT,L02,Tourist,City Centre,424,88.3,6.5,6.8,33.6,15.0,Clear,None,Concession,No,4.4,3,6,1,5-10 min,3,80-100%,No
+PT0421,2026-03-19,Mar,Thursday,Weekday,Evening,MRT,M02,Education,Business,664,108.4,6.0,3.5,35.1,19.3,Clear,None,Monthly Pass,No,3.4,6,3,3,2-5 min,2,>100%,Yes
+PT0422,2026-03-17,Mar,Tuesday,Weekday,Morning,Bus,B02,Residential,Shopping,237,88.4,11.2,11.3,50.6,15.6,Light Rain,None,Normal,No,3.6,7,3,1,10-15 min,4,80-100%,No
+PT0423,2026-10-27,Oct,Tuesday,Weekday,Morning,KTM,K01,Residential,City Centre,465,113.1,15.9,4.5,40.6,29.6,Clear,None,Concession,No,3.8,6,10,1,2-5 min,2,>100%,Yes
+PT0424,2026-08-15,Aug,Saturday,Weekend,Afternoon,LRT,L03,Business,Residential,347,70.6,4.8,2.5,17.2,9.3,Clear,None,Concession,No,4.3,0,8,2,2-5 min,2,60-80%,No
+PT0425,2026-05-07,May,Thursday,Weekday,Evening,MRT,M01,Shopping,City Centre,820,118.0,3.8,3.4,31.1,19.9,Clear,Concert,Concession,No,3.6,3,5,3,2-5 min,2,>100%,Yes
+PT0426,2026-09-16,Sep,Wednesday,Weekday,Afternoon,KTM,K01,Education,Residential,240,56.5,17.9,2.4,38.7,30.8,Clear,None,Normal,No,4.6,2,9,2,2-5 min,2,<60%,No
+PT0427,2026-12-11,Dec,Friday,Weekday,Evening,Bus,B04,City Centre,Education,286,111.4,5.5,13.9,15.8,3.5,Heavy Rain,None,Monthly Pass,No,3.3,7,12,3,10-15 min,4,>100%,Yes
+PT0428,2026-08-15,Aug,Saturday,Weekend,Night,KTM,K02,Shopping,Education,115,19.4,21.3,5.7,58.9,47.4,Light Rain,None,Normal,No,4.1,3,8,4,5-10 min,3,<60%,No
+PT0429,2026-09-12,Sep,Saturday,Weekend,Afternoon,Bus,B03,Tourist,Shopping,281,112.3,14.8,17.3,65.9,20.9,Heavy Rain,None,Normal,No,3.1,9,9,2,15+ min,5,>100%,Yes
+PT0430,2026-07-05,Jul,Sunday,Weekend,Night,KTM,K01,Tourist,Shopping,278,67.5,18.7,5.3,41.2,34.4,Clear,Festival,Monthly Pass,No,4.7,1,7,4,5-10 min,3,60-80%,No
+PT0431,2026-03-01,Mar,Sunday,Weekend,Morning,MRT,M02,City Centre,Residential,592,100.4,5.9,7.2,38.0,22.7,Light Rain,None,Normal,No,4.1,2,3,1,5-10 min,3,>100%,Yes
+PT0432,2026-10-30,Oct,Friday,Weekday,Evening,KTM,K02,Business,Shopping,298,66.9,20.3,12.4,51.8,39.3,Heavy Rain,None,Monthly Pass,No,3.9,1,10,3,10-15 min,4,60-80%,No
+PT0433,2026-02-05,Feb,Thursday,Weekday,Afternoon,LRT,L01,Education,Residential,343,62.1,6.4,1.3,23.1,10.2,Clear,Exhibition,Normal,No,4.4,4,2,2,0-2 min,1,60-80%,No
+PT0434,2026-12-29,Dec,Tuesday,Weekday,Evening,Bus,B03,Business,Residential,337,118.0,11.6,12.2,55.2,18.3,Clear,None,Normal,No,3.2,10,12,3,10-15 min,4,>100%,Yes
+PT0435,2026-02-15,Feb,Sunday,Weekend,Evening,LRT,L01,Shopping,Residential,491,92.8,7.2,4.7,32.8,15.0,Clear,Concert,Normal,No,3.6,6,2,3,2-5 min,2,80-100%,No
+PT0436,2026-10-19,Oct,Monday,Weekday,Evening,MRT,M03,Shopping,City Centre,657,109.3,3.8,4.0,22.8,14.8,Clear,None,Monthly Pass,No,3.9,5,10,3,2-5 min,2,>100%,Yes
+PT0437,2026-04-23,Apr,Thursday,Weekday,Morning,Bus,B03,City Centre,Residential,245,100.9,9.4,15.5,61.1,21.7,Light Rain,None,Senior,No,3.5,10,4,1,15+ min,5,>100%,Yes
+PT0438,2026-05-12,May,Tuesday,Weekday,Afternoon,KTM,K02,Tourist,Business,291,68.6,22.8,8.1,50.2,38.8,Heavy Rain,Exhibition,Normal,No,3.6,8,5,2,5-10 min,3,60-80%,No
+PT0439,2026-10-25,Oct,Sunday,Weekend,Evening,Bus,B01,Shopping,City Centre,200,85.7,12.2,24.8,37.5,9.1,Heavy Rain,None,Normal,Yes,3.1,19,10,3,15+ min,5,80-100%,No
+PT0440,2026-08-26,Aug,Wednesday,Weekday,Evening,Bus,B04,City Centre,Education,371,118.0,11.5,6.4,9.6,4.2,Clear,None,Monthly Pass,No,2.7,8,8,3,5-10 min,3,>100%,Yes
+PT0441,2026-12-15,Dec,Tuesday,Weekday,Night,Bus,B01,Tourist,Education,165,60.4,10.7,7.7,29.4,10.3,Clear,Festival,Monthly Pass,No,3.9,7,12,4,5-10 min,3,60-80%,No
+PT0442,2026-07-25,Jul,Saturday,Weekend,Evening,Bus,B04,City Centre,City Centre,252,100.1,10.0,26.1,32.6,9.9,Heavy Rain,None,Normal,Yes,2.9,19,7,3,15+ min,5,>100%,Yes
+PT0443,2026-11-22,Nov,Sunday,Weekend,Morning,MRT,M03,Residential,City Centre,525,82.3,7.4,11.0,26.1,14.3,Heavy Rain,None,Normal,Yes,3.9,13,11,1,10-15 min,4,80-100%,No
+PT0444,2026-03-13,Mar,Friday,Weekday,Evening,Bus,B04,Tourist,Residential,259,102.9,10.4,9.3,26.2,8.3,Clear,None,Monthly Pass,No,3.9,6,3,3,5-10 min,3,>100%,Yes
+PT0445,2026-07-22,Jul,Wednesday,Weekday,Morning,MRT,M02,Shopping,Residential,504,81.5,4.8,10.4,33.6,18.0,Clear,None,Normal,Yes,4.3,12,7,1,10-15 min,4,80-100%,No
+PT0446,2026-09-06,Sep,Sunday,Weekend,Night,LRT,L03,Shopping,City Centre,279,50.7,8.2,4.9,24.7,12.3,Light Rain,None,Normal,No,4.4,1,9,4,2-5 min,2,<60%,No
+PT0447,2026-04-22,Apr,Wednesday,Weekday,Morning,Bus,B04,Shopping,Residential,270,104.3,9.2,6.6,23.1,8.1,Clear,None,Normal,No,4.1,3,4,1,5-10 min,3,>100%,Yes
+PT0448,2026-02-22,Feb,Sunday,Weekend,Night,KTM,K01,Business,Shopping,249,55.5,13.3,11.8,52.6,36.6,Clear,None,Normal,Yes,3.4,7,2,4,10-15 min,4,<60%,No
+PT0449,2026-03-07,Mar,Saturday,Weekend,Morning,KTM,K02,Residential,Shopping,457,106.6,20.7,5.9,51.9,42.0,Clear,None,Normal,No,4.3,5,3,1,5-10 min,3,>100%,Yes
+PT0450,2026-11-14,Nov,Saturday,Weekend,Afternoon,LRT,L01,City Centre,Business,295,52.3,6.6,1.3,30.0,14.8,Heavy Rain,None,Normal,No,4.0,6,11,2,0-2 min,1,<60%,No
+PT0451,2026-07-14,Jul,Tuesday,Weekday,Morning,Bus,B02,Shopping,Shopping,205,79.1,9.7,5.9,46.7,15.8,Clear,None,Monthly Pass,No,3.3,5,7,1,5-10 min,3,60-80%,No
+PT0452,2026-08-20,Aug,Thursday,Weekday,Evening,Bus,B04,Residential,Business,334,118.0,8.8,8.7,20.5,6.7,Clear,None,Concession,No,3.1,9,8,3,5-10 min,3,>100%,Yes
+PT0453,2026-01-23,Jan,Friday,Weekday,Afternoon,Bus,B04,Tourist,Tourist,185,68.6,10.1,7.7,22.5,6.8,Light Rain,None,Normal,No,4.1,2,1,2,5-10 min,3,60-80%,No
+PT0454,2026-01-30,Jan,Friday,Weekday,Night,MRT,M01,Education,City Centre,532,82.4,4.8,7.6,32.5,16.5,Light Rain,Concert,Normal,No,4.4,1,1,4,5-10 min,3,80-100%,No
+PT0455,2026-01-13,Jan,Tuesday,Weekday,Morning,Bus,B01,Tourist,Shopping,208,83.8,9.2,8.4,35.1,12.4,Clear,None,Concession,No,4.5,3,1,1,5-10 min,3,80-100%,No
+PT0456,2026-06-10,Jun,Wednesday,Weekday,Morning,MRT,M01,City Centre,Education,820,118.0,6.6,0.8,30.3,18.4,Heavy Rain,None,Monthly Pass,No,4.2,8,6,1,0-2 min,1,>100%,Yes
+PT0457,2026-04-12,Apr,Sunday,Weekend,Evening,LRT,L02,City Centre,Tourist,571,105.3,9.2,3.6,20.0,11.2,Clear,None,Concession,No,4.2,4,4,3,2-5 min,2,>100%,Yes
+PT0458,2026-08-12,Aug,Wednesday,Weekday,Night,LRT,L03,City Centre,Residential,277,46.4,4.2,1.5,16.5,6.9,Heavy Rain,None,Monthly Pass,No,4.5,2,8,4,0-2 min,1,<60%,No
+PT0459,2026-11-26,Nov,Thursday,Weekday,Afternoon,Bus,B01,Shopping,Tourist,198,70.8,10.4,8.7,36.4,13.0,Light Rain,None,Normal,No,3.6,3,11,2,5-10 min,3,60-80%,No
+PT0460,2026-03-25,Mar,Wednesday,Weekday,Evening,MRT,M01,Shopping,Residential,558,93.0,3.2,3.2,33.3,20.0,Clear,None,Concession,No,4.0,5,3,3,2-5 min,2,80-100%,No
+PT0461,2026-04-16,Apr,Thursday,Weekday,Afternoon,LRT,L02,Tourist,Residential,392,75.9,9.2,1.7,42.3,21.9,Light Rain,None,Concession,No,4.1,4,4,2,0-2 min,1,60-80%,No
+PT0462,2026-07-22,Jul,Wednesday,Weekday,Night,KTM,K01,City Centre,Residential,145,35.5,17.7,2.7,49.8,35.4,Light Rain,None,Normal,No,4.6,0,7,4,2-5 min,2,<60%,No
+PT0463,2026-06-27,Jun,Saturday,Weekend,Afternoon,MRT,M02,City Centre,Residential,420,66.2,7.9,1.2,37.9,22.2,Clear,None,Normal,No,4.7,0,6,2,0-2 min,1,60-80%,No
+PT0464,2026-04-21,Apr,Tuesday,Weekday,Evening,MRT,M02,Residential,Shopping,454,77.1,6.1,1.0,31.0,20.8,Clear,None,Monthly Pass,No,4.1,0,4,3,0-2 min,1,60-80%,No
+PT0465,2026-11-17,Nov,Tuesday,Weekday,Night,MRT,M02,City Centre,Business,325,58.1,4.6,5.4,43.0,23.1,Clear,None,Monthly Pass,No,4.2,4,11,4,5-10 min,3,<60%,No
+PT0466,2026-08-14,Aug,Friday,Public Holiday,Night,KTM,K02,Tourist,City Centre,138,29.9,21.4,6.5,56.2,44.1,Clear,None,Normal,No,4.3,3,8,4,5-10 min,3,<60%,No
+PT0467,2026-09-17,Sep,Thursday,Weekday,Afternoon,MRT,M01,Business,City Centre,559,90.9,9.3,3.5,19.1,15.1,Clear,None,Normal,No,4.3,2,9,2,2-5 min,2,80-100%,No
+PT0468,2026-04-01,Apr,Wednesday,Weekday,Evening,KTM,K02,Tourist,Shopping,280,70.6,17.7,8.2,61.5,40.3,Clear,None,Monthly Pass,No,3.9,6,4,3,5-10 min,3,60-80%,No
+PT0469,2026-10-15,Oct,Thursday,Weekday,Morning,Bus,B03,Shopping,Residential,271,99.1,10.3,10.6,73.0,26.4,Clear,None,Normal,No,3.7,7,10,1,10-15 min,4,80-100%,No
+PT0470,2026-11-21,Nov,Saturday,Weekend,Morning,Bus,B03,Tourist,Residential,240,89.5,15.2,13.8,55.4,18.8,Light Rain,None,Normal,No,3.9,10,11,1,10-15 min,4,80-100%,No
+PT0471,2026-10-29,Oct,Thursday,Weekday,Afternoon,MRT,M01,Business,Residential,565,94.4,4.2,4.1,29.3,15.5,Heavy Rain,None,Normal,No,4.3,4,10,2,2-5 min,2,80-100%,No
+PT0472,2026-04-08,Apr,Wednesday,Weekday,Night,LRT,L03,Education,Shopping,230,39.7,5.6,1.6,24.3,10.8,Light Rain,None,Normal,No,4.3,0,4,4,0-2 min,1,<60%,No
+PT0473,2026-04-18,Apr,Saturday,Weekend,Afternoon,MRT,M01,Residential,Tourist,629,102.6,5.5,3.5,34.4,19.0,Heavy Rain,None,Normal,No,4.0,4,4,2,2-5 min,2,>100%,Yes
+PT0474,2026-05-11,May,Monday,Weekday,Evening,MRT,M03,Residential,Business,734,116.1,6.1,4.1,17.3,10.6,Light Rain,None,Normal,No,4.0,6,5,3,2-5 min,2,>100%,Yes
+PT0475,2026-07-04,Jul,Saturday,Weekend,Evening,MRT,M01,Business,Shopping,820,118.0,5.0,6.2,37.5,19.9,Clear,Concert,Monthly Pass,No,3.9,9,7,3,5-10 min,3,>100%,Yes
+PT0476,2026-06-06,Jun,Saturday,Weekend,Night,LRT,L02,Residential,City Centre,286,50.0,5.1,4.3,40.3,19.6,Clear,Festival,Normal,No,4.4,2,6,4,2-5 min,2,<60%,No
+PT0477,2026-05-11,May,Monday,Weekday,Afternoon,MRT,M03,City Centre,Business,538,88.4,3.7,2.4,34.0,17.8,Light Rain,None,Normal,No,4.4,6,5,2,2-5 min,2,80-100%,No
+PT0478,2026-02-05,Feb,Thursday,Weekday,Morning,LRT,L02,Shopping,Business,563,104.6,5.6,3.2,42.1,21.0,Clear,None,Monthly Pass,No,3.8,5,2,1,2-5 min,2,>100%,Yes
+PT0479,2026-05-19,May,Tuesday,Weekday,Morning,MRT,M03,Business,Residential,564,98.0,3.4,4.8,33.0,15.3,Clear,None,Senior,No,4.0,4,5,1,2-5 min,2,80-100%,No
+PT0480,2026-01-17,Jan,Saturday,Weekend,Evening,LRT,L02,Tourist,Residential,572,103.8,6.4,6.4,24.8,11.7,Light Rain,None,Normal,No,3.7,8,1,3,5-10 min,3,>100%,Yes
+PT0481,2026-12-17,Dec,Thursday,Weekday,Night,Bus,B02,Education,Tourist,88,35.6,14.1,4.7,40.0,14.3,Light Rain,None,Monthly Pass,No,4.4,6,12,4,2-5 min,2,<60%,No
+PT0482,2026-01-08,Jan,Thursday,Weekday,Evening,MRT,M02,Tourist,Education,638,102.4,3.7,3.9,45.0,25.8,Heavy Rain,None,Monthly Pass,No,3.5,1,1,3,2-5 min,2,>100%,Yes
+PT0483,2026-03-30,Mar,Monday,Weekday,Evening,KTM,K02,Residential,Tourist,371,91.1,17.6,5.1,45.4,39.7,Light Rain,None,Monthly Pass,No,4.3,6,3,3,5-10 min,3,80-100%,No
+PT0484,2026-07-19,Jul,Sunday,Weekend,Evening,KTM,K02,City Centre,Education,228,52.5,19.2,13.5,58.5,37.1,Clear,None,Normal,Yes,3.5,15,7,3,10-15 min,4,<60%,No
+PT0485,2026-12-13,Dec,Sunday,Weekend,Evening,MRT,M03,Shopping,City Centre,435,64.0,3.0,8.5,35.2,16.7,Clear,None,Monthly Pass,No,4.2,1,12,3,5-10 min,3,60-80%,No
+PT0486,2026-09-14,Sep,Monday,Weekday,Evening,MRT,M02,City Centre,Shopping,493,86.2,3.5,0.5,33.3,21.2,Clear,None,Monthly Pass,No,4.1,1,9,3,0-2 min,1,80-100%,No
+PT0487,2026-08-24,Aug,Monday,Weekday,Night,MRT,M02,Business,City Centre,330,57.2,6.9,3.6,41.5,24.0,Clear,None,Senior,No,3.7,0,8,4,2-5 min,2,<60%,No
+PT0488,2026-07-12,Jul,Sunday,Weekend,Afternoon,Bus,B03,Shopping,Business,163,57.5,12.5,6.8,56.8,21.4,Clear,None,Normal,No,4.2,7,7,2,5-10 min,3,<60%,No
+PT0489,2026-03-08,Mar,Sunday,Weekend,Evening,Bus,B03,Education,Tourist,396,118.0,12.9,10.3,62.0,22.9,Clear,None,Concession,No,3.3,9,3,3,10-15 min,4,>100%,Yes
+PT0490,2026-09-28,Sep,Monday,Weekday,Evening,LRT,L02,Education,City Centre,599,105.7,6.6,4.2,40.2,19.2,Clear,None,Monthly Pass,No,3.9,9,9,3,2-5 min,2,>100%,Yes
+PT0491,2026-12-06,Dec,Sunday,Weekend,Evening,LRT,L02,Shopping,Tourist,673,118.0,7.7,2.2,34.6,17.4,Clear,None,Normal,No,3.6,5,12,3,2-5 min,2,>100%,Yes
+PT0492,2026-03-28,Mar,Saturday,Weekend,Afternoon,Bus,B02,Business,Shopping,272,99.6,11.8,10.6,42.8,14.7,Light Rain,None,Normal,No,3.6,10,3,2,10-15 min,4,80-100%,No
+PT0493,2026-08-26,Aug,Wednesday,Weekday,Night,Bus,B02,Residential,Shopping,79,25.8,10.9,6.4,27.5,11.3,Light Rain,None,Normal,No,4.1,2,8,4,5-10 min,3,<60%,No
+PT0494,2026-02-13,Feb,Friday,Weekday,Morning,LRT,L03,Residential,Education,609,115.1,5.2,4.7,16.9,9.6,Heavy Rain,None,Concession,No,3.4,6,2,1,2-5 min,2,>100%,Yes
+PT0495,2026-02-20,Feb,Friday,Weekday,Morning,Bus,B03,Shopping,Business,399,118.0,11.4,10.2,56.6,20.4,Clear,None,Normal,No,3.4,7,2,1,10-15 min,4,>100%,Yes
+PT0496,2026-10-06,Oct,Tuesday,Weekday,Night,LRT,L03,Residential,City Centre,276,42.6,4.4,3.4,20.9,10.8,Heavy Rain,None,Concession,No,4.7,0,10,4,2-5 min,2,<60%,No
+PT0497,2026-06-29,Jun,Monday,Weekday,Night,MRT,M02,City Centre,Education,399,60.3,5.8,3.9,46.7,27.1,Light Rain,None,Monthly Pass,No,4.3,1,6,4,2-5 min,2,60-80%,No
+PT0498,2026-03-07,Mar,Saturday,Weekend,Morning,Bus,B03,Tourist,City Centre,281,112.5,14.0,7.7,41.6,17.2,Light Rain,None,Normal,No,3.4,1,3,1,5-10 min,3,>100%,Yes
+PT0499,2026-07-03,Jul,Friday,Weekday,Afternoon,Bus,B04,Education,Shopping,235,93.2,8.1,5.2,30.1,8.7,Clear,None,Normal,No,3.4,0,7,2,5-10 min,3,80-100%,No
+PT0500,2026-06-04,Jun,Thursday,Weekday,Night,LRT,L03,Shopping,Education,294,48.9,6.9,3.3,18.2,7.7,Heavy Rain,None,Normal,No,4.0,3,6,4,2-5 min,2,<60%,No
+PT0501,2026-04-15,Apr,Wednesday,Weekday,Morning,KTM,K02,Business,Shopping,267,68.1,17.5,6.8,44.5,34.8,Clear,None,Senior,No,3.7,4,4,1,5-10 min,3,60-80%,No
+PT0502,2026-07-12,Jul,Sunday,Weekend,Evening,LRT,L01,Tourist,Residential,583,103.0,8.0,1.7,19.8,8.7,Clear,None,Normal,No,4.4,5,7,3,0-2 min,1,>100%,Yes
+PT0503,2026-03-16,Mar,Monday,Weekday,Evening,Bus,B02,Business,Education,336,118.0,9.4,7.9,46.1,15.0,Clear,None,Concession,No,3.1,9,3,3,5-10 min,3,>100%,Yes
+PT0504,2026-02-23,Feb,Monday,Weekday,Afternoon,KTM,K02,Residential,Business,383,84.5,20.8,3.9,60.0,41.9,Light Rain,None,Normal,No,4.3,1,2,2,2-5 min,2,80-100%,No
+PT0505,2026-12-07,Dec,Monday,Public Holiday,Evening,Bus,B01,Shopping,City Centre,258,105.3,14.0,7.8,30.3,10.1,Clear,None,Normal,No,3.1,6,12,3,5-10 min,3,>100%,Yes
+PT0506,2026-02-15,Feb,Sunday,Weekend,Evening,MRT,M01,Business,Residential,470,79.4,4.0,1.7,31.3,17.8,Clear,None,Normal,No,4.7,5,2,3,0-2 min,1,60-80%,No
+PT0507,2026-03-06,Mar,Friday,Weekday,Evening,MRT,M01,Tourist,City Centre,820,118.0,3.7,5.3,20.2,12.4,Heavy Rain,Concert,Monthly Pass,No,3.5,3,3,3,5-10 min,3,>100%,Yes
+PT0508,2026-06-25,Jun,Thursday,Weekday,Evening,KTM,K02,Business,Shopping,319,71.0,19.3,8.1,58.7,40.4,Clear,None,Concession,No,3.9,1,6,3,5-10 min,3,60-80%,No
+PT0509,2026-06-04,Jun,Thursday,Weekday,Morning,Bus,B04,Shopping,Tourist,217,84.9,7.8,11.6,16.2,4.4,Heavy Rain,None,Monthly Pass,No,3.7,5,6,1,10-15 min,4,80-100%,No
+PT0510,2026-02-21,Feb,Saturday,Weekend,Evening,MRT,M03,Business,City Centre,636,100.3,7.0,3.3,24.8,12.3,Clear,None,Normal,No,3.8,5,2,3,2-5 min,2,>100%,Yes
+PT0511,2026-08-27,Aug,Thursday,Weekday,Afternoon,Bus,B02,Business,City Centre,250,91.8,12.3,5.1,32.7,11.1,Clear,None,Normal,No,4.0,1,8,2,5-10 min,3,80-100%,No
+PT0512,2026-05-18,May,Monday,Weekday,Evening,KTM,K01,City Centre,Business,552,118.0,14.3,3.5,38.9,30.5,Clear,None,Monthly Pass,No,3.4,7,5,3,2-5 min,2,>100%,Yes
+PT0513,2026-04-24,Apr,Friday,Public Holiday,Evening,KTM,K02,City Centre,Tourist,374,80.0,22.3,8.3,64.1,45.3,Clear,None,Normal,No,3.9,4,4,3,5-10 min,3,60-80%,No
+PT0514,2026-08-13,Aug,Thursday,Weekday,Evening,LRT,L02,Education,City Centre,530,101.6,3.7,3.0,48.0,24.8,Clear,None,Monthly Pass,No,3.5,6,8,3,2-5 min,2,>100%,Yes
+PT0515,2026-08-30,Aug,Sunday,Weekend,Afternoon,MRT,M02,Residential,Education,325,56.6,7.4,0.0,29.7,19.0,Clear,None,Concession,No,4.8,3,8,2,0-2 min,1,<60%,No
+PT0516,2026-09-24,Sep,Thursday,Weekday,Afternoon,Bus,B02,Residential,City Centre,233,87.1,14.9,8.9,41.2,14.6,Clear,None,Normal,No,3.7,8,9,2,5-10 min,3,80-100%,No
+PT0517,2026-05-23,May,Saturday,Weekend,Night,KTM,K02,Education,City Centre,177,39.3,21.2,10.3,58.3,42.4,Light Rain,None,Monthly Pass,No,4.2,5,5,4,10-15 min,4,<60%,No
+PT0518,2026-11-28,Nov,Saturday,Weekend,Afternoon,KTM,K02,City Centre,Shopping,298,70.1,16.0,7.2,52.1,36.6,Heavy Rain,None,Concession,No,4.5,6,11,2,5-10 min,3,60-80%,No
+PT0519,2026-08-06,Aug,Thursday,Weekday,Evening,MRT,M01,Business,Shopping,486,76.2,5.5,0.2,27.4,17.8,Clear,None,Concession,No,4.9,2,8,3,0-2 min,1,60-80%,No
+PT0520,2026-07-20,Jul,Monday,Weekday,Evening,MRT,M02,Residential,City Centre,820,118.0,4.5,3.9,41.9,24.7,Clear,None,Normal,No,3.7,7,7,3,2-5 min,2,>100%,Yes
+PT0521,2026-07-20,Jul,Monday,Weekday,Night,Bus,B03,City Centre,Tourist,131,52.2,10.6,9.4,44.4,16.9,Clear,None,Normal,No,4.4,8,7,4,5-10 min,3,<60%,No
+PT0522,2026-04-05,Apr,Sunday,Weekend,Night,MRT,M03,Education,City Centre,200,25.7,4.0,1.9,18.3,11.5,Clear,None,Senior,No,4.8,2,4,4,0-2 min,1,<60%,No
+PT0523,2026-03-15,Mar,Sunday,Weekend,Morning,MRT,M01,Residential,Shopping,746,117.1,6.8,2.4,22.7,14.5,Clear,None,Normal,No,3.6,4,3,1,2-5 min,2,>100%,Yes
+PT0524,2026-11-23,Nov,Monday,Weekday,Night,LRT,L02,Tourist,Shopping,245,35.5,6.5,3.4,37.8,18.6,Light Rain,None,Normal,No,4.6,2,11,4,2-5 min,2,<60%,No
+PT0525,2026-11-01,Nov,Sunday,Weekend,Evening,Bus,B01,Residential,City Centre,233,93.3,12.3,5.2,21.6,8.6,Clear,None,Normal,No,3.6,2,11,3,5-10 min,3,80-100%,No
+PT0526,2026-02-13,Feb,Friday,Weekday,Evening,MRT,M02,Tourist,Education,724,118.0,4.3,2.6,28.8,18.9,Heavy Rain,None,Normal,No,4.4,6,2,3,2-5 min,2,>100%,Yes
+PT0527,2026-10-02,Oct,Friday,Weekday,Morning,LRT,L03,Residential,Tourist,410,76.5,7.3,3.7,19.7,11.7,Light Rain,None,Monthly Pass,No,4.0,2,10,1,2-5 min,2,60-80%,No
+PT0528,2026-05-12,May,Tuesday,Weekday,Evening,MRT,M02,Business,Education,619,99.6,3.0,1.0,34.1,22.0,Clear,None,Normal,No,4.7,0,5,3,0-2 min,1,80-100%,No
+PT0529,2026-09-18,Sep,Friday,Weekday,Afternoon,LRT,L03,Business,Residential,429,84.8,6.3,1.7,20.8,10.1,Clear,None,Normal,No,4.5,6,9,2,0-2 min,1,80-100%,No
+PT0530,2026-08-16,Aug,Sunday,Weekend,Night,MRT,M01,Business,Tourist,312,58.3,5.8,0.9,24.7,15.5,Clear,None,Senior,No,4.7,6,8,4,0-2 min,1,<60%,No
+PT0531,2026-05-13,May,Wednesday,Weekday,Afternoon,LRT,L03,Residential,Residential,374,69.3,9.1,3.9,26.5,12.7,Light Rain,None,Normal,No,3.8,3,5,2,2-5 min,2,60-80%,No
+PT0532,2026-10-16,Oct,Friday,Weekday,Night,Bus,B02,Shopping,Business,150,57.6,10.2,7.5,30.6,12.4,Clear,None,Normal,No,4.3,5,10,4,5-10 min,3,<60%,No
+PT0533,2026-11-29,Nov,Sunday,Weekend,Evening,Bus,B03,City Centre,Business,174,60.2,12.1,14.2,62.3,20.9,Light Rain,None,Monthly Pass,No,3.4,11,11,3,10-15 min,4,60-80%,No
+PT0534,2026-02-25,Feb,Wednesday,Weekday,Evening,MRT,M01,City Centre,Education,742,112.1,4.8,3.2,24.8,12.8,Clear,None,Monthly Pass,No,4.2,4,2,3,2-5 min,2,>100%,Yes
+PT0535,2026-12-06,Dec,Sunday,Weekend,Night,Bus,B03,Residential,City Centre,145,51.9,8.3,9.8,60.9,21.5,Clear,None,Normal,No,3.8,7,12,4,5-10 min,3,<60%,No
+PT0536,2026-04-06,Apr,Monday,Weekday,Afternoon,KTM,K01,Shopping,City Centre,302,70.6,17.8,4.9,35.3,27.1,Clear,None,Monthly Pass,No,4.1,2,4,2,2-5 min,2,60-80%,No
+PT0537,2026-08-14,Aug,Friday,Weekday,Afternoon,Bus,B02,Tourist,Education,204,75.8,12.6,8.3,40.6,15.4,Light Rain,None,Monthly Pass,No,4.3,3,8,2,5-10 min,3,60-80%,No
+PT0538,2026-01-07,Jan,Wednesday,Weekday,Morning,MRT,M03,Business,Residential,621,102.1,3.4,4.6,19.7,10.8,Heavy Rain,None,Concession,No,3.9,4,1,1,2-5 min,2,>100%,Yes
+PT0539,2026-12-25,Dec,Friday,Weekday,Afternoon,MRT,M03,Business,Residential,432,68.7,8.2,1.8,31.0,17.2,Clear,None,Monthly Pass,No,5.0,6,12,2,0-2 min,1,60-80%,No
+PT0540,2026-12-24,Dec,Thursday,Weekday,Morning,Bus,B01,Residential,Tourist,208,83.2,7.3,9.1,20.6,7.0,Clear,Concert,Concession,No,4.0,8,12,1,5-10 min,3,80-100%,No
+PT0541,2026-10-21,Oct,Wednesday,Public Holiday,Night,MRT,M02,Business,Business,179,32.4,8.1,5.2,37.7,22.6,Clear,None,Monthly Pass,No,4.5,1,10,4,5-10 min,3,<60%,No
+PT0542,2026-06-11,Jun,Thursday,Weekday,Morning,KTM,K02,Residential,Residential,336,82.0,20.0,8.3,60.4,43.0,Light Rain,None,Monthly Pass,No,3.8,2,6,1,5-10 min,3,80-100%,No
+PT0543,2026-12-08,Dec,Tuesday,Weekday,Afternoon,KTM,K02,Education,City Centre,314,79.4,19.3,8.4,53.9,39.8,Heavy Rain,None,Normal,No,4.0,7,12,2,5-10 min,3,60-80%,No
+PT0544,2026-01-08,Jan,Thursday,Weekday,Morning,Bus,B04,Tourist,Education,293,114.0,6.1,7.3,25.4,9.4,Clear,None,Monthly Pass,No,4.0,12,1,1,5-10 min,3,>100%,Yes
+PT0545,2026-07-31,Jul,Friday,Weekday,Night,MRT,M03,Tourist,Business,305,58.4,6.1,3.3,29.7,17.6,Heavy Rain,None,Normal,No,4.7,1,7,4,2-5 min,2,<60%,No
+PT0546,2026-06-12,Jun,Friday,Weekday,Morning,LRT,L03,Tourist,Business,483,89.2,3.0,4.0,25.9,14.1,Clear,None,Normal,No,5.0,6,6,1,2-5 min,2,80-100%,No
+PT0547,2026-10-05,Oct,Monday,Weekday,Afternoon,MRT,M03,Residential,City Centre,663,108.3,6.7,14.1,26.4,12.4,Heavy Rain,None,Concession,Yes,2.9,19,10,2,10-15 min,4,>100%,Yes
+PT0548,2026-11-25,Nov,Wednesday,Weekday,Morning,Bus,B01,Residential,Business,256,95.2,12.1,10.2,23.8,6.9,Clear,None,Normal,No,3.6,12,11,1,10-15 min,4,80-100%,No
+PT0549,2026-09-08,Sep,Tuesday,Weekday,Morning,Bus,B02,City Centre,City Centre,309,117.3,8.8,12.0,45.1,14.8,Clear,None,Monthly Pass,No,3.1,15,9,1,10-15 min,4,>100%,Yes
+PT0550,2026-09-17,Sep,Thursday,Public Holiday,Afternoon,KTM,K01,City Centre,Business,171,47.7,19.9,8.2,44.0,32.4,Light Rain,None,Monthly Pass,No,4.5,6,9,2,5-10 min,3,<60%,No
+PT0551,2026-01-02,Jan,Friday,Weekday,Afternoon,MRT,M03,Education,Residential,469,69.1,5.2,3.2,27.9,16.1,Light Rain,None,Normal,No,5.0,3,1,2,2-5 min,2,60-80%,No
+PT0552,2026-06-26,Jun,Friday,Weekday,Evening,Bus,B04,Residential,City Centre,354,118.0,6.3,4.8,15.7,5.7,Clear,None,Senior,No,3.2,6,6,3,2-5 min,2,>100%,Yes
+PT0553,2026-02-14,Feb,Saturday,Weekend,Night,MRT,M02,Residential,Tourist,493,74.5,9.3,2.5,39.6,24.6,Clear,Festival,Normal,No,4.3,3,2,4,2-5 min,2,60-80%,No
+PT0554,2026-11-23,Nov,Monday,Weekday,Night,LRT,L01,Tourist,Business,238,48.8,6.8,2.1,24.3,12.8,Clear,None,Concession,No,3.8,1,11,4,2-5 min,2,<60%,No
+PT0555,2026-09-17,Sep,Thursday,Weekday,Morning,Bus,B03,City Centre,Education,364,118.0,8.8,10.0,67.8,24.8,Clear,None,Monthly Pass,No,3.3,7,9,1,5-10 min,3,>100%,Yes
+PT0556,2026-09-05,Sep,Saturday,Weekend,Afternoon,MRT,M03,City Centre,Business,389,64.5,7.4,2.9,30.6,13.9,Clear,None,Normal,No,4.2,2,9,2,2-5 min,2,60-80%,No
+PT0557,2026-03-13,Mar,Friday,Weekday,Afternoon,KTM,K01,Education,Shopping,209,50.3,16.5,4.2,52.8,33.4,Light Rain,None,Normal,No,4.2,7,3,2,2-5 min,2,<60%,No
+PT0558,2026-12-04,Dec,Friday,Weekday,Morning,Bus,B02,Tourist,Shopping,211,82.0,9.5,9.8,47.1,15.3,Light Rain,None,Monthly Pass,No,3.8,7,12,1,5-10 min,3,80-100%,No
+PT0559,2026-04-23,Apr,Thursday,Weekday,Evening,MRT,M01,Residential,Residential,640,106.7,4.2,3.3,20.9,12.1,Heavy Rain,None,Monthly Pass,No,3.6,5,4,3,2-5 min,2,>100%,Yes
+PT0560,2026-12-06,Dec,Sunday,Weekend,Evening,KTM,K01,Residential,Shopping,575,118.0,19.0,7.7,45.6,32.2,Heavy Rain,None,Senior,No,3.1,8,12,3,5-10 min,3,>100%,Yes
+PT0561,2026-03-16,Mar,Monday,Weekday,Evening,Bus,B02,Residential,City Centre,417,118.0,12.8,7.1,47.0,17.4,Clear,None,Concession,No,3.0,7,3,3,5-10 min,3,>100%,Yes
+PT0562,2026-02-11,Feb,Wednesday,Weekday,Morning,KTM,K01,Education,Education,471,109.2,17.2,8.9,35.1,30.0,Heavy Rain,None,Normal,No,3.7,7,2,1,5-10 min,3,>100%,Yes
+PT0563,2026-08-19,Aug,Wednesday,Weekday,Morning,Bus,B03,Education,Business,361,118.0,13.1,6.7,50.2,19.2,Clear,None,Senior,No,3.7,9,8,1,5-10 min,3,>100%,Yes
+PT0564,2026-10-06,Oct,Tuesday,Weekday,Morning,Bus,B02,Education,Business,303,109.7,10.9,6.5,44.5,15.6,Clear,None,Monthly Pass,No,4.1,7,10,1,5-10 min,3,>100%,Yes
+PT0565,2026-10-23,Oct,Friday,Weekday,Night,LRT,L02,Business,City Centre,289,52.8,8.8,0.8,27.6,14.8,Light Rain,None,Concession,No,4.7,4,10,4,0-2 min,1,<60%,No
+PT0566,2026-07-22,Jul,Wednesday,Weekday,Night,Bus,B02,Education,Business,147,58.4,11.2,7.5,41.6,13.6,Light Rain,None,Normal,No,4.8,3,7,4,5-10 min,3,<60%,No
+PT0567,2026-05-07,May,Thursday,Weekday,Evening,Bus,B04,City Centre,Education,322,118.0,8.2,5.7,15.4,5.4,Clear,None,Monthly Pass,No,3.7,8,5,3,5-10 min,3,>100%,Yes
+PT0568,2026-12-25,Dec,Friday,Weekday,Evening,Bus,B01,Shopping,City Centre,298,115.6,11.4,7.7,30.8,11.1,Clear,None,Monthly Pass,No,3.3,7,12,3,5-10 min,3,>100%,Yes
+PT0569,2026-09-26,Sep,Saturday,Weekend,Evening,Bus,B03,Education,City Centre,275,114.1,11.9,10.9,55.9,19.2,Clear,None,Monthly Pass,No,3.2,5,9,3,10-15 min,4,>100%,Yes
+PT0570,2026-09-21,Sep,Monday,Weekday,Afternoon,MRT,M03,Tourist,Shopping,561,90.6,6.0,3.4,20.7,11.9,Heavy Rain,None,Normal,No,4.4,1,9,2,2-5 min,2,80-100%,No
+PT0571,2026-11-16,Nov,Monday,Weekday,Morning,KTM,K01,Education,Residential,431,113.7,20.4,4.2,46.6,35.9,Clear,None,Monthly Pass,No,3.7,4,11,1,2-5 min,2,>100%,Yes
+PT0572,2026-05-05,May,Tuesday,Weekday,Afternoon,Bus,B02,Residential,Tourist,203,80.6,9.1,8.0,26.5,9.7,Clear,None,Concession,No,4.0,8,5,2,5-10 min,3,80-100%,No
+PT0573,2026-01-22,Jan,Thursday,Weekday,Afternoon,Bus,B03,City Centre,Shopping,184,74.4,10.3,17.2,51.1,16.8,Heavy Rain,None,Monthly Pass,No,3.8,11,1,2,15+ min,5,60-80%,No
+PT0574,2026-11-24,Nov,Tuesday,Weekday,Afternoon,KTM,K02,Shopping,Residential,270,67.5,21.5,6.3,50.5,36.4,Light Rain,Concert,Normal,No,4.4,4,11,2,5-10 min,3,60-80%,No
+PT0575,2026-02-07,Feb,Saturday,Weekend,Evening,Bus,B01,Residential,Business,201,86.8,12.5,8.5,31.0,9.6,Light Rain,None,Normal,No,4.1,2,2,3,5-10 min,3,80-100%,No
+PT0576,2026-04-30,Apr,Thursday,Public Holiday,Afternoon,KTM,K01,Residential,Tourist,370,89.2,21.2,3.0,46.0,32.8,Clear,None,Concession,No,4.1,5,4,2,2-5 min,2,80-100%,No
+PT0577,2026-11-25,Nov,Wednesday,Weekday,Evening,LRT,L01,City Centre,Business,654,118.0,7.7,12.3,41.1,19.2,Light Rain,None,Monthly Pass,Yes,3.5,16,11,3,10-15 min,4,>100%,Yes
+PT0578,2026-01-30,Jan,Friday,Weekday,Evening,LRT,L01,Residential,Business,503,87.2,10.3,2.4,18.1,6.9,Clear,None,Normal,No,3.9,4,1,3,2-5 min,2,80-100%,No
+PT0579,2026-11-10,Nov,Tuesday,Weekday,Afternoon,Bus,B01,City Centre,Education,197,77.9,10.4,5.9,27.7,8.4,Light Rain,None,Normal,No,4.3,3,11,2,5-10 min,3,60-80%,No
+PT0580,2026-05-27,May,Wednesday,Weekday,Night,Bus,B04,Business,City Centre,103,40.8,14.0,6.8,28.7,8.7,Light Rain,None,Normal,No,4.1,3,5,4,5-10 min,3,<60%,No
+PT0581,2026-04-06,Apr,Monday,Weekday,Evening,MRT,M03,City Centre,Shopping,667,114.6,3.8,2.9,21.5,16.7,Heavy Rain,None,Normal,No,4.1,7,4,3,2-5 min,2,>100%,Yes
+PT0582,2026-08-03,Aug,Monday,Weekday,Afternoon,LRT,L01,Business,Residential,425,77.0,6.3,10.7,29.6,12.2,Clear,None,Normal,Yes,4.4,11,8,2,10-15 min,4,60-80%,No
+PT0583,2026-05-20,May,Wednesday,Weekday,Evening,LRT,L03,City Centre,Shopping,396,74.7,6.1,5.9,20.1,9.5,Clear,None,Senior,No,4.0,5,5,3,5-10 min,3,60-80%,No
+PT0584,2026-07-19,Jul,Sunday,Weekend,Afternoon,Bus,B02,City Centre,Business,156,59.6,10.3,6.6,31.5,10.7,Clear,None,Normal,No,4.0,7,7,2,5-10 min,3,<60%,No
+PT0585,2026-01-19,Jan,Monday,Weekday,Morning,MRT,M01,Business,City Centre,623,103.4,4.3,0.7,29.6,18.2,Clear,Sports,Monthly Pass,No,3.5,9,1,1,0-2 min,1,>100%,Yes
+PT0586,2026-01-01,Jan,Thursday,Weekday,Afternoon,Bus,B03,Business,Residential,182,65.7,10.8,18.0,49.9,15.3,Heavy Rain,None,Normal,No,3.9,13,1,2,15+ min,5,60-80%,No
+PT0587,2026-03-24,Mar,Tuesday,Weekday,Afternoon,LRT,L02,City Centre,Business,426,82.0,7.7,6.7,32.3,13.0,Clear,None,Normal,No,3.8,7,3,2,5-10 min,3,80-100%,No
+PT0588,2026-05-10,May,Sunday,Weekend,Evening,MRT,M01,Tourist,Education,419,72.9,3.9,3.2,22.2,14.5,Light Rain,Concert,Senior,No,4.6,0,5,3,2-5 min,2,60-80%,No
+PT0589,2026-06-14,Jun,Sunday,Weekend,Morning,LRT,L01,City Centre,Residential,466,87.5,8.6,6.7,31.1,14.0,Light Rain,None,Normal,No,3.8,3,6,1,5-10 min,3,80-100%,No
+PT0590,2026-12-21,Dec,Monday,Weekday,Morning,Bus,B02,Business,Shopping,200,74.0,10.6,8.1,28.2,12.9,Light Rain,None,Normal,No,4.5,6,12,1,5-10 min,3,60-80%,No
+PT0591,2026-11-05,Nov,Thursday,Weekday,Evening,LRT,L02,City Centre,Residential,371,73.1,4.0,1.7,32.3,16.1,Clear,None,Normal,No,3.8,3,11,3,0-2 min,1,60-80%,No
+PT0592,2026-06-23,Jun,Tuesday,Weekday,Evening,MRT,M03,City Centre,Shopping,493,79.8,5.8,5.4,29.8,16.4,Clear,None,Normal,No,4.9,3,6,3,5-10 min,3,60-80%,No
+PT0593,2026-07-09,Jul,Thursday,Weekday,Night,MRT,M02,Residential,Residential,287,46.0,3.9,3.0,41.5,22.2,Heavy Rain,None,Normal,No,5.0,0,7,4,2-5 min,2,<60%,No
+PT0594,2026-03-16,Mar,Monday,Weekday,Night,LRT,L01,Tourist,Education,242,47.1,10.7,3.9,25.4,10.1,Clear,None,Concession,No,4.6,3,3,4,2-5 min,2,<60%,No
+PT0595,2026-04-28,Apr,Tuesday,Weekday,Night,MRT,M02,Shopping,City Centre,321,56.4,5.1,0.2,32.1,20.3,Light Rain,None,Normal,No,4.3,2,4,4,0-2 min,1,<60%,No
+PT0596,2026-01-28,Jan,Wednesday,Weekday,Evening,Bus,B01,City Centre,Business,348,118.0,9.6,8.7,35.7,12.0,Light Rain,None,Normal,No,3.4,16,1,3,5-10 min,3,>100%,Yes
+PT0597,2026-01-14,Jan,Wednesday,Weekday,Evening,Bus,B01,Tourist,Residential,226,89.4,9.6,7.3,21.4,8.2,Light Rain,None,Monthly Pass,No,3.5,7,1,3,5-10 min,3,80-100%,No
+PT0598,2026-01-16,Jan,Friday,Weekday,Night,Bus,B02,Shopping,City Centre,118,48.0,11.8,6.0,33.6,12.5,Light Rain,None,Normal,No,4.1,3,1,4,5-10 min,3,<60%,No
+PT0599,2026-03-20,Mar,Friday,Weekday,Evening,Bus,B02,Business,City Centre,292,118.0,12.3,4.7,45.9,15.4,Clear,None,Senior,No,3.5,3,3,3,2-5 min,2,>100%,Yes
+PT0600,2026-07-25,Jul,Saturday,Weekend,Morning,MRT,M01,Residential,Business,442,69.0,6.6,3.2,33.5,14.5,Light Rain,None,Concession,No,4.8,4,7,1,2-5 min,2,60-80%,No
+PT0601,2026-07-28,Jul,Tuesday,Weekday,Morning,Bus,B04,City Centre,Education,297,118.0,5.6,6.2,13.8,3.5,Light Rain,Concert,Senior,No,3.7,7,7,1,5-10 min,3,>100%,Yes
+PT0602,2026-03-26,Mar,Thursday,Weekday,Afternoon,MRT,M01,Tourist,Education,531,86.7,6.4,1.5,27.3,14.6,Light Rain,None,Senior,No,4.0,2,3,2,0-2 min,1,80-100%,No
+PT0603,2026-01-06,Jan,Tuesday,Weekday,Night,Bus,B02,Business,City Centre,166,67.7,12.4,5.9,26.8,9.0,Clear,None,Monthly Pass,No,4.5,2,1,4,5-10 min,3,60-80%,No
+PT0604,2026-08-10,Aug,Monday,Weekday,Morning,LRT,L02,Education,Shopping,485,86.1,5.0,5.1,41.1,19.9,Clear,Concert,Monthly Pass,No,3.9,0,8,1,5-10 min,3,80-100%,No
+PT0605,2026-09-09,Sep,Wednesday,Weekday,Evening,MRT,M02,Education,City Centre,443,69.3,3.3,2.1,28.8,17.4,Clear,None,Monthly Pass,No,3.6,5,9,3,2-5 min,2,60-80%,No
+PT0606,2026-03-19,Mar,Thursday,Weekday,Afternoon,LRT,L02,Tourist,Residential,356,69.1,6.3,3.7,41.4,21.1,Clear,None,Concession,No,4.8,4,3,2,2-5 min,2,60-80%,No
+PT0607,2026-01-31,Jan,Saturday,Weekend,Night,LRT,L01,Residential,City Centre,238,33.5,6.6,1.8,26.6,13.9,Clear,None,Concession,No,4.5,2,1,4,0-2 min,1,<60%,No
+PT0608,2026-10-09,Oct,Friday,Weekday,Night,Bus,B04,Business,Shopping,143,47.4,8.8,6.0,15.2,5.0,Clear,None,Concession,No,4.1,2,10,4,5-10 min,3,<60%,No
+PT0609,2026-08-07,Aug,Friday,Weekday,Evening,MRT,M02,Residential,Shopping,792,118.0,5.7,4.0,37.2,22.8,Clear,Exhibition,Monthly Pass,No,3.9,6,8,3,2-5 min,2,>100%,Yes
+PT0610,2026-04-20,Apr,Monday,Weekday,Afternoon,LRT,L02,Business,Tourist,324,57.7,10.5,4.9,36.2,18.8,Clear,None,Normal,No,4.4,2,4,2,2-5 min,2,<60%,No
+PT0611,2026-04-19,Apr,Sunday,Weekend,Morning,LRT,L02,Tourist,City Centre,419,80.5,4.1,4.8,36.5,18.1,Light Rain,None,Normal,No,5.0,0,4,1,2-5 min,2,80-100%,No
+PT0612,2026-12-16,Dec,Wednesday,Weekday,Afternoon,MRT,M02,Shopping,City Centre,480,81.1,4.4,4.9,42.6,23.2,Light Rain,None,Normal,No,4.0,5,12,2,2-5 min,2,80-100%,No
+PT0613,2026-10-04,Oct,Sunday,Weekend,Afternoon,MRT,M03,Tourist,Business,312,41.5,6.8,3.0,18.2,8.5,Light Rain,None,Concession,No,4.4,0,10,2,2-5 min,2,<60%,No
+PT0614,2026-10-30,Oct,Friday,Weekday,Morning,LRT,L03,Residential,Business,579,107.6,4.0,4.2,17.8,10.3,Light Rain,None,Normal,No,4.0,0,10,1,2-5 min,2,>100%,Yes
+PT0615,2026-06-26,Jun,Friday,Weekday,Night,MRT,M02,Tourist,City Centre,384,70.4,5.7,3.2,37.1,20.9,Clear,Exhibition,Monthly Pass,No,4.4,3,6,4,2-5 min,2,60-80%,No
+PT0616,2026-01-19,Jan,Monday,Weekday,Morning,Bus,B02,City Centre,Business,327,118.0,10.3,6.4,49.4,15.8,Clear,None,Normal,No,3.4,6,1,1,5-10 min,3,>100%,Yes
+PT0617,2026-01-20,Jan,Tuesday,Weekday,Morning,KTM,K01,Residential,Business,461,102.4,17.4,4.7,35.0,24.2,Clear,None,Normal,No,3.3,4,1,1,2-5 min,2,>100%,Yes
+PT0618,2026-07-21,Jul,Tuesday,Weekday,Morning,KTM,K01,Business,City Centre,549,118.0,16.7,5.8,34.9,28.6,Light Rain,None,Normal,No,3.5,5,7,1,5-10 min,3,>100%,Yes
+PT0619,2026-12-16,Dec,Wednesday,Weekday,Afternoon,Bus,B04,Residential,Tourist,183,69.3,10.2,7.1,23.5,7.3,Clear,None,Normal,No,4.6,3,12,2,5-10 min,3,60-80%,No
+PT0620,2026-02-25,Feb,Wednesday,Weekday,Morning,Bus,B03,Tourist,Residential,256,99.3,10.8,11.7,47.0,16.7,Clear,None,Normal,No,3.3,6,2,1,10-15 min,4,80-100%,No
+PT0621,2026-08-29,Aug,Saturday,Weekend,Evening,KTM,K01,Business,Shopping,657,118.0,18.6,7.9,47.4,31.9,Light Rain,None,Monthly Pass,No,2.8,10,8,3,5-10 min,3,>100%,Yes
+PT0622,2026-10-29,Oct,Thursday,Weekday,Morning,LRT,L01,Business,Residential,476,90.3,7.4,4.8,20.2,10.0,Heavy Rain,None,Monthly Pass,No,3.7,5,10,1,2-5 min,2,80-100%,No
+PT0623,2026-12-14,Dec,Monday,Weekday,Afternoon,MRT,M02,City Centre,Residential,369,58.2,5.2,2.2,40.6,24.0,Heavy Rain,None,Concession,No,4.7,5,12,2,2-5 min,2,<60%,No
+PT0624,2026-08-25,Aug,Tuesday,Weekday,Evening,LRT,L02,City Centre,Tourist,417,77.0,3.0,2.7,37.9,18.5,Clear,None,Concession,No,5.0,2,8,3,2-5 min,2,60-80%,No
+PT0625,2026-01-30,Jan,Friday,Weekday,Night,Bus,B02,Residential,City Centre,139,42.0,13.2,14.1,36.4,12.1,Heavy Rain,None,Concession,No,3.7,3,1,4,10-15 min,4,<60%,No
+PT0626,2026-02-22,Feb,Sunday,Weekend,Morning,Bus,B01,Business,Shopping,241,93.4,11.8,7.7,17.3,6.2,Clear,None,Normal,No,3.6,6,2,1,5-10 min,3,80-100%,No
+PT0627,2026-01-16,Jan,Friday,Weekday,Night,MRT,M01,Education,Shopping,202,33.4,4.6,2.8,23.9,15.7,Clear,None,Normal,No,4.9,0,1,4,2-5 min,2,<60%,No
+PT0628,2026-01-04,Jan,Sunday,Weekend,Night,Bus,B04,Residential,Tourist,170,63.3,9.2,6.7,20.7,5.6,Light Rain,None,Normal,No,4.5,3,1,4,5-10 min,3,60-80%,No
+PT0629,2026-06-17,Jun,Wednesday,Weekday,Night,LRT,L02,City Centre,Business,227,44.5,5.5,3.0,38.1,17.7,Clear,None,Normal,No,4.0,1,6,4,2-5 min,2,<60%,No
+PT0630,2026-11-13,Nov,Friday,Weekday,Morning,KTM,K02,Business,Residential,313,67.7,19.2,9.0,59.9,44.1,Clear,None,Monthly Pass,No,3.7,6,11,1,5-10 min,3,60-80%,No
+PT0631,2026-01-21,Jan,Wednesday,Weekday,Evening,Bus,B01,City Centre,Residential,220,90.3,9.0,9.9,13.1,5.9,Heavy Rain,None,Normal,No,3.3,8,1,3,5-10 min,3,80-100%,No
+PT0632,2026-05-22,May,Friday,Weekday,Afternoon,Bus,B03,Shopping,Business,251,90.1,8.8,10.7,62.0,20.6,Clear,None,Normal,No,3.3,6,5,2,10-15 min,4,80-100%,No
+PT0633,2026-03-21,Mar,Saturday,Weekend,Morning,Bus,B01,Business,Education,154,59.5,11.6,6.2,16.6,6.2,Clear,None,Concession,No,3.9,4,3,1,5-10 min,3,<60%,No
+PT0634,2026-09-01,Sep,Tuesday,Weekday,Evening,Bus,B04,Education,Residential,248,96.0,6.8,12.8,36.9,13.1,Heavy Rain,None,Concession,No,3.3,6,9,3,10-15 min,4,80-100%,No
+PT0635,2026-07-08,Jul,Wednesday,Public Holiday,Evening,Bus,B04,Business,City Centre,323,118.0,7.1,7.2,19.2,7.0,Clear,Concert,Normal,No,2.6,9,7,3,5-10 min,3,>100%,Yes
+PT0636,2026-01-02,Jan,Friday,Weekday,Morning,LRT,L03,Residential,Business,569,103.8,5.9,3.5,22.6,9.8,Light Rain,None,Normal,No,4.2,9,1,1,2-5 min,2,>100%,Yes
+PT0637,2026-07-28,Jul,Tuesday,Weekday,Night,Bus,B04,Business,Tourist,105,37.9,10.0,10.4,23.0,6.6,Light Rain,None,Normal,No,3.6,5,7,4,10-15 min,4,<60%,No
+PT0638,2026-07-02,Jul,Thursday,Weekday,Night,LRT,L03,City Centre,Business,268,48.7,4.4,0.6,29.3,10.7,Clear,None,Concession,No,4.5,3,7,4,0-2 min,1,<60%,No
+PT0639,2026-02-04,Feb,Wednesday,Weekday,Night,LRT,L01,Shopping,City Centre,218,34.4,6.3,1.9,27.2,15.5,Clear,None,Normal,No,4.0,0,2,4,0-2 min,1,<60%,No
+PT0640,2026-08-02,Aug,Sunday,Weekend,Afternoon,Bus,B03,Business,Shopping,296,118.0,11.8,7.9,60.8,23.9,Clear,Exhibition,Normal,No,2.4,11,8,2,5-10 min,3,>100%,Yes
+PT0641,2026-10-22,Oct,Thursday,Weekday,Evening,LRT,L01,Residential,City Centre,594,105.7,3.1,2.4,30.8,14.2,Clear,Sports,Monthly Pass,No,4.2,6,10,3,2-5 min,2,>100%,Yes
+PT0642,2026-03-21,Mar,Saturday,Weekend,Night,Bus,B01,Education,City Centre,132,55.9,9.4,3.5,26.5,8.8,Clear,None,Normal,No,4.5,2,3,4,2-5 min,2,<60%,No
+PT0643,2026-07-31,Jul,Friday,Weekday,Night,KTM,K01,Business,Education,147,40.0,14.5,3.4,31.1,25.0,Clear,None,Senior,No,4.4,2,7,4,2-5 min,2,<60%,No
+PT0644,2026-03-01,Mar,Sunday,Weekend,Morning,Bus,B02,Shopping,City Centre,270,110.0,13.7,7.8,38.3,12.6,Clear,None,Normal,No,3.5,10,3,1,5-10 min,3,>100%,Yes
+PT0645,2026-12-26,Dec,Saturday,Weekend,Morning,Bus,B02,Education,City Centre,255,99.3,14.3,8.6,45.4,16.0,Clear,Concert,Monthly Pass,No,3.5,5,12,1,5-10 min,3,80-100%,No
+PT0646,2026-05-15,May,Friday,Weekday,Afternoon,LRT,L01,City Centre,Shopping,293,51.9,7.8,0.2,30.4,14.4,Clear,Festival,Monthly Pass,No,4.5,4,5,2,0-2 min,1,<60%,No
+PT0647,2026-01-07,Jan,Wednesday,Weekday,Evening,Bus,B04,Business,Business,338,118.0,9.1,11.0,15.7,4.1,Light Rain,None,Normal,No,2.5,12,1,3,10-15 min,4,>100%,Yes
+PT0648,2026-08-11,Aug,Tuesday,Weekday,Evening,LRT,L02,City Centre,Residential,433,77.3,6.6,2.4,37.4,19.9,Light Rain,None,Senior,No,4.6,3,8,3,2-5 min,2,60-80%,No
+PT0649,2026-09-25,Sep,Friday,Weekday,Evening,Bus,B01,Tourist,Shopping,252,103.8,9.5,14.9,35.3,11.1,Heavy Rain,Sports,Monthly Pass,No,2.4,12,9,3,10-15 min,4,>100%,Yes
+PT0650,2026-06-21,Jun,Sunday,Public Holiday,Evening,Bus,B04,Business,Residential,254,105.5,15.1,8.5,13.6,3.6,Light Rain,Concert,Normal,No,3.4,7,6,3,5-10 min,3,>100%,Yes
+PT0651,2026-04-05,Apr,Sunday,Public Holiday,Night,KTM,K01,Residential,City Centre,118,22.9,20.1,7.7,36.5,26.6,Heavy Rain,None,Senior,No,4.3,2,4,4,5-10 min,3,<60%,No
+PT0652,2026-04-28,Apr,Tuesday,Weekday,Morning,LRT,L02,City Centre,Tourist,437,78.1,7.8,3.3,42.7,21.2,Clear,Sports,Monthly Pass,No,4.3,1,4,1,2-5 min,2,60-80%,No
+PT0653,2026-05-05,May,Tuesday,Weekday,Afternoon,Bus,B01,Business,Tourist,195,70.3,13.1,7.5,28.4,7.4,Clear,None,Monthly Pass,No,3.8,3,5,2,5-10 min,3,60-80%,No
+PT0654,2026-11-13,Nov,Friday,Weekday,Evening,Bus,B04,Shopping,Education,355,118.0,6.6,7.9,9.9,3.5,Clear,None,Normal,No,2.9,11,11,3,5-10 min,3,>100%,Yes
+PT0655,2026-02-19,Feb,Thursday,Weekday,Afternoon,KTM,K02,Business,City Centre,302,61.9,22.3,7.5,65.1,45.7,Heavy Rain,None,Normal,No,4.1,7,2,2,5-10 min,3,60-80%,No
+PT0656,2026-08-22,Aug,Saturday,Weekend,Morning,Bus,B04,City Centre,Business,191,70.8,8.6,11.5,18.9,5.8,Clear,None,Normal,No,3.2,7,8,1,10-15 min,4,60-80%,No
+PT0657,2026-10-02,Oct,Friday,Weekday,Afternoon,MRT,M03,Business,City Centre,420,64.1,7.8,0.8,16.8,10.1,Clear,None,Concession,No,3.9,0,10,2,0-2 min,1,60-80%,No
+PT0658,2026-09-03,Sep,Thursday,Weekday,Afternoon,Bus,B04,Business,City Centre,233,86.1,10.3,6.6,39.5,13.3,Clear,None,Normal,No,4.0,2,9,2,5-10 min,3,80-100%,No
+PT0659,2026-08-22,Aug,Saturday,Weekend,Afternoon,Bus,B04,Residential,Tourist,227,89.1,11.3,8.8,26.3,10.9,Light Rain,Concert,Normal,No,4.4,4,8,2,5-10 min,3,80-100%,No
+PT0660,2026-02-09,Feb,Monday,Weekday,Afternoon,Bus,B04,City Centre,Business,226,91.0,11.1,5.9,16.3,4.4,Light Rain,Concert,Concession,No,3.9,6,2,2,5-10 min,3,80-100%,No
+PT0661,2026-07-21,Jul,Tuesday,Public Holiday,Morning,LRT,L03,City Centre,Tourist,497,94.8,6.1,4.1,17.8,8.3,Clear,None,Monthly Pass,No,3.6,3,7,1,2-5 min,2,80-100%,No
+PT0662,2026-11-23,Nov,Monday,Weekday,Morning,LRT,L03,Shopping,Business,558,105.7,5.4,7.5,15.3,7.5,Heavy Rain,None,Monthly Pass,No,4.1,6,11,1,5-10 min,3,>100%,Yes
+PT0663,2026-07-08,Jul,Wednesday,Weekday,Afternoon,Bus,B03,Tourist,Shopping,196,76.1,14.3,24.6,65.8,22.3,Clear,None,Monthly Pass,Yes,3.3,15,7,2,15+ min,5,60-80%,No
+PT0664,2026-01-11,Jan,Sunday,Weekend,Night,MRT,M02,Education,City Centre,315,50.1,5.0,3.0,36.3,22.6,Light Rain,None,Monthly Pass,No,4.8,0,1,4,2-5 min,2,<60%,No
+PT0665,2026-12-24,Dec,Thursday,Weekday,Evening,LRT,L02,Business,Education,634,117.9,3.0,2.7,29.1,12.9,Clear,None,Monthly Pass,No,4.0,3,12,3,2-5 min,2,>100%,Yes
+PT0666,2026-12-13,Dec,Sunday,Weekend,Afternoon,LRT,L03,Residential,Business,314,57.6,7.0,5.1,31.9,12.7,Heavy Rain,None,Normal,No,4.1,2,12,2,5-10 min,3,<60%,No
+PT0667,2026-05-21,May,Thursday,Weekday,Evening,Bus,B02,Tourist,Education,381,118.0,11.6,10.0,34.8,11.8,Light Rain,None,Monthly Pass,No,3.4,8,5,3,5-10 min,3,>100%,Yes
+PT0668,2026-01-11,Jan,Sunday,Weekend,Evening,Bus,B01,Residential,Education,180,73.2,11.6,10.4,24.6,7.5,Light Rain,Sports,Senior,No,3.5,8,1,3,10-15 min,4,60-80%,No
+PT0669,2026-06-14,Jun,Sunday,Weekend,Afternoon,Bus,B01,Tourist,Residential,205,77.3,13.5,7.4,23.4,8.4,Light Rain,None,Concession,No,4.6,4,6,2,5-10 min,3,60-80%,No
+PT0670,2026-09-17,Sep,Thursday,Weekday,Evening,MRT,M01,City Centre,Business,688,118.0,7.1,0.7,34.0,21.4,Clear,None,Monthly Pass,No,3.3,4,9,3,0-2 min,1,>100%,Yes
+PT0671,2026-03-10,Mar,Tuesday,Weekday,Afternoon,Bus,B04,Shopping,Tourist,192,76.0,9.0,14.2,33.2,9.4,Clear,None,Normal,Yes,3.6,11,3,2,10-15 min,4,60-80%,No
+PT0672,2026-11-17,Nov,Tuesday,Weekday,Morning,Bus,B01,Residential,City Centre,247,100.8,10.0,7.5,14.1,5.1,Clear,None,Concession,No,3.2,6,11,1,5-10 min,3,>100%,Yes
+PT0673,2026-12-22,Dec,Tuesday,Weekday,Morning,Bus,B01,Business,Education,289,109.0,10.6,5.5,27.4,9.7,Clear,None,Concession,No,3.2,5,12,1,5-10 min,3,>100%,Yes
+PT0674,2026-01-17,Jan,Saturday,Weekend,Evening,LRT,L01,Shopping,Education,346,70.5,8.0,2.0,30.9,13.7,Light Rain,Exhibition,Normal,No,4.4,0,1,3,0-2 min,1,60-80%,No
+PT0675,2026-05-17,May,Sunday,Weekend,Evening,KTM,K01,City Centre,Residential,308,76.9,18.6,3.2,38.7,30.7,Clear,None,Normal,No,4.0,4,5,3,2-5 min,2,60-80%,No
+PT0676,2026-11-18,Nov,Wednesday,Weekday,Night,LRT,L01,Residential,Shopping,192,37.2,7.2,3.8,15.0,7.6,Clear,None,Normal,No,4.6,3,11,4,2-5 min,2,<60%,No
+PT0677,2026-03-30,Mar,Monday,Weekday,Morning,LRT,L03,Education,Tourist,504,94.3,5.5,6.7,29.1,13.7,Heavy Rain,Concert,Concession,No,4.0,7,3,1,5-10 min,3,80-100%,No
+PT0678,2026-11-19,Nov,Thursday,Weekday,Night,KTM,K01,Education,Residential,167,34.5,20.5,3.7,40.2,27.0,Clear,None,Normal,No,4.4,0,11,4,2-5 min,2,<60%,No
+PT0679,2026-03-12,Mar,Thursday,Weekday,Evening,Bus,B03,Residential,Shopping,224,91.7,9.5,8.5,52.5,18.7,Clear,None,Monthly Pass,No,3.5,4,3,3,5-10 min,3,80-100%,No
+PT0680,2026-07-03,Jul,Friday,Weekday,Evening,MRT,M03,Tourist,Shopping,820,118.0,3.0,7.4,23.5,10.7,Heavy Rain,Sports,Monthly Pass,No,4.0,8,7,3,5-10 min,3,>100%,Yes
+PT0681,2026-01-12,Jan,Monday,Weekday,Evening,MRT,M01,Shopping,City Centre,739,118.0,3.0,2.2,30.8,18.0,Light Rain,None,Monthly Pass,No,3.8,9,1,3,2-5 min,2,>100%,Yes
+PT0682,2026-10-03,Oct,Saturday,Weekend,Evening,Bus,B03,Shopping,Residential,309,118.0,10.3,14.8,56.6,18.6,Clear,None,Normal,No,2.6,12,10,3,10-15 min,4,>100%,Yes
+PT0683,2026-04-29,Apr,Wednesday,Weekday,Night,MRT,M03,City Centre,City Centre,250,43.9,4.7,0.4,27.5,16.8,Clear,None,Concession,No,4.6,4,4,4,0-2 min,1,<60%,No
+PT0684,2026-07-13,Jul,Monday,Weekday,Evening,Bus,B04,Residential,Business,348,118.0,9.6,7.6,10.5,3.5,Clear,None,Normal,No,2.8,6,7,3,5-10 min,3,>100%,Yes
+PT0685,2026-09-16,Sep,Wednesday,Weekday,Afternoon,Bus,B01,Education,Shopping,134,51.4,12.8,15.0,29.1,9.4,Light Rain,None,Monthly Pass,Yes,4.4,12,9,2,10-15 min,4,<60%,No
+PT0686,2026-03-18,Mar,Wednesday,Weekday,Night,MRT,M03,Residential,Tourist,209,31.5,5.1,3.6,25.4,16.5,Light Rain,None,Normal,No,4.7,3,3,4,2-5 min,2,<60%,No
+PT0687,2026-06-08,Jun,Monday,Weekday,Evening,Bus,B01,Business,Tourist,278,106.0,8.4,8.7,32.2,11.1,Light Rain,Sports,Monthly Pass,No,3.4,7,6,3,5-10 min,3,>100%,Yes
+PT0688,2026-05-04,May,Monday,Weekday,Morning,Bus,B03,Residential,Residential,299,116.0,12.9,11.0,65.3,23.6,Clear,None,Monthly Pass,No,3.7,12,5,1,10-15 min,4,>100%,Yes
+PT0689,2026-01-18,Jan,Sunday,Weekend,Morning,Bus,B03,Residential,Tourist,348,118.0,12.4,11.7,59.3,21.5,Light Rain,None,Monthly Pass,No,3.6,12,1,1,10-15 min,4,>100%,Yes
+PT0690,2026-05-25,May,Monday,Weekday,Afternoon,KTM,K02,Education,Residential,276,58.2,21.7,8.0,62.1,43.7,Light Rain,None,Normal,No,3.9,5,5,2,5-10 min,3,<60%,No
+PT0691,2026-08-03,Aug,Monday,Weekday,Morning,MRT,M01,Residential,City Centre,613,98.4,3.2,15.1,39.6,20.2,Heavy Rain,None,Monthly Pass,Yes,3.5,17,8,1,15+ min,5,80-100%,No
+PT0692,2026-07-27,Jul,Monday,Weekday,Evening,Bus,B01,Residential,Business,276,108.1,8.7,8.1,15.8,5.0,Clear,Exhibition,Monthly Pass,No,3.2,4,7,3,5-10 min,3,>100%,Yes
+PT0693,2026-08-26,Aug,Wednesday,Weekday,Morning,LRT,L02,Residential,Shopping,556,102.6,5.3,6.1,37.1,19.0,Clear,None,Monthly Pass,No,4.4,4,8,1,5-10 min,3,>100%,Yes
+PT0694,2026-09-20,Sep,Sunday,Weekend,Night,MRT,M02,Business,City Centre,571,90.1,8.7,5.1,45.3,23.7,Heavy Rain,Sports,Monthly Pass,No,3.7,4,9,4,5-10 min,3,80-100%,No
+PT0695,2026-04-25,Apr,Saturday,Weekend,Morning,MRT,M02,Tourist,Business,410,62.8,3.5,4.9,40.0,24.8,Clear,None,Senior,No,4.4,4,4,1,2-5 min,2,60-80%,No
+PT0696,2026-01-27,Jan,Tuesday,Weekday,Afternoon,LRT,L02,Shopping,City Centre,482,92.2,8.6,3.3,38.3,16.0,Light Rain,None,Normal,No,4.5,7,1,2,2-5 min,2,80-100%,No
+PT0697,2026-12-07,Dec,Monday,Weekday,Night,Bus,B01,Business,Education,177,58.4,9.3,7.0,41.2,12.6,Light Rain,None,Senior,No,3.9,3,12,4,5-10 min,3,<60%,No
+PT0698,2026-02-27,Feb,Friday,Weekday,Morning,Bus,B02,Education,Tourist,269,101.9,8.9,8.1,27.9,9.8,Light Rain,None,Normal,No,3.5,3,2,1,5-10 min,3,>100%,Yes
+PT0699,2026-06-08,Jun,Monday,Weekday,Afternoon,LRT,L02,City Centre,Business,363,65.2,3.6,1.1,40.7,22.2,Clear,None,Normal,No,4.7,2,6,2,0-2 min,1,60-80%,No
+PT0700,2026-02-12,Feb,Thursday,Weekday,Afternoon,MRT,M03,Shopping,Tourist,509,79.8,10.2,7.1,21.0,9.4,Light Rain,None,Normal,No,3.9,4,2,2,5-10 min,3,60-80%,No
+PT0701,2026-01-12,Jan,Monday,Weekday,Night,KTM,K01,City Centre,Business,156,35.8,19.5,0.3,42.2,30.7,Clear,None,Normal,No,3.7,2,1,4,0-2 min,1,<60%,No
+PT0702,2026-07-21,Jul,Tuesday,Weekday,Afternoon,Bus,B02,Shopping,Education,227,92.6,11.9,9.5,35.4,12.8,Clear,None,Monthly Pass,No,3.9,5,7,2,5-10 min,3,80-100%,No
+PT0703,2026-04-02,Apr,Thursday,Weekday,Afternoon,LRT,L02,Business,Shopping,426,83.9,9.1,0.8,41.9,21.7,Clear,None,Normal,No,4.2,4,4,2,0-2 min,1,80-100%,No
+PT0704,2026-11-01,Nov,Sunday,Public Holiday,Afternoon,LRT,L01,Residential,City Centre,359,64.7,7.0,2.1,29.4,13.9,Clear,None,Concession,No,4.1,0,11,2,2-5 min,2,60-80%,No
+PT0705,2026-07-31,Jul,Friday,Weekday,Night,MRT,M01,City Centre,Education,257,46.0,6.8,1.1,22.9,16.4,Clear,None,Normal,No,3.8,1,7,4,0-2 min,1,<60%,No
+PT0706,2026-03-12,Mar,Thursday,Weekday,Night,KTM,K02,City Centre,Residential,146,30.8,20.7,6.4,58.2,45.1,Light Rain,None,Monthly Pass,No,4.9,8,3,4,5-10 min,3,<60%,No
+PT0707,2026-04-01,Apr,Wednesday,Weekday,Evening,LRT,L01,Residential,City Centre,552,95.3,6.6,4.9,18.7,8.3,Clear,None,Concession,No,4.3,6,4,3,2-5 min,2,80-100%,No
+PT0708,2026-07-15,Jul,Wednesday,Weekday,Evening,Bus,B03,Shopping,City Centre,319,118.0,9.7,13.6,51.1,18.6,Clear,None,Monthly Pass,No,3.8,9,7,3,10-15 min,4,>100%,Yes
+PT0709,2026-04-08,Apr,Wednesday,Weekday,Morning,KTM,K02,Education,Shopping,295,74.1,17.3,5.7,60.9,46.5,Clear,None,Normal,No,4.0,5,4,1,5-10 min,3,60-80%,No
+PT0710,2026-11-07,Nov,Saturday,Weekend,Evening,Bus,B02,Residential,Shopping,268,98.4,13.3,8.0,47.0,16.4,Light Rain,None,Monthly Pass,No,4.3,4,11,3,5-10 min,3,80-100%,No
+PT0711,2026-05-04,May,Monday,Weekday,Evening,KTM,K01,Education,Business,544,118.0,15.0,3.7,44.0,31.6,Light Rain,None,Concession,No,3.1,4,5,3,2-5 min,2,>100%,Yes
+PT0712,2026-01-24,Jan,Saturday,Weekend,Morning,Bus,B04,Education,Business,224,92.8,8.8,4.7,16.7,5.8,Clear,None,Senior,No,4.0,4,1,1,2-5 min,2,80-100%,No
+PT0713,2026-03-17,Mar,Tuesday,Weekday,Morning,Bus,B03,Education,Business,301,111.0,10.3,9.5,51.2,17.5,Clear,None,Monthly Pass,No,3.5,10,3,1,5-10 min,3,>100%,Yes
+PT0714,2026-08-11,Aug,Tuesday,Weekday,Afternoon,MRT,M01,City Centre,Education,480,78.8,7.0,5.4,31.2,16.7,Clear,None,Normal,No,3.2,2,8,2,5-10 min,3,60-80%,No
+PT0715,2026-01-20,Jan,Tuesday,Weekday,Morning,Bus,B02,City Centre,Education,233,87.9,10.5,10.9,18.1,5.5,Light Rain,None,Normal,No,4.1,4,1,1,10-15 min,4,80-100%,No
+PT0716,2026-12-13,Dec,Sunday,Weekend,Night,Bus,B01,Residential,Tourist,151,55.2,9.7,6.9,30.1,10.2,Light Rain,None,Monthly Pass,No,3.9,2,12,4,5-10 min,3,<60%,No
+PT0717,2026-05-23,May,Saturday,Weekend,Evening,Bus,B04,Tourist,City Centre,238,92.4,11.8,7.5,8.0,3.5,Clear,None,Normal,No,3.8,9,5,3,5-10 min,3,80-100%,No
+PT0718,2026-03-06,Mar,Friday,Weekday,Morning,KTM,K01,City Centre,Education,510,116.6,15.0,2.3,39.5,32.6,Clear,None,Senior,No,3.5,5,3,1,2-5 min,2,>100%,Yes
+PT0719,2026-01-17,Jan,Saturday,Weekend,Night,LRT,L02,Business,Business,184,37.3,8.9,3.8,50.9,22.8,Light Rain,None,Normal,No,4.4,1,1,4,2-5 min,2,<60%,No
+PT0720,2026-06-30,Jun,Tuesday,Weekday,Afternoon,MRT,M02,Tourist,Education,555,98.3,7.5,0.0,39.2,22.2,Clear,None,Monthly Pass,No,3.9,3,6,2,0-2 min,1,80-100%,No
+PT0721,2026-06-30,Jun,Tuesday,Weekday,Night,Bus,B03,Residential,Education,174,69.0,14.0,8.3,53.2,20.7,Clear,Festival,Concession,No,4.0,4,6,4,5-10 min,3,60-80%,No
+PT0722,2026-01-13,Jan,Tuesday,Weekday,Evening,Bus,B01,City Centre,Residential,279,109.8,9.8,4.0,33.9,12.3,Clear,None,Normal,No,4.2,2,1,3,2-5 min,2,>100%,Yes
+PT0723,2026-04-12,Apr,Sunday,Weekend,Afternoon,Bus,B01,Business,Tourist,219,84.3,10.5,16.1,52.8,16.7,Light Rain,None,Normal,Yes,3.5,17,4,2,15+ min,5,80-100%,No
+PT0724,2026-05-19,May,Tuesday,Weekday,Evening,LRT,L03,City Centre,Business,470,92.2,6.6,4.7,35.3,15.9,Light Rain,None,Normal,No,4.2,2,5,3,2-5 min,2,80-100%,No
+PT0725,2026-11-25,Nov,Wednesday,Public Holiday,Morning,MRT,M03,Shopping,City Centre,578,96.7,6.6,1.4,34.6,18.6,Light Rain,None,Normal,No,3.6,3,11,1,0-2 min,1,80-100%,No
+PT0726,2026-11-21,Nov,Saturday,Weekend,Evening,Bus,B01,Shopping,Tourist,245,90.7,12.6,10.5,28.4,9.8,Heavy Rain,None,Senior,No,3.0,8,11,3,10-15 min,4,80-100%,No
+PT0727,2026-04-11,Apr,Saturday,Weekend,Afternoon,LRT,L01,Business,City Centre,368,70.8,8.1,4.1,35.8,14.0,Clear,None,Monthly Pass,No,4.2,0,4,2,2-5 min,2,60-80%,No
+PT0728,2026-10-17,Oct,Saturday,Weekend,Evening,LRT,L01,Business,City Centre,452,80.7,6.3,2.4,33.4,15.9,Clear,None,Normal,No,4.2,1,10,3,2-5 min,2,80-100%,No
+PT0729,2026-01-30,Jan,Friday,Weekday,Afternoon,KTM,K01,Education,Tourist,233,56.3,16.9,8.5,45.5,32.7,Light Rain,None,Normal,No,3.4,5,1,2,5-10 min,3,<60%,No
+PT0730,2026-08-10,Aug,Monday,Weekday,Morning,MRT,M02,Business,Tourist,460,71.6,3.0,2.7,39.1,24.8,Clear,None,Normal,No,5.0,0,8,1,2-5 min,2,60-80%,No
+PT0731,2026-12-08,Dec,Tuesday,Weekday,Night,Bus,B01,Shopping,City Centre,127,40.5,11.7,6.9,32.8,8.7,Light Rain,None,Concession,No,4.1,2,12,4,5-10 min,3,<60%,No
+PT0732,2026-03-31,Mar,Tuesday,Weekday,Afternoon,KTM,K01,City Centre,Business,329,74.2,17.5,3.9,42.0,31.1,Light Rain,None,Normal,No,4.4,0,3,2,2-5 min,2,60-80%,No
+PT0733,2026-01-31,Jan,Saturday,Weekend,Afternoon,KTM,K02,Business,Shopping,306,75.7,19.3,4.3,56.7,42.5,Light Rain,None,Normal,No,4.3,4,1,2,2-5 min,2,60-80%,No
+PT0734,2026-10-04,Oct,Sunday,Weekend,Evening,LRT,L02,Residential,Shopping,820,118.0,9.4,6.5,37.6,19.7,Light Rain,None,Normal,No,3.4,3,10,3,5-10 min,3,>100%,Yes
+PT0735,2026-09-24,Sep,Thursday,Weekday,Evening,Bus,B01,Shopping,Education,402,118.0,11.8,8.0,27.6,10.1,Clear,None,Monthly Pass,No,2.9,11,9,3,5-10 min,3,>100%,Yes
+PT0736,2026-06-16,Jun,Tuesday,Weekday,Morning,Bus,B04,Tourist,Education,368,118.0,8.5,12.4,28.6,9.8,Clear,None,Monthly Pass,No,2.5,13,6,1,10-15 min,4,>100%,Yes
+PT0737,2026-08-30,Aug,Sunday,Weekend,Evening,Bus,B02,Residential,City Centre,274,101.3,13.7,5.3,42.5,13.0,Clear,None,Normal,No,3.7,3,8,3,5-10 min,3,>100%,Yes
+PT0738,2026-12-06,Dec,Sunday,Weekend,Evening,MRT,M02,Residential,City Centre,608,104.6,3.0,4.0,45.7,25.8,Heavy Rain,None,Normal,No,4.2,4,12,3,2-5 min,2,>100%,Yes
+PT0739,2026-11-04,Nov,Wednesday,Weekday,Afternoon,Bus,B01,Shopping,Residential,197,77.5,11.7,8.1,43.0,13.7,Light Rain,None,Senior,No,4.6,8,11,2,5-10 min,3,60-80%,No
+PT0740,2026-07-04,Jul,Saturday,Weekend,Morning,Bus,B02,Education,Business,191,70.7,10.9,7.6,24.4,8.0,Clear,None,Senior,No,3.8,3,7,1,5-10 min,3,60-80%,No
+PT0741,2026-10-29,Oct,Thursday,Weekday,Morning,Bus,B04,City Centre,Tourist,167,57.4,9.9,7.2,34.6,13.2,Clear,None,Normal,No,3.6,8,10,1,5-10 min,3,<60%,No
+PT0742,2026-05-09,May,Saturday,Weekend,Evening,LRT,L03,Education,City Centre,457,82.1,6.5,4.0,30.2,10.2,Clear,None,Normal,No,3.8,5,5,3,2-5 min,2,80-100%,No
+PT0743,2026-06-05,Jun,Friday,Weekday,Night,MRT,M02,Residential,Business,274,42.9,5.0,1.4,35.2,20.9,Clear,None,Concession,No,4.2,2,6,4,0-2 min,1,<60%,No
+PT0744,2026-12-20,Dec,Sunday,Weekend,Evening,KTM,K01,Shopping,City Centre,357,81.2,19.1,4.6,34.3,27.9,Light Rain,None,Normal,No,3.5,1,12,3,2-5 min,2,80-100%,No
+PT0745,2026-03-31,Mar,Tuesday,Weekday,Morning,Bus,B04,City Centre,Tourist,247,96.2,7.0,7.0,11.2,3.5,Clear,None,Normal,No,3.9,5,3,1,5-10 min,3,80-100%,No
+PT0746,2026-05-23,May,Saturday,Weekend,Evening,LRT,L01,Shopping,Business,364,73.7,8.6,2.6,38.7,19.1,Heavy Rain,None,Monthly Pass,No,4.3,2,5,3,2-5 min,2,60-80%,No
+PT0747,2026-05-28,May,Thursday,Weekday,Morning,LRT,L02,Business,Business,584,111.9,5.5,4.1,28.5,15.0,Clear,None,Senior,No,4.0,7,5,1,2-5 min,2,>100%,Yes
+PT0748,2026-04-21,Apr,Tuesday,Public Holiday,Morning,KTM,K01,Residential,City Centre,425,92.8,18.3,4.1,44.0,31.4,Clear,None,Monthly Pass,No,3.8,0,4,1,2-5 min,2,80-100%,No
+PT0749,2026-12-13,Dec,Sunday,Weekend,Afternoon,Bus,B01,Residential,Shopping,313,118.0,10.3,4.1,17.7,6.9,Clear,None,Senior,No,3.8,2,12,2,2-5 min,2,>100%,Yes
+PT0750,2026-10-03,Oct,Saturday,Weekend,Evening,MRT,M03,Business,City Centre,544,85.9,6.2,6.1,30.7,15.8,Heavy Rain,None,Senior,No,3.5,2,10,3,5-10 min,3,80-100%,No
+PT0751,2026-02-15,Feb,Sunday,Weekend,Afternoon,LRT,L01,Residential,City Centre,404,80.1,6.8,2.9,30.0,14.2,Clear,None,Concession,No,3.6,0,2,2,2-5 min,2,80-100%,No
+PT0752,2026-08-13,Aug,Thursday,Weekday,Morning,LRT,L03,Business,City Centre,657,117.7,3.0,1.8,25.7,13.6,Clear,None,Concession,No,3.7,10,8,1,0-2 min,1,>100%,Yes
+PT0753,2026-09-09,Sep,Wednesday,Weekday,Night,Bus,B02,Residential,Business,141,58.6,13.2,26.3,43.4,11.8,Heavy Rain,None,Normal,Yes,2.8,19,9,4,15+ min,5,<60%,No
+PT0754,2026-11-01,Nov,Sunday,Weekend,Evening,KTM,K01,Shopping,Education,362,81.5,18.7,2.0,41.6,29.2,Clear,None,Normal,No,4.4,6,11,3,0-2 min,1,80-100%,No
+PT0755,2026-04-22,Apr,Wednesday,Weekday,Afternoon,LRT,L03,City Centre,Business,433,82.9,8.2,8.5,18.0,8.2,Light Rain,None,Normal,No,3.2,9,4,2,5-10 min,3,80-100%,No
+PT0756,2026-09-25,Sep,Friday,Weekday,Night,LRT,L01,Shopping,Residential,223,41.8,5.7,2.3,22.0,11.1,Clear,None,Concession,No,5.0,3,9,4,2-5 min,2,<60%,No
+PT0757,2026-11-10,Nov,Tuesday,Weekday,Evening,KTM,K02,Residential,City Centre,402,90.1,20.6,8.8,50.2,36.4,Clear,None,Monthly Pass,No,3.5,5,11,3,5-10 min,3,80-100%,No
+PT0758,2026-10-13,Oct,Tuesday,Weekday,Evening,Bus,B03,City Centre,Education,434,118.0,10.0,10.5,54.8,18.4,Clear,None,Normal,No,3.7,12,10,3,10-15 min,4,>100%,Yes
+PT0759,2026-02-04,Feb,Wednesday,Weekday,Afternoon,MRT,M03,City Centre,Residential,435,64.0,6.0,0.7,21.0,13.9,Clear,None,Normal,No,4.8,3,2,2,0-2 min,1,60-80%,No
+PT0760,2026-10-13,Oct,Tuesday,Weekday,Evening,Bus,B03,Business,Shopping,251,95.4,11.8,8.1,41.7,15.9,Clear,None,Monthly Pass,No,4.0,10,10,3,5-10 min,3,80-100%,No
+PT0761,2026-01-08,Jan,Thursday,Weekday,Evening,Bus,B03,Residential,Business,320,118.0,12.2,11.5,59.7,21.0,Light Rain,None,Monthly Pass,No,3.2,11,1,3,10-15 min,4,>100%,Yes
+PT0762,2026-04-06,Apr,Monday,Weekday,Evening,LRT,L03,City Centre,Education,620,115.7,6.6,3.6,23.4,10.7,Clear,None,Monthly Pass,No,3.8,5,4,3,2-5 min,2,>100%,Yes
+PT0763,2026-11-04,Nov,Wednesday,Weekday,Evening,LRT,L02,Business,Shopping,545,94.2,5.5,2.4,38.8,18.9,Light Rain,None,Senior,No,4.1,2,11,3,2-5 min,2,80-100%,No
+PT0764,2026-07-08,Jul,Wednesday,Weekday,Morning,MRT,M02,Education,Shopping,444,72.9,5.1,1.8,34.3,20.1,Clear,None,Normal,No,5.0,3,7,1,0-2 min,1,60-80%,No
+PT0765,2026-02-22,Feb,Sunday,Weekend,Morning,Bus,B04,Shopping,Education,214,74.2,9.5,6.2,23.1,7.1,Clear,None,Normal,No,4.5,3,2,1,5-10 min,3,60-80%,No
+PT0766,2026-01-11,Jan,Sunday,Weekend,Night,MRT,M01,Business,City Centre,261,45.7,8.6,3.3,19.1,12.0,Light Rain,None,Normal,No,4.4,1,1,4,2-5 min,2,<60%,No
+PT0767,2026-09-14,Sep,Monday,Weekday,Afternoon,LRT,L02,Shopping,Residential,376,68.2,6.9,6.1,50.1,24.1,Light Rain,None,Senior,No,4.5,2,9,2,5-10 min,3,60-80%,No
+PT0768,2026-03-16,Mar,Monday,Weekday,Afternoon,LRT,L03,Tourist,City Centre,451,84.1,5.3,3.3,35.7,16.0,Clear,None,Monthly Pass,No,3.9,3,3,2,2-5 min,2,80-100%,No
+PT0769,2026-10-19,Oct,Monday,Weekday,Afternoon,MRT,M02,Tourist,City Centre,392,66.1,7.0,2.7,41.8,23.5,Clear,None,Normal,No,4.0,0,10,2,2-5 min,2,60-80%,No
+PT0770,2026-06-18,Jun,Thursday,Weekday,Afternoon,MRT,M03,Business,Residential,377,64.3,7.7,2.0,18.9,14.9,Clear,Sports,Normal,No,4.6,0,6,2,0-2 min,1,60-80%,No
+PT0771,2026-06-03,Jun,Wednesday,Weekday,Night,LRT,L03,Shopping,City Centre,315,55.8,7.5,5.3,13.7,7.2,Clear,None,Normal,No,4.0,6,6,4,5-10 min,3,<60%,No
+PT0772,2026-11-22,Nov,Sunday,Weekend,Evening,Bus,B02,Business,Shopping,355,118.0,13.5,9.5,25.3,8.8,Clear,None,Normal,No,3.5,10,11,3,5-10 min,3,>100%,Yes
+PT0773,2026-06-13,Jun,Saturday,Weekend,Evening,Bus,B04,City Centre,Residential,269,101.4,9.0,7.3,8.2,3.5,Clear,None,Normal,No,3.8,6,6,3,5-10 min,3,>100%,Yes
+PT0774,2026-10-11,Oct,Sunday,Weekend,Morning,MRT,M02,Shopping,Residential,488,80.9,5.4,3.0,47.5,24.5,Clear,None,Concession,No,4.2,2,10,1,2-5 min,2,80-100%,No
+PT0775,2026-11-24,Nov,Tuesday,Weekday,Afternoon,MRT,M01,City Centre,City Centre,596,90.6,6.0,6.4,31.2,17.7,Light Rain,None,Monthly Pass,No,4.0,2,11,2,5-10 min,3,80-100%,No
+PT0776,2026-02-27,Feb,Friday,Weekday,Evening,Bus,B02,City Centre,Business,329,118.0,11.6,3.7,46.4,18.4,Clear,None,Senior,No,3.1,6,2,3,2-5 min,2,>100%,Yes
+PT0777,2026-09-14,Sep,Monday,Weekday,Morning,Bus,B01,Residential,Tourist,230,87.4,9.6,15.6,23.9,6.3,Light Rain,None,Concession,Yes,3.9,11,9,1,15+ min,5,80-100%,No
+PT0778,2026-07-08,Jul,Wednesday,Weekday,Afternoon,MRT,M03,City Centre,Residential,464,67.8,7.2,3.3,22.7,13.5,Clear,None,Monthly Pass,No,4.8,3,7,2,2-5 min,2,60-80%,No
+PT0779,2026-10-04,Oct,Sunday,Weekend,Morning,Bus,B03,Education,City Centre,249,94.5,10.9,18.2,63.7,21.5,Heavy Rain,None,Monthly Pass,No,3.4,9,10,1,15+ min,5,80-100%,No
+PT0780,2026-03-22,Mar,Sunday,Weekend,Night,LRT,L02,Residential,Tourist,383,72.8,6.4,3.3,42.4,22.0,Clear,Sports,Normal,No,4.6,0,3,4,2-5 min,2,60-80%,No
+PT0781,2026-07-11,Jul,Saturday,Weekend,Evening,LRT,L03,Tourist,City Centre,460,83.3,7.0,4.1,24.9,12.0,Clear,None,Monthly Pass,No,4.3,3,7,3,2-5 min,2,80-100%,No
+PT0782,2026-12-11,Dec,Friday,Weekday,Afternoon,MRT,M03,Business,City Centre,476,76.4,7.8,1.3,28.4,15.9,Clear,None,Normal,No,4.3,2,12,2,0-2 min,1,60-80%,No
+PT0783,2026-01-21,Jan,Wednesday,Weekday,Morning,KTM,K01,Shopping,Residential,409,98.4,13.3,4.8,44.1,31.2,Clear,None,Monthly Pass,No,4.1,6,1,1,2-5 min,2,80-100%,No
+PT0784,2026-02-14,Feb,Saturday,Weekend,Night,LRT,L03,Business,City Centre,191,43.0,6.5,2.8,19.6,8.8,Clear,None,Monthly Pass,No,4.1,5,2,4,2-5 min,2,<60%,No
+PT0785,2026-03-06,Mar,Friday,Weekday,Morning,Bus,B03,Education,Business,329,116.0,10.9,11.2,56.4,20.5,Clear,None,Normal,No,3.5,8,3,1,10-15 min,4,>100%,Yes
+PT0786,2026-05-14,May,Thursday,Weekday,Evening,Bus,B02,Business,City Centre,392,118.0,9.8,10.1,40.5,14.6,Clear,Concert,Concession,No,3.1,9,5,3,10-15 min,4,>100%,Yes
+PT0787,2026-12-29,Dec,Tuesday,Weekday,Evening,Bus,B03,Residential,Education,342,118.0,10.9,7.5,58.2,20.9,Light Rain,None,Senior,No,4.2,6,12,3,5-10 min,3,>100%,Yes
+PT0788,2026-12-20,Dec,Sunday,Weekend,Evening,MRT,M02,Business,Residential,519,88.3,5.6,3.3,36.0,20.5,Light Rain,None,Normal,No,4.3,5,12,3,2-5 min,2,80-100%,No
+PT0789,2026-12-18,Dec,Friday,Public Holiday,Afternoon,KTM,K01,City Centre,Business,204,41.9,18.9,4.5,44.1,30.8,Light Rain,None,Senior,No,4.2,0,12,2,2-5 min,2,<60%,No
+PT0790,2026-06-29,Jun,Monday,Weekday,Afternoon,KTM,K02,City Centre,Shopping,184,41.7,21.1,10.2,59.3,42.1,Heavy Rain,None,Normal,No,3.8,3,6,2,10-15 min,4,<60%,No
+PT0791,2026-10-11,Oct,Sunday,Weekend,Morning,LRT,L03,Residential,Education,310,50.9,7.1,2.8,25.7,14.2,Clear,None,Normal,No,4.7,3,10,1,2-5 min,2,<60%,No
+PT0792,2026-02-16,Feb,Monday,Weekday,Afternoon,MRT,M01,Residential,Shopping,485,83.6,7.5,0.4,39.8,23.2,Heavy Rain,None,Monthly Pass,No,3.9,2,2,2,0-2 min,1,80-100%,No
+PT0793,2026-07-14,Jul,Tuesday,Weekday,Evening,Bus,B01,Residential,Shopping,258,102.0,9.7,6.0,30.4,10.6,Clear,None,Concession,No,3.4,6,7,3,5-10 min,3,>100%,Yes
+PT0794,2026-08-11,Aug,Tuesday,Weekday,Morning,Bus,B04,Shopping,Residential,234,86.8,7.5,5.4,23.0,6.0,Light Rain,None,Monthly Pass,No,4.2,4,8,1,5-10 min,3,80-100%,No
+PT0795,2026-04-26,Apr,Sunday,Weekend,Morning,KTM,K02,Business,Shopping,519,118.0,17.7,4.4,55.1,40.3,Clear,None,Concession,No,3.9,6,4,1,2-5 min,2,>100%,Yes
+PT0796,2026-09-12,Sep,Saturday,Weekend,Night,KTM,K01,Residential,Tourist,202,45.9,17.6,3.8,39.6,32.7,Light Rain,None,Normal,No,4.1,4,9,4,2-5 min,2,<60%,No
+PT0797,2026-06-19,Jun,Friday,Weekday,Afternoon,Bus,B02,Education,Residential,181,72.1,9.6,13.6,37.5,11.7,Heavy Rain,None,Monthly Pass,No,3.0,9,6,2,10-15 min,4,60-80%,No
+PT0798,2026-08-06,Aug,Thursday,Weekday,Afternoon,KTM,K01,Business,Shopping,250,51.1,17.6,4.1,39.5,29.4,Clear,None,Normal,No,4.5,3,8,2,2-5 min,2,<60%,No
+PT0799,2026-01-30,Jan,Friday,Weekday,Morning,MRT,M03,City Centre,Education,609,103.6,4.7,5.8,27.4,13.3,Light Rain,None,Normal,No,3.5,6,1,1,5-10 min,3,>100%,Yes
+PT0800,2026-12-27,Dec,Sunday,Weekend,Morning,LRT,L03,Residential,Residential,455,92.5,5.4,2.9,31.6,13.0,Clear,None,Concession,No,4.2,0,12,1,2-5 min,2,80-100%,No
+PT0801,2026-01-08,Jan,Thursday,Weekday,Morning,Bus,B04,City Centre,Shopping,210,76.9,8.2,10.0,35.4,9.8,Light Rain,None,Normal,No,4.4,9,1,1,5-10 min,3,60-80%,No
+PT0802,2026-08-23,Aug,Sunday,Weekend,Afternoon,Bus,B02,City Centre,Education,140,49.2,12.7,7.9,38.5,13.4,Light Rain,Concert,Concession,No,4.5,7,8,2,5-10 min,3,<60%,No
+PT0803,2026-08-24,Aug,Monday,Weekday,Morning,MRT,M01,Residential,Residential,566,101.4,4.2,1.9,41.2,24.4,Clear,None,Monthly Pass,No,3.8,7,8,1,0-2 min,1,>100%,Yes
+PT0804,2026-09-19,Sep,Saturday,Weekend,Afternoon,LRT,L03,Tourist,City Centre,369,64.9,6.7,3.0,22.7,6.8,Clear,None,Normal,No,4.7,0,9,2,2-5 min,2,60-80%,No
+PT0805,2026-01-06,Jan,Tuesday,Weekday,Evening,LRT,L01,Residential,Business,553,106.8,5.0,3.5,13.2,7.1,Light Rain,None,Concession,No,3.8,5,1,3,2-5 min,2,>100%,Yes
+PT0806,2026-01-17,Jan,Saturday,Weekend,Night,MRT,M01,Business,City Centre,342,58.4,6.1,3.4,19.7,11.1,Light Rain,None,Normal,No,4.5,1,1,4,2-5 min,2,<60%,No
+PT0807,2026-09-23,Sep,Wednesday,Weekday,Afternoon,Bus,B03,City Centre,Education,260,102.7,11.1,8.3,44.1,15.9,Clear,None,Normal,No,4.1,6,9,2,5-10 min,3,>100%,Yes
+PT0808,2026-09-19,Sep,Saturday,Weekend,Night,Bus,B01,Residential,City Centre,136,48.5,11.5,4.5,12.8,5.7,Clear,None,Normal,No,4.6,1,9,4,2-5 min,2,<60%,No
+PT0809,2026-08-25,Aug,Tuesday,Weekday,Evening,MRT,M01,Education,Business,612,103.1,5.3,5.2,27.3,14.2,Light Rain,None,Monthly Pass,No,4.2,4,8,3,5-10 min,3,>100%,Yes
+PT0810,2026-12-27,Dec,Sunday,Weekend,Afternoon,LRT,L02,City Centre,Education,303,63.8,8.5,2.5,39.1,16.1,Clear,None,Senior,No,4.4,2,12,2,2-5 min,2,60-80%,No
+PT0811,2026-01-08,Jan,Thursday,Weekday,Evening,LRT,L01,Education,City Centre,642,117.0,6.1,9.0,27.6,11.0,Heavy Rain,None,Concession,No,3.4,9,1,3,5-10 min,3,>100%,Yes
+PT0812,2026-03-17,Mar,Tuesday,Weekday,Afternoon,Bus,B03,Shopping,City Centre,253,91.4,8.7,14.4,54.6,20.4,Light Rain,None,Monthly Pass,No,3.5,7,3,2,10-15 min,4,80-100%,No
+PT0813,2026-08-13,Aug,Thursday,Weekday,Afternoon,MRT,M03,Education,Residential,518,82.0,4.4,3.9,34.1,17.7,Clear,None,Normal,No,4.8,4,8,2,2-5 min,2,80-100%,No
+PT0814,2026-07-09,Jul,Thursday,Public Holiday,Morning,Bus,B01,Residential,City Centre,262,102.8,14.7,8.3,21.2,6.9,Clear,None,Normal,No,3.0,7,7,1,5-10 min,3,>100%,Yes
+PT0815,2026-07-14,Jul,Tuesday,Weekday,Afternoon,MRT,M01,Tourist,Tourist,348,60.1,6.2,2.5,32.5,20.5,Clear,None,Concession,No,4.5,0,7,2,2-5 min,2,60-80%,No
+PT0816,2026-09-30,Sep,Wednesday,Weekday,Night,KTM,K02,Education,Business,195,44.0,21.7,8.2,56.8,42.2,Light Rain,None,Normal,No,3.7,4,9,4,5-10 min,3,<60%,No
+PT0817,2026-04-29,Apr,Wednesday,Weekday,Morning,MRT,M01,City Centre,Tourist,434,73.9,3.0,2.6,32.6,19.5,Clear,Concert,Monthly Pass,No,4.6,4,4,1,2-5 min,2,60-80%,No
+PT0818,2026-03-22,Mar,Sunday,Weekend,Afternoon,LRT,L03,Business,Education,244,39.8,5.8,0.0,22.2,9.4,Clear,None,Concession,No,4.5,0,3,2,0-2 min,1,<60%,No
+PT0819,2026-03-04,Mar,Wednesday,Weekday,Afternoon,Bus,B01,Residential,City Centre,242,98.3,13.1,3.1,26.9,8.5,Clear,None,Normal,No,4.0,3,3,2,2-5 min,2,80-100%,No
+PT0820,2026-03-26,Mar,Thursday,Weekday,Afternoon,LRT,L03,Business,City Centre,482,90.8,7.9,1.9,33.1,18.1,Clear,None,Normal,No,4.4,1,3,2,0-2 min,1,80-100%,No
+PT0821,2026-08-25,Aug,Tuesday,Weekday,Afternoon,LRT,L02,City Centre,Tourist,333,56.3,8.1,1.2,36.5,17.8,Clear,None,Normal,No,3.9,7,8,2,0-2 min,1,<60%,No
+PT0822,2026-12-01,Dec,Tuesday,Weekday,Evening,KTM,K02,Shopping,Tourist,258,56.3,22.0,6.1,54.5,39.0,Clear,None,Monthly Pass,No,4.1,0,12,3,5-10 min,3,<60%,No
+PT0823,2026-08-01,Aug,Saturday,Weekend,Evening,KTM,K02,Education,Business,246,54.3,20.2,8.6,57.5,41.4,Clear,None,Normal,No,3.4,4,8,3,5-10 min,3,<60%,No
+PT0824,2026-11-20,Nov,Friday,Public Holiday,Morning,MRT,M03,City Centre,Tourist,738,118.0,7.5,3.4,20.8,13.6,Heavy Rain,None,Concession,No,3.2,1,11,1,2-5 min,2,>100%,Yes
+PT0825,2026-10-22,Oct,Thursday,Weekday,Night,Bus,B01,Residential,Education,172,64.5,11.0,5.0,23.5,8.4,Clear,None,Normal,No,4.0,5,10,4,2-5 min,2,60-80%,No
+PT0826,2026-04-19,Apr,Sunday,Weekend,Afternoon,Bus,B03,Business,Shopping,304,118.0,10.1,6.0,53.0,18.9,Clear,None,Monthly Pass,No,3.6,8,4,2,5-10 min,3,>100%,Yes
+PT0827,2026-12-24,Dec,Thursday,Weekday,Afternoon,Bus,B04,Residential,Tourist,235,92.7,12.0,14.6,23.0,6.2,Clear,None,Concession,Yes,3.9,16,12,2,10-15 min,4,80-100%,No
+PT0828,2026-05-04,May,Monday,Weekday,Evening,Bus,B04,City Centre,Shopping,244,99.0,7.1,7.8,22.0,9.0,Clear,None,Monthly Pass,No,3.5,6,5,3,5-10 min,3,80-100%,No
+PT0829,2026-09-17,Sep,Thursday,Public Holiday,Evening,KTM,K01,Tourist,City Centre,502,118.0,20.5,4.8,38.6,31.1,Light Rain,None,Senior,No,3.3,5,9,3,2-5 min,2,>100%,Yes
+PT0830,2026-12-15,Dec,Tuesday,Weekday,Evening,LRT,L02,City Centre,Shopping,458,84.3,3.0,4.4,35.3,16.8,Clear,None,Monthly Pass,No,4.1,2,12,3,2-5 min,2,80-100%,No
+PT0831,2026-09-19,Sep,Saturday,Weekend,Morning,LRT,L01,Business,Tourist,515,85.6,4.3,5.2,39.8,17.8,Clear,None,Normal,No,4.9,4,9,1,5-10 min,3,80-100%,No
+PT0832,2026-04-29,Apr,Wednesday,Weekday,Evening,KTM,K01,Residential,City Centre,463,104.7,19.0,1.8,42.4,29.3,Clear,None,Senior,No,3.3,6,4,3,0-2 min,1,>100%,Yes
+PT0833,2026-02-13,Feb,Friday,Weekday,Afternoon,KTM,K01,City Centre,Residential,234,54.9,18.2,3.9,40.1,30.1,Clear,None,Normal,No,4.3,0,2,2,2-5 min,2,<60%,No
+PT0834,2026-07-29,Jul,Wednesday,Weekday,Morning,LRT,L02,Business,Residential,465,86.7,3.9,2.2,30.4,16.6,Clear,None,Monthly Pass,No,4.7,4,7,1,2-5 min,2,80-100%,No
+PT0835,2026-06-06,Jun,Saturday,Weekend,Morning,MRT,M02,Residential,Business,394,66.2,4.0,3.0,38.0,24.1,Clear,None,Monthly Pass,No,4.6,1,6,1,2-5 min,2,60-80%,No
+PT0836,2026-07-15,Jul,Wednesday,Weekday,Afternoon,KTM,K01,Tourist,Residential,228,53.3,21.9,4.7,42.9,30.5,Heavy Rain,None,Normal,No,4.5,0,7,2,2-5 min,2,<60%,No
+PT0837,2026-11-14,Nov,Saturday,Weekend,Afternoon,KTM,K01,Business,Tourist,291,65.4,19.0,5.6,44.6,33.1,Light Rain,None,Concession,No,4.2,1,11,2,5-10 min,3,60-80%,No
+PT0838,2026-06-18,Jun,Thursday,Weekday,Evening,MRT,M03,Business,Business,686,110.8,6.6,4.9,20.9,12.7,Light Rain,None,Normal,No,3.5,2,6,3,2-5 min,2,>100%,Yes
+PT0839,2026-09-22,Sep,Tuesday,Public Holiday,Morning,MRT,M01,Residential,Residential,620,100.8,10.9,0.0,26.2,16.9,Clear,None,Normal,No,4.2,5,9,1,0-2 min,1,>100%,Yes
+PT0840,2026-06-01,Jun,Monday,Weekday,Night,KTM,K01,Education,Business,217,45.9,14.9,6.8,46.2,32.8,Clear,None,Normal,No,4.4,4,6,4,5-10 min,3,<60%,No
+PT0841,2026-06-07,Jun,Sunday,Weekend,Afternoon,Bus,B03,City Centre,Business,171,68.8,10.3,7.9,68.2,24.1,Clear,None,Normal,No,3.5,5,6,2,5-10 min,3,60-80%,No
+PT0842,2026-02-13,Feb,Friday,Weekday,Morning,LRT,L02,Residential,City Centre,444,87.5,4.1,0.0,36.6,19.0,Clear,None,Monthly Pass,No,4.1,2,2,1,0-2 min,1,80-100%,No
+PT0843,2026-06-02,Jun,Tuesday,Weekday,Night,MRT,M01,Tourist,Shopping,273,32.4,6.8,1.9,25.9,18.1,Clear,None,Normal,No,4.1,1,6,4,0-2 min,1,<60%,No
+PT0844,2026-05-31,May,Sunday,Weekend,Afternoon,LRT,L03,Business,Tourist,336,62.5,6.1,1.4,16.6,9.7,Clear,None,Monthly Pass,No,4.2,3,5,2,0-2 min,1,60-80%,No
+PT0845,2026-12-23,Dec,Wednesday,Weekday,Morning,LRT,L02,City Centre,Business,477,87.9,5.1,7.1,36.8,19.6,Clear,None,Monthly Pass,No,4.1,4,12,1,5-10 min,3,80-100%,No
+PT0846,2026-01-16,Jan,Friday,Weekday,Afternoon,LRT,L02,Residential,Education,420,80.5,7.4,4.4,40.2,22.4,Light Rain,None,Monthly Pass,No,4.0,0,1,2,2-5 min,2,80-100%,No
+PT0847,2026-06-25,Jun,Thursday,Public Holiday,Morning,Bus,B03,Residential,Tourist,374,118.0,14.1,8.3,48.5,18.9,Clear,None,Normal,No,3.7,10,6,1,5-10 min,3,>100%,Yes
+PT0848,2026-11-01,Nov,Sunday,Weekend,Evening,Bus,B02,Tourist,Residential,343,118.0,12.9,7.5,43.2,15.6,Clear,None,Monthly Pass,No,3.3,10,11,3,5-10 min,3,>100%,Yes
+PT0849,2026-10-28,Oct,Wednesday,Weekday,Morning,Bus,B02,Shopping,Residential,261,103.9,12.7,8.5,41.4,15.7,Clear,None,Monthly Pass,No,3.8,8,10,1,5-10 min,3,>100%,Yes
+PT0850,2026-09-14,Sep,Monday,Public Holiday,Afternoon,LRT,L02,Residential,Shopping,643,118.0,9.8,4.2,38.1,19.5,Heavy Rain,None,Normal,No,4.2,8,9,2,2-5 min,2,>100%,Yes
+PT0851,2026-07-16,Jul,Thursday,Weekday,Evening,KTM,K02,Tourist,Education,403,87.1,18.1,4.9,48.8,38.6,Clear,None,Concession,No,3.4,4,7,3,2-5 min,2,80-100%,No
+PT0852,2026-01-14,Jan,Wednesday,Weekday,Evening,MRT,M03,City Centre,Business,666,110.5,4.7,1.8,26.6,18.5,Clear,None,Monthly Pass,No,4.1,6,1,3,0-2 min,1,>100%,Yes
+PT0853,2026-10-26,Oct,Monday,Weekday,Evening,Bus,B04,City Centre,Shopping,200,73.8,7.9,5.4,25.7,9.9,Clear,None,Monthly Pass,No,4.5,3,10,3,5-10 min,3,60-80%,No
+PT0854,2026-01-06,Jan,Tuesday,Weekday,Evening,MRT,M01,City Centre,Residential,603,102.1,3.0,3.1,28.8,18.5,Clear,None,Normal,No,3.9,4,1,3,2-5 min,2,>100%,Yes
+PT0855,2026-04-20,Apr,Monday,Weekday,Afternoon,LRT,L01,Residential,Business,500,91.7,5.6,0.0,21.3,12.5,Clear,None,Monthly Pass,No,4.4,3,4,2,0-2 min,1,80-100%,No
+PT0856,2026-04-25,Apr,Saturday,Weekend,Evening,MRT,M03,City Centre,Education,360,59.9,6.2,1.6,24.3,13.3,Clear,None,Monthly Pass,No,3.9,3,4,3,0-2 min,1,<60%,No
+PT0857,2026-05-12,May,Tuesday,Weekday,Morning,Bus,B03,Shopping,Business,274,106.6,8.3,14.6,69.4,24.8,Heavy Rain,None,Concession,No,3.3,8,5,1,10-15 min,4,>100%,Yes
+PT0858,2026-12-12,Dec,Saturday,Weekend,Afternoon,MRT,M03,Business,Tourist,745,118.0,5.9,3.1,26.0,13.0,Light Rain,None,Monthly Pass,No,4.0,2,12,2,2-5 min,2,>100%,Yes
+PT0859,2026-09-21,Sep,Monday,Weekday,Evening,LRT,L03,Residential,Shopping,416,75.9,4.2,5.1,27.9,13.2,Clear,None,Monthly Pass,No,4.8,5,9,3,5-10 min,3,60-80%,No
+PT0860,2026-01-15,Jan,Thursday,Weekday,Morning,MRT,M01,City Centre,Shopping,539,86.1,3.1,2.5,29.1,16.4,Light Rain,Sports,Monthly Pass,No,4.5,6,1,1,2-5 min,2,80-100%,No
+PT0861,2026-09-02,Sep,Wednesday,Weekday,Afternoon,MRT,M01,Residential,Business,470,75.4,5.3,0.0,26.9,16.3,Clear,None,Normal,No,4.2,0,9,2,0-2 min,1,60-80%,No
+PT0862,2026-08-06,Aug,Thursday,Weekday,Evening,MRT,M02,Residential,Education,627,98.7,3.8,1.2,39.8,23.2,Clear,None,Monthly Pass,No,3.8,2,8,3,0-2 min,1,80-100%,No
+PT0863,2026-12-24,Dec,Thursday,Weekday,Evening,KTM,K02,Education,City Centre,472,111.7,19.2,7.9,55.0,41.3,Heavy Rain,None,Monthly Pass,No,3.7,13,12,3,5-10 min,3,>100%,Yes
+PT0864,2026-03-25,Mar,Wednesday,Weekday,Afternoon,MRT,M02,Shopping,City Centre,619,98.1,3.0,2.6,36.1,23.6,Light Rain,Festival,Normal,No,3.3,7,3,2,2-5 min,2,80-100%,No
+PT0865,2026-05-30,May,Saturday,Weekend,Afternoon,Bus,B04,City Centre,Shopping,248,93.5,11.4,5.5,19.0,7.0,Clear,None,Normal,No,4.4,3,5,2,5-10 min,3,80-100%,No
+PT0866,2026-08-30,Aug,Sunday,Weekend,Evening,Bus,B04,City Centre,Residential,215,87.7,11.1,8.2,15.5,3.6,Clear,None,Concession,No,3.5,6,8,3,5-10 min,3,80-100%,No
+PT0867,2026-09-13,Sep,Sunday,Weekend,Evening,Bus,B03,City Centre,Tourist,338,118.0,10.9,14.9,52.3,18.4,Light Rain,None,Normal,No,3.2,15,9,3,10-15 min,4,>100%,Yes
+PT0868,2026-09-22,Sep,Tuesday,Weekday,Evening,MRT,M02,Business,Business,642,98.0,5.8,4.8,33.0,19.0,Clear,Festival,Normal,No,4.1,4,9,3,2-5 min,2,80-100%,No
+PT0869,2026-08-09,Aug,Sunday,Weekend,Night,Bus,B02,Education,Tourist,189,70.4,12.4,10.9,40.0,13.1,Light Rain,Sports,Normal,No,3.9,6,8,4,10-15 min,4,60-80%,No
+PT0870,2026-09-24,Sep,Thursday,Weekday,Afternoon,MRT,M03,Residential,City Centre,568,94.0,7.4,0.0,18.5,10.3,Clear,None,Normal,No,3.8,4,9,2,0-2 min,1,80-100%,No
+PT0871,2026-10-10,Oct,Saturday,Weekend,Evening,Bus,B03,City Centre,Education,204,81.6,13.2,10.9,64.7,21.1,Light Rain,None,Monthly Pass,No,3.5,1,10,3,10-15 min,4,80-100%,No
+PT0872,2026-11-19,Nov,Thursday,Weekday,Night,MRT,M01,Residential,Business,366,65.5,6.5,13.8,31.5,15.9,Clear,None,Monthly Pass,Yes,3.4,14,11,4,10-15 min,4,60-80%,No
+PT0873,2026-04-19,Apr,Sunday,Weekend,Evening,Bus,B03,Education,Tourist,379,118.0,12.0,9.3,51.3,18.2,Clear,None,Normal,No,3.8,8,4,3,5-10 min,3,>100%,Yes
+PT0874,2026-10-22,Oct,Thursday,Weekday,Night,KTM,K01,Tourist,City Centre,119,32.6,20.1,6.9,45.1,32.0,Heavy Rain,None,Concession,No,4.1,2,10,4,5-10 min,3,<60%,No
+PT0875,2026-02-16,Feb,Monday,Weekday,Morning,LRT,L02,Tourist,Shopping,455,81.9,6.3,1.3,37.5,19.9,Clear,None,Normal,No,4.1,1,2,1,0-2 min,1,80-100%,No
+PT0876,2026-09-12,Sep,Saturday,Public Holiday,Evening,LRT,L01,Residential,Shopping,618,118.0,8.7,0.8,27.1,15.2,Clear,None,Monthly Pass,No,3.4,4,9,3,0-2 min,1,>100%,Yes
+PT0877,2026-06-22,Jun,Monday,Weekday,Afternoon,KTM,K02,Education,City Centre,333,79.4,19.8,4.6,56.3,42.6,Clear,None,Concession,No,4.4,4,6,2,2-5 min,2,60-80%,No
+PT0878,2026-12-29,Dec,Tuesday,Weekday,Morning,MRT,M01,City Centre,Tourist,485,76.9,6.3,4.4,29.3,15.8,Light Rain,None,Concession,No,4.1,5,12,1,2-5 min,2,60-80%,No
+PT0879,2026-12-30,Dec,Wednesday,Weekday,Night,Bus,B03,Education,Residential,146,55.8,14.1,11.0,44.5,15.0,Clear,None,Normal,No,4.6,5,12,4,10-15 min,4,<60%,No
+PT0880,2026-08-23,Aug,Sunday,Weekend,Morning,KTM,K02,Tourist,Shopping,439,104.7,23.1,6.4,51.4,38.7,Clear,None,Normal,No,3.6,5,8,1,5-10 min,3,>100%,Yes
+PT0881,2026-01-25,Jan,Sunday,Weekend,Evening,LRT,L03,City Centre,Shopping,820,118.0,7.7,4.5,17.2,11.6,Light Rain,Sports,Monthly Pass,No,2.8,10,1,3,2-5 min,2,>100%,Yes
+PT0882,2026-03-07,Mar,Saturday,Weekend,Afternoon,LRT,L03,Education,City Centre,329,55.7,5.1,4.1,28.5,13.3,Clear,None,Normal,No,4.5,5,3,2,2-5 min,2,<60%,No
+PT0883,2026-04-07,Apr,Tuesday,Public Holiday,Evening,KTM,K01,Education,Residential,399,88.2,19.0,6.5,43.9,31.7,Light Rain,None,Normal,No,4.0,5,4,3,5-10 min,3,80-100%,No
+PT0884,2026-09-14,Sep,Monday,Weekday,Morning,MRT,M03,Residential,Education,607,101.5,3.2,1.7,29.1,17.4,Clear,None,Monthly Pass,No,3.7,7,9,1,0-2 min,1,>100%,Yes
+PT0885,2026-03-17,Mar,Tuesday,Weekday,Night,Bus,B04,Residential,Business,158,61.5,8.2,6.1,9.2,3.5,Clear,Sports,Monthly Pass,No,4.2,6,3,4,5-10 min,3,60-80%,No
+PT0886,2026-07-06,Jul,Monday,Weekday,Morning,MRT,M01,Residential,Shopping,506,77.3,7.0,5.5,32.4,16.1,Clear,None,Monthly Pass,No,4.4,4,7,1,5-10 min,3,60-80%,No
+PT0887,2026-10-14,Oct,Wednesday,Weekday,Night,Bus,B02,Business,Education,178,60.9,11.3,7.0,21.6,7.8,Clear,None,Normal,No,5.0,1,10,4,5-10 min,3,60-80%,No
+PT0888,2026-03-18,Mar,Wednesday,Weekday,Afternoon,MRT,M03,Business,Tourist,342,57.1,7.3,0.0,20.1,12.3,Clear,Exhibition,Senior,No,4.6,3,3,2,0-2 min,1,<60%,No
+PT0889,2026-12-10,Dec,Thursday,Weekday,Night,MRT,M01,Business,Shopping,166,27.1,5.7,4.6,33.6,18.0,Clear,None,Normal,No,4.5,2,12,4,2-5 min,2,<60%,No
+PT0890,2026-11-14,Nov,Saturday,Weekend,Night,MRT,M03,City Centre,Residential,180,33.0,7.3,0.3,37.6,20.4,Clear,None,Normal,No,4.3,3,11,4,0-2 min,1,<60%,No
+PT0891,2026-04-10,Apr,Friday,Weekday,Evening,Bus,B02,Business,Shopping,232,82.2,12.2,4.2,36.1,14.6,Clear,None,Normal,No,4.0,4,4,3,2-5 min,2,80-100%,No
+PT0892,2026-07-22,Jul,Wednesday,Weekday,Morning,LRT,L01,City Centre,Business,471,85.9,6.3,2.7,25.3,12.9,Clear,None,Normal,No,4.6,2,7,1,2-5 min,2,80-100%,No
+PT0893,2026-04-22,Apr,Wednesday,Weekday,Afternoon,MRT,M02,Education,Business,573,89.1,4.8,0.7,38.5,23.5,Light Rain,None,Normal,No,4.6,0,4,2,0-2 min,1,80-100%,No
+PT0894,2026-02-04,Feb,Wednesday,Public Holiday,Evening,LRT,L03,Residential,Education,383,72.0,9.7,4.2,23.0,11.1,Clear,None,Normal,No,4.0,1,2,3,2-5 min,2,60-80%,No
+PT0895,2026-11-01,Nov,Sunday,Weekend,Morning,KTM,K01,Business,Shopping,422,103.7,20.5,5.9,44.0,34.3,Light Rain,None,Normal,No,3.9,5,11,1,5-10 min,3,>100%,Yes
+PT0896,2026-09-14,Sep,Monday,Public Holiday,Night,Bus,B02,Residential,Business,114,42.5,12.8,3.0,27.2,9.8,Clear,None,Senior,No,4.6,3,9,4,2-5 min,2,<60%,No
+PT0897,2026-04-06,Apr,Monday,Weekday,Afternoon,Bus,B01,Residential,City Centre,237,90.7,12.6,10.9,31.1,9.1,Light Rain,None,Normal,No,3.9,7,4,2,10-15 min,4,80-100%,No
+PT0898,2026-03-10,Mar,Tuesday,Weekday,Morning,KTM,K02,Residential,Shopping,312,72.3,18.8,14.9,58.2,43.2,Clear,None,Monthly Pass,Yes,3.4,12,3,1,10-15 min,4,60-80%,No
+PT0899,2026-12-30,Dec,Wednesday,Weekday,Morning,Bus,B04,Residential,Shopping,222,85.7,6.8,8.0,20.0,7.8,Clear,None,Concession,No,4.0,3,12,1,5-10 min,3,80-100%,No
+PT0900,2026-10-08,Oct,Thursday,Weekday,Afternoon,Bus,B01,Business,Business,208,74.5,11.1,4.8,21.8,6.6,Light Rain,None,Monthly Pass,No,3.9,0,10,2,2-5 min,2,60-80%,No
+PT0901,2026-04-22,Apr,Wednesday,Weekday,Morning,Bus,B03,Shopping,City Centre,387,118.0,10.1,9.8,59.1,21.1,Clear,None,Monthly Pass,No,3.5,8,4,1,5-10 min,3,>100%,Yes
+PT0902,2026-01-02,Jan,Friday,Weekday,Evening,MRT,M03,Tourist,City Centre,795,118.0,5.0,1.7,20.9,13.8,Heavy Rain,None,Monthly Pass,No,3.7,3,1,3,0-2 min,1,>100%,Yes
+PT0903,2026-11-21,Nov,Saturday,Weekend,Morning,LRT,L02,City Centre,Residential,539,102.3,6.2,4.1,28.5,14.2,Heavy Rain,None,Senior,No,4.1,6,11,1,2-5 min,2,>100%,Yes
+PT0904,2026-12-16,Dec,Wednesday,Weekday,Morning,KTM,K02,Shopping,City Centre,423,95.0,20.7,3.2,51.0,39.6,Clear,None,Concession,No,4.5,3,12,1,2-5 min,2,80-100%,No
+PT0905,2026-05-11,May,Monday,Weekday,Morning,MRT,M03,Business,City Centre,634,106.4,5.0,3.2,17.8,10.8,Clear,None,Senior,No,4.2,8,5,1,2-5 min,2,>100%,Yes
+PT0906,2026-03-11,Mar,Wednesday,Weekday,Morning,MRT,M03,City Centre,Business,577,90.9,3.8,1.5,16.4,6.9,Clear,None,Monthly Pass,No,4.5,2,3,1,0-2 min,1,80-100%,No
+PT0907,2026-07-09,Jul,Thursday,Weekday,Evening,MRT,M03,Shopping,Business,820,118.0,4.8,5.8,17.8,7.3,Heavy Rain,None,Monthly Pass,No,3.2,6,7,3,5-10 min,3,>100%,Yes
+PT0908,2026-11-11,Nov,Wednesday,Weekday,Night,LRT,L01,Residential,City Centre,294,61.4,8.4,0.3,33.8,17.0,Clear,None,Normal,No,4.1,1,11,4,0-2 min,1,60-80%,No
+PT0909,2026-02-02,Feb,Monday,Weekday,Afternoon,LRT,L02,Tourist,Business,354,66.1,5.2,4.6,39.9,18.0,Clear,None,Normal,No,4.5,4,2,2,2-5 min,2,60-80%,No
+PT0910,2026-10-30,Oct,Friday,Weekday,Night,Bus,B03,Business,City Centre,161,57.6,14.0,11.0,56.4,21.5,Clear,None,Monthly Pass,No,3.9,5,10,4,10-15 min,4,<60%,No
+PT0911,2026-10-08,Oct,Thursday,Weekday,Morning,LRT,L02,City Centre,Shopping,444,84.4,5.4,4.7,38.5,17.6,Clear,None,Normal,No,4.1,2,10,1,2-5 min,2,80-100%,No
+PT0912,2026-04-01,Apr,Wednesday,Weekday,Morning,MRT,M03,Residential,Business,720,113.9,5.1,6.1,26.0,14.3,Light Rain,None,Senior,No,4.4,4,4,1,5-10 min,3,>100%,Yes
+PT0913,2026-08-01,Aug,Saturday,Weekend,Night,Bus,B04,Shopping,Residential,152,48.9,11.9,7.8,23.3,8.4,Clear,None,Senior,No,4.2,4,8,4,5-10 min,3,<60%,No
+PT0914,2026-09-29,Sep,Tuesday,Weekday,Morning,Bus,B04,Shopping,City Centre,304,116.6,9.3,7.4,27.5,7.6,Clear,None,Monthly Pass,No,3.2,9,9,1,5-10 min,3,>100%,Yes
+PT0915,2026-04-30,Apr,Thursday,Weekday,Afternoon,MRT,M01,Residential,Shopping,421,74.5,8.5,4.5,21.7,15.0,Clear,None,Monthly Pass,No,4.7,6,4,2,2-5 min,2,60-80%,No
+PT0916,2026-11-23,Nov,Monday,Weekday,Morning,MRT,M01,Business,Education,741,118.0,3.0,4.0,23.2,15.5,Heavy Rain,None,Senior,No,3.9,5,11,1,2-5 min,2,>100%,Yes
+PT0917,2026-05-31,May,Sunday,Weekend,Evening,Bus,B04,Shopping,Residential,304,118.0,13.1,2.8,12.4,3.5,Clear,None,Monthly Pass,No,3.5,11,5,3,2-5 min,2,>100%,Yes
+PT0918,2026-11-30,Nov,Monday,Weekday,Morning,Bus,B01,Business,Residential,255,97.6,11.8,9.6,31.2,9.5,Light Rain,None,Monthly Pass,No,3.3,3,11,1,5-10 min,3,80-100%,No
+PT0919,2026-09-10,Sep,Thursday,Weekday,Evening,LRT,L03,Business,Shopping,437,81.6,4.1,4.9,30.8,16.5,Clear,None,Monthly Pass,No,3.9,3,9,3,2-5 min,2,80-100%,No
+PT0920,2026-04-04,Apr,Saturday,Weekend,Night,LRT,L02,Business,Shopping,391,71.0,8.5,3.1,31.2,15.8,Heavy Rain,None,Normal,No,3.3,5,4,4,2-5 min,2,60-80%,No
+PT0921,2026-05-09,May,Saturday,Weekend,Evening,Bus,B02,Shopping,Business,156,57.5,13.8,8.1,38.5,14.3,Light Rain,None,Normal,No,4.3,4,5,3,5-10 min,3,<60%,No
+PT0922,2026-09-10,Sep,Thursday,Weekday,Afternoon,LRT,L01,City Centre,Shopping,299,65.7,5.9,2.0,22.6,12.7,Clear,None,Concession,No,4.3,2,9,2,0-2 min,1,60-80%,No
+PT0923,2026-01-08,Jan,Thursday,Weekday,Afternoon,LRT,L02,Business,Residential,386,67.4,4.9,1.9,36.4,15.9,Clear,None,Normal,No,4.7,0,1,2,0-2 min,1,60-80%,No
+PT0924,2026-07-18,Jul,Saturday,Weekend,Morning,Bus,B03,Residential,Business,178,73.5,12.9,10.8,50.5,20.8,Light Rain,None,Normal,No,4.3,4,7,1,10-15 min,4,60-80%,No
+PT0925,2026-06-28,Jun,Sunday,Weekend,Night,MRT,M02,Residential,City Centre,406,62.1,5.7,2.0,28.0,20.1,Clear,Exhibition,Normal,No,4.7,1,6,4,0-2 min,1,60-80%,No
+PT0926,2026-10-20,Oct,Tuesday,Weekday,Morning,Bus,B02,Residential,Education,254,95.8,11.9,13.6,32.3,10.5,Heavy Rain,None,Monthly Pass,No,3.4,8,10,1,10-15 min,4,80-100%,No
+PT0927,2026-06-07,Jun,Sunday,Weekend,Night,KTM,K01,Residential,Business,127,28.8,16.8,2.6,30.2,26.8,Clear,None,Normal,No,4.4,1,6,4,2-5 min,2,<60%,No
+PT0928,2026-07-14,Jul,Tuesday,Weekday,Night,LRT,L02,Tourist,Education,289,56.8,6.5,2.1,35.3,18.7,Light Rain,None,Normal,No,4.5,2,7,4,2-5 min,2,<60%,No
+PT0929,2026-09-25,Sep,Friday,Weekday,Night,MRT,M03,Tourist,Shopping,243,39.0,6.8,2.5,21.8,14.4,Light Rain,None,Monthly Pass,No,4.2,3,9,4,2-5 min,2,<60%,No
+PT0930,2026-05-17,May,Sunday,Weekend,Morning,LRT,L03,City Centre,Education,363,63.9,6.2,4.5,39.7,15.7,Heavy Rain,None,Normal,No,4.3,4,5,1,2-5 min,2,60-80%,No
+PT0931,2026-09-28,Sep,Monday,Weekday,Morning,LRT,L03,Residential,City Centre,529,86.6,7.0,4.6,27.7,11.9,Clear,None,Monthly Pass,No,3.8,5,9,1,2-5 min,2,80-100%,No
+PT0932,2026-07-10,Jul,Friday,Weekday,Evening,Bus,B04,Residential,Business,256,99.8,8.5,15.3,31.6,11.5,Heavy Rain,None,Senior,No,2.9,15,7,3,15+ min,5,80-100%,No
+PT0933,2026-02-16,Feb,Monday,Weekday,Evening,Bus,B03,Residential,City Centre,352,118.0,11.4,12.8,56.9,21.6,Light Rain,None,Normal,No,3.0,9,2,3,10-15 min,4,>100%,Yes
+PT0934,2026-09-25,Sep,Friday,Weekday,Evening,MRT,M03,Education,Shopping,543,87.3,7.1,2.4,26.6,12.2,Clear,None,Senior,No,4.2,5,9,3,2-5 min,2,80-100%,No
+PT0935,2026-05-21,May,Thursday,Weekday,Evening,LRT,L02,Tourist,Education,461,85.4,4.8,2.8,31.8,17.9,Clear,None,Concession,No,4.9,4,5,3,2-5 min,2,80-100%,No
+PT0936,2026-06-17,Jun,Wednesday,Weekday,Morning,MRT,M01,Shopping,Business,634,97.5,3.9,5.7,34.1,20.2,Heavy Rain,None,Normal,No,4.2,2,6,1,5-10 min,3,80-100%,No
+PT0937,2026-07-08,Jul,Wednesday,Weekday,Morning,LRT,L03,Business,Business,541,104.9,5.4,1.8,23.0,11.3,Light Rain,None,Concession,No,4.3,5,7,1,0-2 min,1,>100%,Yes
+PT0938,2026-08-06,Aug,Thursday,Weekday,Evening,Bus,B01,Residential,City Centre,338,118.0,9.5,8.1,27.0,10.0,Light Rain,None,Monthly Pass,No,3.4,7,8,3,5-10 min,3,>100%,Yes
+PT0939,2026-03-10,Mar,Tuesday,Weekday,Evening,MRT,M01,Residential,Shopping,465,70.7,3.0,1.1,30.1,18.4,Clear,None,Monthly Pass,No,4.4,2,3,3,0-2 min,1,60-80%,No
+PT0940,2026-06-07,Jun,Sunday,Weekend,Afternoon,MRT,M01,Tourist,Business,358,57.2,6.1,4.7,28.7,18.0,Heavy Rain,None,Normal,No,4.6,0,6,2,2-5 min,2,<60%,No
+PT0941,2026-09-23,Sep,Wednesday,Weekday,Afternoon,Bus,B02,Residential,Shopping,172,66.2,9.0,4.0,38.7,13.8,Clear,None,Normal,No,4.1,4,9,2,2-5 min,2,60-80%,No
+PT0942,2026-05-07,May,Thursday,Weekday,Morning,MRT,M03,Residential,Tourist,370,60.2,5.9,13.6,26.2,12.9,Clear,None,Normal,Yes,4.1,13,5,1,10-15 min,4,60-80%,No
+PT0943,2026-08-26,Aug,Wednesday,Weekday,Afternoon,MRT,M03,Shopping,Business,545,81.8,5.4,3.4,24.8,13.8,Clear,None,Monthly Pass,No,3.7,2,8,2,2-5 min,2,80-100%,No
+PT0944,2026-07-05,Jul,Sunday,Weekend,Afternoon,Bus,B01,Business,Residential,169,65.2,14.7,9.3,22.3,5.8,Light Rain,None,Normal,No,4.1,5,7,2,5-10 min,3,60-80%,No
+PT0945,2026-03-11,Mar,Wednesday,Weekday,Afternoon,MRT,M01,Residential,Tourist,411,65.6,6.4,0.0,40.1,23.3,Clear,None,Senior,No,4.0,0,3,2,0-2 min,1,60-80%,No
+PT0946,2026-05-18,May,Monday,Weekday,Afternoon,LRT,L01,Shopping,Tourist,435,82.2,9.3,2.5,31.5,13.6,Heavy Rain,None,Concession,No,3.9,3,5,2,2-5 min,2,80-100%,No
+PT0947,2026-04-01,Apr,Wednesday,Weekday,Evening,Bus,B04,Business,City Centre,260,98.8,8.5,7.2,8.5,3.6,Clear,None,Normal,No,3.5,5,4,3,5-10 min,3,80-100%,No
+PT0948,2026-01-31,Jan,Saturday,Public Holiday,Evening,Bus,B03,Residential,Shopping,426,118.0,15.5,10.1,56.3,21.2,Clear,None,Normal,No,3.7,11,1,3,10-15 min,4,>100%,Yes
+PT0949,2026-05-16,May,Saturday,Weekend,Morning,LRT,L03,Tourist,City Centre,428,76.3,4.7,3.5,15.6,6.8,Clear,None,Monthly Pass,No,4.8,3,5,1,2-5 min,2,60-80%,No
+PT0950,2026-02-05,Feb,Thursday,Weekday,Morning,Bus,B04,Education,Tourist,207,84.5,8.9,7.6,12.8,3.5,Clear,None,Senior,No,3.4,4,2,1,5-10 min,3,80-100%,No
+PT0951,2026-09-01,Sep,Tuesday,Weekday,Afternoon,KTM,K02,Residential,Shopping,261,62.7,20.3,16.2,68.9,48.0,Heavy Rain,None,Normal,Yes,2.9,11,9,2,15+ min,5,60-80%,No
+PT0952,2026-06-28,Jun,Sunday,Weekend,Evening,KTM,K02,Residential,Tourist,479,117.3,20.7,7.5,54.9,39.3,Clear,None,Normal,No,3.4,11,6,3,5-10 min,3,>100%,Yes
+PT0953,2026-04-14,Apr,Tuesday,Weekday,Morning,Bus,B02,City Centre,Shopping,193,71.7,11.4,11.2,33.8,12.6,Light Rain,None,Normal,No,3.1,7,4,1,10-15 min,4,60-80%,No
+PT0954,2026-06-30,Jun,Tuesday,Weekday,Evening,Bus,B01,Residential,Shopping,248,85.9,12.2,10.5,29.5,8.5,Light Rain,None,Monthly Pass,No,3.8,2,6,3,10-15 min,4,80-100%,No
+PT0955,2026-07-04,Jul,Saturday,Weekend,Morning,LRT,L03,Business,Residential,454,83.8,6.2,4.3,26.1,14.6,Clear,None,Normal,No,4.7,4,7,1,2-5 min,2,80-100%,No
+PT0956,2026-01-28,Jan,Wednesday,Weekday,Night,Bus,B01,City Centre,Shopping,122,41.0,10.2,5.8,35.9,10.9,Clear,None,Concession,No,3.9,0,1,4,5-10 min,3,<60%,No
+PT0957,2026-11-14,Nov,Saturday,Weekend,Afternoon,LRT,L01,Shopping,City Centre,325,63.4,8.1,0.4,24.6,12.0,Clear,None,Concession,No,4.6,4,11,2,0-2 min,1,60-80%,No
+PT0958,2026-07-18,Jul,Saturday,Weekend,Evening,MRT,M03,Education,Business,410,64.7,3.4,2.1,28.7,17.2,Clear,None,Normal,No,4.5,2,7,3,2-5 min,2,60-80%,No
+PT0959,2026-04-18,Apr,Saturday,Public Holiday,Evening,KTM,K01,Business,Shopping,494,111.9,20.1,5.8,33.9,28.6,Clear,None,Normal,No,3.4,8,4,3,5-10 min,3,>100%,Yes
+PT0960,2026-03-11,Mar,Wednesday,Weekday,Evening,MRT,M03,Residential,City Centre,679,107.4,3.0,2.3,18.3,14.3,Clear,None,Normal,No,4.2,5,3,3,2-5 min,2,>100%,Yes
+PT0961,2026-04-17,Apr,Friday,Weekday,Night,LRT,L02,Residential,Shopping,333,61.2,4.9,3.7,38.0,19.1,Clear,Exhibition,Concession,No,4.9,4,4,4,2-5 min,2,60-80%,No
+PT0962,2026-07-12,Jul,Sunday,Weekend,Morning,Bus,B04,Shopping,Business,181,68.9,9.5,5.9,18.9,6.4,Clear,None,Normal,No,4.0,0,7,1,5-10 min,3,60-80%,No
+PT0963,2026-03-04,Mar,Wednesday,Weekday,Afternoon,Bus,B01,Business,Tourist,184,72.5,9.1,4.1,21.0,9.5,Clear,None,Normal,No,3.9,3,3,2,2-5 min,2,60-80%,No
+PT0964,2026-04-12,Apr,Sunday,Weekend,Evening,Bus,B01,City Centre,Shopping,415,118.0,9.1,9.4,26.6,7.0,Clear,Sports,Normal,No,2.2,8,4,3,5-10 min,3,>100%,Yes
+PT0965,2026-08-08,Aug,Saturday,Weekend,Night,KTM,K01,Education,Tourist,259,63.1,15.3,5.1,40.4,33.2,Clear,None,Monthly Pass,No,4.1,2,8,4,5-10 min,3,60-80%,No
+PT0966,2026-10-20,Oct,Tuesday,Weekday,Evening,MRT,M03,Tourist,Business,718,112.6,3.0,2.3,21.7,15.0,Clear,None,Normal,No,4.1,9,10,3,2-5 min,2,>100%,Yes
+PT0967,2026-12-24,Dec,Thursday,Weekday,Afternoon,KTM,K02,City Centre,Residential,284,67.9,21.7,7.5,53.3,40.8,Clear,None,Normal,No,3.6,6,12,2,5-10 min,3,60-80%,No
+PT0968,2026-08-05,Aug,Wednesday,Weekday,Morning,LRT,L03,Business,Residential,488,89.7,4.1,2.9,24.6,13.0,Light Rain,None,Normal,No,4.6,5,8,1,2-5 min,2,80-100%,No
+PT0969,2026-09-26,Sep,Saturday,Weekend,Evening,MRT,M03,City Centre,Education,357,56.1,4.9,2.7,19.7,11.4,Clear,None,Normal,No,4.1,5,9,3,2-5 min,2,<60%,No
+PT0970,2026-04-01,Apr,Wednesday,Weekday,Evening,Bus,B02,Business,Residential,323,118.0,11.9,7.4,39.6,14.1,Light Rain,None,Normal,No,3.3,6,4,3,5-10 min,3,>100%,Yes
+PT0971,2026-03-20,Mar,Friday,Weekday,Evening,KTM,K01,Shopping,Tourist,286,61.4,17.1,5.9,43.6,33.9,Clear,Concert,Concession,No,3.9,0,3,3,5-10 min,3,60-80%,No
+PT0972,2026-11-30,Nov,Monday,Weekday,Afternoon,MRT,M03,Education,Education,537,82.0,6.5,4.1,26.8,15.9,Light Rain,None,Monthly Pass,No,4.6,0,11,2,2-5 min,2,80-100%,No
+PT0973,2026-02-10,Feb,Tuesday,Weekday,Evening,LRT,L03,Residential,City Centre,697,118.0,7.2,3.1,31.3,16.4,Light Rain,None,Monthly Pass,No,3.6,3,2,3,2-5 min,2,>100%,Yes
+PT0974,2026-08-27,Aug,Thursday,Weekday,Morning,MRT,M01,City Centre,City Centre,604,96.4,4.2,3.4,24.2,14.1,Clear,None,Concession,No,4.3,7,8,1,2-5 min,2,80-100%,No
+PT0975,2026-12-11,Dec,Friday,Weekday,Morning,Bus,B04,Shopping,City Centre,262,92.7,7.9,11.7,21.5,6.2,Heavy Rain,None,Monthly Pass,No,3.9,6,12,1,10-15 min,4,80-100%,No
+PT0976,2026-01-19,Jan,Monday,Weekday,Afternoon,MRT,M01,Education,Education,394,59.4,5.9,2.7,27.4,15.5,Clear,None,Normal,No,4.3,2,1,2,2-5 min,2,<60%,No
+PT0977,2026-10-06,Oct,Tuesday,Public Holiday,Evening,LRT,L01,Residential,Tourist,620,109.9,9.0,6.2,26.6,12.3,Light Rain,None,Normal,No,3.8,7,10,3,5-10 min,3,>100%,Yes
+PT0978,2026-11-01,Nov,Sunday,Weekend,Morning,LRT,L03,Residential,Business,382,72.2,7.9,2.7,26.1,14.0,Clear,None,Senior,No,4.9,4,11,1,2-5 min,2,60-80%,No
+PT0979,2026-04-05,Apr,Sunday,Weekend,Morning,Bus,B04,Residential,Shopping,365,118.0,9.8,7.5,26.0,9.8,Clear,None,Normal,No,3.6,6,4,1,5-10 min,3,>100%,Yes
+PT0980,2026-01-11,Jan,Sunday,Weekend,Morning,MRT,M03,Residential,Shopping,697,107.9,5.2,5.8,33.9,17.4,Clear,None,Normal,No,3.5,7,1,1,5-10 min,3,>100%,Yes
+PT0981,2026-07-02,Jul,Thursday,Weekday,Morning,MRT,M02,Residential,City Centre,607,94.8,3.3,2.4,37.5,22.7,Light Rain,None,Concession,No,4.5,2,7,1,2-5 min,2,80-100%,No
+PT0982,2026-02-06,Feb,Friday,Weekday,Morning,MRT,M01,Shopping,City Centre,681,111.0,6.2,0.2,26.1,15.6,Clear,None,Monthly Pass,No,3.5,6,2,1,0-2 min,1,>100%,Yes
+PT0983,2026-06-29,Jun,Monday,Weekday,Morning,MRT,M03,Tourist,City Centre,665,107.7,3.7,5.1,26.1,14.1,Heavy Rain,None,Normal,No,3.9,7,6,1,5-10 min,3,>100%,Yes
+PT0984,2026-02-05,Feb,Thursday,Weekday,Evening,KTM,K02,Tourist,Residential,385,80.2,19.5,4.3,53.7,38.4,Clear,None,Normal,No,3.9,6,2,3,2-5 min,2,80-100%,No
+PT0985,2026-08-25,Aug,Tuesday,Weekday,Afternoon,KTM,K02,Shopping,Residential,293,67.6,19.5,13.2,61.6,43.3,Clear,None,Normal,Yes,3.9,11,8,2,10-15 min,4,60-80%,No
+PT0986,2026-07-27,Jul,Monday,Weekday,Evening,Bus,B04,Residential,Tourist,224,81.6,6.9,8.7,14.1,3.5,Clear,None,Normal,No,4.0,5,7,3,5-10 min,3,80-100%,No
+PT0987,2026-12-22,Dec,Tuesday,Weekday,Evening,MRT,M03,City Centre,Residential,542,87.2,3.0,4.2,23.4,14.2,Light Rain,None,Monthly Pass,No,3.6,3,12,3,2-5 min,2,80-100%,No
+PT0988,2026-09-28,Sep,Monday,Weekday,Evening,Bus,B03,Shopping,Business,353,118.0,12.4,9.8,41.6,15.9,Clear,None,Monthly Pass,No,3.9,7,9,3,5-10 min,3,>100%,Yes
+PT0989,2026-02-21,Feb,Saturday,Weekend,Afternoon,MRT,M01,Business,Education,282,46.4,6.2,3.7,28.3,16.8,Clear,None,Monthly Pass,No,4.6,3,2,2,2-5 min,2,<60%,No
+PT0990,2026-03-12,Mar,Thursday,Weekday,Morning,Bus,B02,Residential,Business,271,106.8,9.8,6.8,35.4,12.2,Clear,None,Normal,No,3.4,2,3,1,5-10 min,3,>100%,Yes
+PT0991,2026-08-21,Aug,Friday,Weekday,Evening,LRT,L03,City Centre,Residential,436,84.6,5.3,6.3,18.2,10.9,Clear,None,Normal,No,4.2,4,8,3,5-10 min,3,80-100%,No
+PT0992,2026-07-06,Jul,Monday,Weekday,Night,MRT,M01,Education,City Centre,364,60.0,7.7,2.1,19.4,11.6,Clear,None,Normal,No,4.2,2,7,4,2-5 min,2,<60%,No
+PT0993,2026-05-22,May,Friday,Weekday,Morning,Bus,B02,City Centre,Shopping,233,87.9,13.4,7.8,37.0,13.7,Light Rain,None,Monthly Pass,No,3.8,4,5,1,5-10 min,3,80-100%,No
+PT0994,2026-04-21,Apr,Tuesday,Weekday,Afternoon,Bus,B04,City Centre,Tourist,193,75.3,10.4,8.2,29.2,7.7,Clear,None,Normal,No,4.1,6,4,2,5-10 min,3,60-80%,No
+PT0995,2026-10-18,Oct,Sunday,Weekend,Evening,KTM,K02,City Centre,City Centre,266,56.8,18.5,6.1,60.2,43.8,Clear,None,Monthly Pass,No,4.4,0,10,3,5-10 min,3,<60%,No
+PT0996,2026-08-17,Aug,Monday,Weekday,Evening,KTM,K01,Shopping,City Centre,438,103.3,17.5,5.2,47.0,35.6,Clear,None,Normal,No,3.9,4,8,3,5-10 min,3,>100%,Yes
+PT0997,2026-11-01,Nov,Sunday,Public Holiday,Evening,Bus,B04,Tourist,City Centre,307,114.2,13.9,6.2,17.8,4.3,Clear,None,Normal,No,4.0,10,11,3,5-10 min,3,>100%,Yes
+PT0998,2026-01-12,Jan,Monday,Weekday,Morning,Bus,B04,Residential,City Centre,286,114.6,5.5,11.4,14.1,5.2,Heavy Rain,None,Normal,No,3.2,12,1,1,10-15 min,4,>100%,Yes
+PT0999,2026-06-13,Jun,Saturday,Weekend,Evening,LRT,L01,Tourist,Residential,433,77.4,8.9,3.9,26.1,12.5,Clear,None,Monthly Pass,No,4.7,4,6,3,2-5 min,2,60-80%,No
+PT1000,2026-08-09,Aug,Sunday,Weekend,Evening,LRT,L02,Tourist,Business,360,67.2,8.7,6.6,41.4,21.0,Light Rain,None,Monthly Pass,No,3.8,6,8,3,5-10 min,3,60-80%,No
