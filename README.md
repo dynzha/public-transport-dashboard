@@ -92,8 +92,5 @@ Power BI Desktop · DAX · Power Query · Excel
 2. Download `dashboard/Public_Transport_Dashboard.pbix` and open it. The data is already included in the file.
 
 ## Team
-Group project for DSC651 (class CDCS2306A):
-- Masdiana binti Mahasim
-- Aina Sufia Qaisara binti Roslan
-- Siti Zulaikha binti Othman
-- Izyan Sarihah binti Ismail
+Group project for DSC651 (class CDCS2306A, 4 members).
+**Masdiana binti Mahasim** built the Power BI dashboard, the data preparation and the analysis. Aina Sufia Qaisara binti Roslan, Siti Zulaikha binti Othman and Izyan Sarihah binti Ismail worked on the written report.
